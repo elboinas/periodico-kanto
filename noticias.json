@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:13:41.923Z",
+  "actualizado": "2026-12-09T19:13:50.701Z",
   "noticias": [
+    {
+      "id": "nk-20261209-t4bg1g",
+      "fecha": "2026-12-09T19:13:39.360Z",
+      "jornada": 3,
+      "seccion": "mercado",
+      "titular": "¡Bombazo! Tentacruel ya es nuevo jugador del club",
+      "subtitulo": "El cuerpo técnico celebra una incorporación que aporta el músculo de tipo Agua al once titular.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Tentacruel es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Tentacruel!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Agua a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Tentacruel se suma a un vestuario en el que ya brillan Arcanine, Venusaur y Capitán Charizard.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Tentacruel responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Tentacruel",
+      "tipo_elemental": "agua",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Agua",
+        "Tentacruel"
+      ],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Tentacruel!"
+      }
+    },
     {
       "id": "nk-20261209-1z05kbd",
       "fecha": "2026-12-09T19:13:35.361Z",

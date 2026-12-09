@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:13:41.925Z",
+  "actualizado": "2026-12-09T19:13:50.703Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -275,6 +275,17 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Tentacruel",
+      "estado": "ok",
+      "media": 70,
+      "nombre": "Tentacruel",
+      "posicion": "POR",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
@@ -297,6 +308,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 3,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Tentacruel!"
+    },
     {
       "jornada": 3,
       "tipo": "fichaje",
@@ -366,11 +382,6 @@
       "jornada": 2,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Seaking!"
-    },
-    {
-      "jornada": 2,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Poliwrath!"
     }
   ],
   "liga": {
