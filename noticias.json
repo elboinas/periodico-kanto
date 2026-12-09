@@ -1,7 +1,138 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:12:05.497Z",
+  "actualizado": "2026-12-09T18:35:02.148Z",
   "noticias": [
+    {
+      "id": "nk-20261209-1plodfv",
+      "fecha": "2026-12-09T18:34:51.445Z",
+      "jornada": 1,
+      "seccion": "cronicas",
+      "titular": "Tablas en un duelo de alta tensión (1-1)",
+      "subtitulo": "El marcador no se movió lo suficiente.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 1-1 que resume a la perfección lo vivido sobre el césped ante Club Pradera. El acta oficial lo recogía así: «Empate 1-1 contra Club Pradera en la jornada 1».",
+        "Fue un partido de alternativas en el que ninguno de los dos conjuntos logró imponerse con claridad.",
+        "El Aletico Paniagua suma 1 puntos y ocupa la 9ª plaza. Próxima parada: Club Escarcha.",
+        "El punto obliga a afinar la puntería antes de la jornada 2."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "resultado",
+      "marcador": "1-1",
+      "supertecnica": null,
+      "rival": "Club Pradera",
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Normal",
+        "Club Pradera"
+      ],
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Empate 1-1 contra Club Pradera en la jornada 1"
+      }
+    },
+    {
+      "id": "nk-20261209-jornada_liga-1gqh4ln",
+      "fecha": "2026-12-09T18:35:02.147Z",
+      "jornada": 1,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 1",
+        "Juventudes Paleta CF"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Real Unión Islas Naranja 2-0 Club Escarcha | Unión Celeste 5-1 Athletic Arena | Ciudad Plateada CF 1-2 Inter Orquídea | Azafrán FC 2-0 Casinos Azulona CF | SS Carmín 2-2 Atlético Ciudad Verde | Juventudes Paleta CF 5-0 Fucsia CF | Isla Canela Balonpié 0-3 Deportivo Lavanda"
+      },
+      "titular": "Jornada 1: el Juventudes Paleta CF arrolla al Fucsia CF (5-0)",
+      "subtitulo": "El Juventudes Paleta CF es el líder con 3 puntos; el Fucsia CF cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 1: Real Unión Islas Naranja 2-0 Club Escarcha; Unión Celeste 5-1 Athletic Arena; Ciudad Plateada CF 1-2 Inter Orquídea; Azafrán FC 2-0 Casinos Azulona CF; SS Carmín 2-2 Atlético Ciudad Verde; Juventudes Paleta CF 5-0 Fucsia CF; Isla Canela Balonpié 0-3 Deportivo Lavanda.",
+        "El golpe de la jornada lo dio el Juventudes Paleta CF, que no dejó opción al Fucsia CF. Hubo 1 empate en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Juventudes Paleta CF suma 3 puntos (1V 0E 0D, +5 de diferencia de goles). Abajo, el Fucsia CF es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261209-mercado_liga-4vmibh",
+      "fecha": "2026-12-09T18:35:02.147Z",
+      "jornada": 2,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Poliwrath",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Real Unión Islas Naranja",
+        "Azafrán FC",
+        "Isla Canela Balonpié",
+        "Deportivo Lavanda"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Real Unión Islas Naranja ficha a Poliwrath (Agua/Lucha, media 99) por €367M. Tentacruel sale del club. | Azafrán FC ficha a Sandslash (Tierra, media 77) por €6,7M. Dodrio sale del club. | Isla Canela Balonpié ficha a Mr. Mime (Psíquico/Hada, media 63) por €520K. Chansey sale del club. | Deportivo Lavanda ficha a Alakazam (Psíquico, media 67) por €1,1M. Charizard sale del club. | Club Escarcha ficha a Weepinbell (Planta/Veneno, media 76) por €5,5M. Dragonite sale del club. | Fucsia CF se lleva a Hypno en la puja por €1,6M. | Isla Canela Balonpié se lleva a Cloyster en la puja por €830K. | Real Unión Islas Naranja se lleva a Ninetales en la puja por €1,2M."
+      },
+      "titular": "Mercado de la liga: 8 fichajes en 6 clubes",
+      "subtitulo": "Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.",
+      "cuerpo": [
+        "El mercado no descansa. El Real Unión Islas Naranja incorpora a Poliwrath (Agua/Lucha, media 99) (€367M. Tentacruel sale del club). El Azafrán FC incorpora a Sandslash (Tierra, media 77) (€6,7M. Dodrio sale del club). El Isla Canela Balonpié incorpora a Mr. Mime (Psíquico/Hada, media 63) (€520K. Chansey sale del club). El Deportivo Lavanda incorpora a Alakazam (Psíquico, media 67) (€1,1M. Charizard sale del club). El Club Escarcha incorpora a Weepinbell (Planta/Veneno, media 76) (€5,5M. Dragonite sale del club). El Un rival incorpora a Hypno, Cloyster y Ninetales.",
+        "Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.",
+        "Seguiremos de cerca el mercado del resto de la liga en esta misma sección."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
+    {
+      "id": "nk-20261209-aficion-4uiu58",
+      "fecha": "2026-12-09T18:35:02.147Z",
+      "jornada": 2,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@meowth_abonado",
+        "@rattata_top_aficion",
+        "@diglett_bajo_el_cesped"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "@caterpie_dice_la_verdad: Empatar 1-1 contra ese rival es como perder. | @rattata_top_aficion: Golduck es el mejor fichaje que ha hecho este club en años. | @meowth_abonado: El césped parece un campo de patatas. Así no hay quien juegue al toque. | @diglett_bajo_el_cesped: 1-1. Faltó gol, elptoboinas. Hay que buscar un delantero."
+      },
+      "titular": "La grada duda: la afición del Aletico Paniagua aún no se fía",
+      "subtitulo": "4 mensajes de aficionados y más de 410 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @meowth_abonado, que resumía así el sentir de buena parte de la grada: «El césped parece un campo de patatas. Así no hay quien juegue al toque.» Más de 150 aficionados le dieron la razón.",
+        "No fue una voz aislada. @rattata_top_aficion escribía «Golduck es el mejor fichaje que ha hecho este club en años.»; @diglett_bajo_el_cesped escribía «1-1. Faltó gol, elptoboinas. Hay que buscar un delantero.»; @caterpie_dice_la_verdad escribía «Empatar 1-1 contra ese rival es como perder.».",
+        "Hay enfado, pero también una rendija abierta. La grada quiere creer; solo necesita un motivo.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-previa-t1-j1",
       "fecha": "2026-12-09T18:12:05.497Z",
