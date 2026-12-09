@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:18:59.960Z",
+  "actualizado": "2026-12-09T19:19:06.673Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -298,6 +298,11 @@
   ],
   "historial": [
     {
+      "jornada": 4,
+      "tipo": "mercado",
+      "texto": "Golduck vendido: +€540K"
+    },
+    {
       "jornada": 3,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @weedle_peña: «Me duele ver a Sandslash con otra camiseta.»"
@@ -366,11 +371,6 @@
       "jornada": 3,
       "tipo": "otro",
       "texto": "Golduck ahora también es de tipo Roca"
-    },
-    {
-      "jornada": 2,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @spearow_critico: «¿Vender a Poliwrath? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
     }
   ],
   "liga": {

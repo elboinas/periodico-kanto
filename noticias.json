@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:18:59.958Z",
+  "actualizado": "2026-12-09T19:19:06.671Z",
   "noticias": [
+    {
+      "id": "nk-20261209-17pwzpg",
+      "fecha": "2026-12-09T19:18:38.051Z",
+      "jornada": 4,
+      "seccion": "rumores",
+      "titular": "Se mueve el mercado: Golduck vendido: +€540K",
+      "subtitulo": "Los ojeadores toman nota y la dirección deportiva estudia sus opciones.",
+      "cuerpo": [
+        "El mercado de PokéSoccer nunca duerme. El último aviso decía así: «Golduck vendido: +€540K».",
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando de cualquier movimiento en esta sección."
+      ],
+      "pokemon_protagonista": "Golduck",
+      "tipo_elemental": "agua",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Agua",
+        "Golduck"
+      ],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Golduck vendido: +€540K"
+      }
+    },
     {
       "id": "nk-20261209-aficion-haxbru",
       "fecha": "2026-12-09T19:18:59.957Z",
