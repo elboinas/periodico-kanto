@@ -1,0 +1,303 @@
+{
+  "periodico": "El Periódico de Kanto",
+  "actualizado": "2026-12-09T09:31:00Z",
+  "noticias": [
+    {
+      "id": "nk-20261209-1561fu8",
+      "fecha": "2026-12-09T09:30:00.000Z",
+      "jornada": 8,
+      "seccion": "portada",
+      "titular": "La liga tiembla: racha de 5 victorias seguidas: líderes de la liga",
+      "subtitulo": "La afición ya hace cuentas mirando a lo más alto.",
+      "cuerpo": [
+        "Lo que hace unas semanas parecía un sueño ya es una realidad estadística: «Racha de 5 victorias seguidas: ¡líderes de la liga!».",
+        "El secreto, según el míster, está en el grupo: «Aquí nadie juega solo».",
+        "La próxima jornada dirá si la racha sigue viva. Esta redacción estará allí para contarlo."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "alta",
+      "tipo_evento": "racha",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": ["Portada", "Normal"],
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Racha de 5 victorias seguidas: ¡líderes de la liga!"
+      }
+    },
+    {
+      "id": "nk-20261208-ibz2vu",
+      "fecha": "2026-12-08T20:15:00.000Z",
+      "jornada": 7,
+      "seccion": "portada",
+      "titular": "¡Festival! Goleada 4-0 ante Team Rocket FC",
+      "subtitulo": "La grada pide el balón del partido para enmarcarlo.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 4-0 que resume a la perfección lo vivido sobre el césped ante Team Rocket FC. El acta oficial lo recogía así: «¡Victoria 4-0 contra Team Rocket FC con «Tormenta de Fuego»!».",
+        "La clave del partido tuvo nombre propio: «Tormenta de Fuego», una supertécnica de tipo Fuego que desniveló la balanza cuando más falta hacía.",
+        "Una goleada que manda un mensaje claro al resto de la liga de cara a la jornada 8."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "fuego",
+      "urgencia": "alta",
+      "tipo_evento": "resultado",
+      "marcador": "4-0",
+      "supertecnica": "Tormenta de Fuego",
+      "rival": "Team Rocket FC",
+      "etiquetas": ["Portada", "Fuego", "Tormenta de Fuego", "Team Rocket FC"],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "bookmarklet",
+        "texto_crudo": "¡Victoria 4-0 contra Team Rocket FC con «Tormenta de Fuego»!"
+      }
+    },
+    {
+      "id": "nk-20261208-175hcee",
+      "fecha": "2026-12-08T18:02:00.000Z",
+      "jornada": 7,
+      "seccion": "mercado",
+      "titular": "Golpe de mercado: Charizard aterriza en el vestuario",
+      "subtitulo": "La afición ya sueña con ver a Charizard sobre el césped en la próxima jornada.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Charizard es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Charizard!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Fuego a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Charizard responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Charizard",
+      "tipo_elemental": "fuego",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": ["Mercado y Sobres", "Fuego", "Charizard"],
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "bookmarklet",
+        "texto_crudo": "¡Has fichado a Charizard!"
+      }
+    },
+    {
+      "id": "nk-20261207-1d04yvs",
+      "fecha": "2026-12-07T21:40:00.000Z",
+      "jornada": 6,
+      "seccion": "supertecnicas",
+      "titular": "Pikachu desata «Rayo Trueno» y el estadio se viene abajo",
+      "subtitulo": "El portero rival todavía la está buscando.",
+      "cuerpo": [
+        "Hay jugadas que justifican el precio de la entrada. La de hoy fue una de ellas: «Pikachu marca con Rayo Trueno en el minuto 89».",
+        "La ejecución de Rayo Trueno fue impecable, una descarga de energía de tipo Eléctrico imposible de detener. Desde la tribuna de prensa se escuchó un único grito.",
+        "La jugada ya opta al premio a la Supertécnica de la Jornada que elige esta redacción."
+      ],
+      "pokemon_protagonista": "Pikachu",
+      "tipo_elemental": "electrico",
+      "urgencia": "media",
+      "tipo_evento": "gol_supertecnica",
+      "marcador": null,
+      "supertecnica": "Rayo Trueno",
+      "rival": null,
+      "etiquetas": ["Supertécnicas", "Eléctrico", "Pikachu", "Rayo Trueno"],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Pikachu marca con Rayo Trueno en el minuto 89"
+      }
+    },
+    {
+      "id": "nk-20261207-1utc9a3",
+      "fecha": "2026-12-07T19:10:00.000Z",
+      "jornada": 6,
+      "seccion": "vestuario",
+      "titular": "Parte médico: Snorlax pasa por la enfermería",
+      "subtitulo": "Los servicios médicos del club evalúan el alcance de la dolencia.",
+      "cuerpo": [
+        "Malas noticias desde la enfermería. El comunicado oficial fue escueto: «Snorlax se ha lesionado: estará de baja 2 jornadas».",
+        "Fuentes del vestuario hablan de preocupación contenida. En principio no parece nada grave, pero el cuerpo médico no quiere correr riesgos.",
+        "Esta redacción seguirá de cerca la evolución de Snorlax y informará en cuanto haya parte médico actualizado."
+      ],
+      "pokemon_protagonista": "Snorlax",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "lesion",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": ["Enfermería y Vestuario", "Normal", "Snorlax"],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "panel",
+        "texto_crudo": "Snorlax se ha lesionado: estará de baja 2 jornadas"
+      }
+    },
+    {
+      "id": "nk-20261207-j3p5oj",
+      "fecha": "2026-12-07T12:00:00.000Z",
+      "jornada": 6,
+      "seccion": "portada",
+      "titular": "Squirtle da el salto: nace Wartortle",
+      "subtitulo": "Los preparadores físicos no dan crédito al salto de rendimiento.",
+      "cuerpo": [
+        "Hubo luz, hubo brillo y hubo un antes y un después. El aviso oficial lo confirmaba: «Squirtle ha evolucionado a Wartortle».",
+        "La evolución de Squirtle en Wartortle supone un salto cualitativo para el equipo, que aportará el carácter del tipo Agua a la plantilla.",
+        "En la ciudad deportiva ya se trabaja para sacar el máximo partido a la nueva versión del jugador."
+      ],
+      "pokemon_protagonista": "Wartortle",
+      "tipo_elemental": "agua",
+      "urgencia": "alta",
+      "tipo_evento": "evolucion",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": ["Portada", "Agua", "Wartortle"],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "panel",
+        "texto_crudo": "Squirtle ha evolucionado a Wartortle"
+      }
+    },
+    {
+      "id": "nk-20261206-15pchl6",
+      "fecha": "2026-12-06T17:30:00.000Z",
+      "jornada": 6,
+      "seccion": "portada",
+      "titular": "Noche de sobres: ¡sale Mewtwo y el estadio enloquece!",
+      "subtitulo": "Movimiento inesperado en la sección de Mercado y Sobres.",
+      "cuerpo": [
+        "Hubo silencio, crujido de papel metalizado y, por fin, la revelación. El parte oficial lo resumía así: «Has abierto un sobre legendario: ¡Mewtwo!».",
+        "Que aparezca un Mewtwo de esta categoría no ocurre todos los días: los cronistas más veteranos no recuerdan nada parecido.",
+        "La secretaría técnica estudia ya cómo encajar las novedades en la rotación de la próxima jornada."
+      ],
+      "pokemon_protagonista": "Mewtwo",
+      "tipo_elemental": "psiquico",
+      "urgencia": "alta",
+      "tipo_evento": "sobre",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": ["Portada", "Psíquico", "Mewtwo"],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "bookmarklet",
+        "texto_crudo": "Has abierto un sobre legendario: ¡Mewtwo!"
+      }
+    },
+    {
+      "id": "nk-20261206-1ejutdk",
+      "fecha": "2026-12-06T10:00:00.000Z",
+      "jornada": 5,
+      "seccion": "mercado",
+      "titular": "Rumores en las oficinas: Garchomp en oferta por 12.000 Pokédólares",
+      "subtitulo": "Una oportunidad que podría cambiar la planificación del curso.",
+      "cuerpo": [
+        "El mercado de PokéSoccer nunca duerme. El último aviso decía así: «Alerta de mercado: Garchomp en oferta por 12.000 Pokédólares».",
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando de cualquier movimiento en esta sección."
+      ],
+      "pokemon_protagonista": "Garchomp",
+      "tipo_elemental": "dragon",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": ["Mercado y Sobres", "Dragón", "Garchomp"],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Alerta de mercado: Garchomp en oferta por 12.000 Pokédólares"
+      }
+    },
+    {
+      "id": "nk-20261205-14pohhu",
+      "fecha": "2026-12-05T20:00:00.000Z",
+      "jornada": 5,
+      "seccion": "cronicas",
+      "titular": "Reparto de puntos: 1-1 ante Gimnasio Celeste",
+      "subtitulo": "Un punto que sabe a poco… o a mucho, según a quién se pregunte.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 1-1 que resume a la perfección lo vivido sobre el césped ante Gimnasio Celeste. El acta oficial lo recogía así: «Empate 1-1 ante Gimnasio Celeste».",
+        "Fue un partido de alternativas en el que ninguno de los dos conjuntos logró imponerse con claridad.",
+        "El punto obliga a afinar la puntería antes de la jornada 6."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "resultado",
+      "marcador": "1-1",
+      "supertecnica": null,
+      "rival": "Gimnasio Celeste",
+      "etiquetas": ["Crónicas de Liga", "Normal", "Gimnasio Celeste"],
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "panel",
+        "texto_crudo": "Empate 1-1 ante Gimnasio Celeste"
+      }
+    },
+    {
+      "id": "nk-20261204-1u5x2vh",
+      "fecha": "2026-12-04T20:00:00.000Z",
+      "jornada": 4,
+      "seccion": "cronicas",
+      "titular": "Golpe de realidad: 0-2 ante Liga Añil",
+      "subtitulo": "Toca levantarse: la próxima jornada no espera a nadie.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 0-2 que resume a la perfección lo vivido sobre el césped ante Liga Añil. El acta oficial lo recogía así: «Derrota 0-2 contra Liga Añil».",
+        "Al equipo le faltó chispa en los metros finales y el rival supo aprovechar cada una de sus ocasiones.",
+        "Toca pasar página y preparar a conciencia la jornada 5."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "0-2",
+      "supertecnica": null,
+      "rival": "Liga Añil",
+      "etiquetas": ["Crónicas de Liga", "Normal", "Liga Añil"],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "panel",
+        "texto_crudo": "Derrota 0-2 contra Liga Añil"
+      }
+    },
+    {
+      "id": "nk-20261204-mbrwpe",
+      "fecha": "2026-12-04T11:00:00.000Z",
+      "jornada": 4,
+      "seccion": "vestuario",
+      "titular": "Los entrenamientos dan fruto: Lucario sube de nivel",
+      "subtitulo": "El trabajo diario en la ciudad deportiva empieza a notarse en el césped.",
+      "cuerpo": [
+        "Buenas noticias desde los campos de entrenamiento: «Lucario sube al nivel 25».",
+        "La progresión de Lucario es una de las mejores noticias de la temporada y refuerza el bloque de tipo Lucha de la plantilla.",
+        "Con este nivel, la competencia por un puesto en el once se vuelve más feroz que nunca."
+      ],
+      "pokemon_protagonista": "Lucario",
+      "tipo_elemental": "lucha",
+      "urgencia": "baja",
+      "tipo_evento": "nivel",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": ["Enfermería y Vestuario", "Lucha", "Lucario"],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Lucario sube al nivel 25"
+      }
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Periódico de Kanto · Diario deportivo de PokéSoccer</title>
+  <meta name="description" content="Diario deportivo retro con las crónicas, fichajes y supertécnicas de mi club en PokéSoccer.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f4ecd8' stroke='%23111' stroke-width='3'/%3E%3Cpath d='M2 16a14 14 0 0 1 28 0z' fill='%23c8102e' stroke='%23111' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23f4ecd8' stroke='%23111' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="papel">
+
+    <!-- Franja superior: datos de la edición -->
+    <div class="franja">
+      <span id="fecha-edicion">—</span>
+      <span class="franja__sep">·</span>
+      <span id="numero-edicion">Edición nº —</span>
+      <span class="franja__sep">·</span>
+      <span id="jornada-actual">Jornada —</span>
+      <span class="franja__precio">Precio: 1 Pokédólar</span>
+    </div>
+
+    <!-- Cabecera (mancheta) -->
+    <header class="cabecera">
+      <div class="oreja oreja--izq">
+        <span class="oreja__titulo">Fundado en</span>
+        <span>Pueblo Paleta</span>
+        <span class="oreja__pequeno">Año I de la Liga</span>
+      </div>
+
+      <div class="cabecera__centro">
+        <p class="cabecera__antetitulo">Diario deportivo independiente · Liga PokéSoccer</p>
+        <h1 class="cabecera__titulo">
+          <span class="pokeball" aria-hidden="true"></span>
+          El Periódico de Kanto
+          <span class="pokeball" aria-hidden="true"></span>
+        </h1>
+        <p class="cabecera__lema">Todo el fútbol de criaturas, del primer sobre al pitido final</p>
+      </div>
+
+      <div class="oreja oreja--der">
+        <span class="oreja__titulo">El tiempo</span>
+        <span id="tiempo">Soleado en Ciudad Verde</span>
+        <span class="oreja__pequeno">Césped en perfecto estado</span>
+      </div>
+    </header>
+
+    <!-- Navegación de secciones + buscador -->
+    <nav class="secciones" aria-label="Secciones del periódico">
+      <div class="secciones__botones" role="tablist">
+        <button class="seccion-btn activo" data-filtro="todas" role="tab" aria-selected="true">Todas</button>
+        <button class="seccion-btn" data-filtro="portada" role="tab" aria-selected="false">Portada</button>
+        <button class="seccion-btn" data-filtro="mercado" role="tab" aria-selected="false">Mercado y Sobres</button>
+        <button class="seccion-btn" data-filtro="cronicas" role="tab" aria-selected="false">Crónicas</button>
+        <button class="seccion-btn" data-filtro="supertecnicas" role="tab" aria-selected="false">Supertécnicas</button>
+        <button class="seccion-btn" data-filtro="vestuario" role="tab" aria-selected="false">Vestuario</button>
+      </div>
+      <label class="buscador">
+        <span class="sr-only">Buscar por Pokémon o palabra clave</span>
+        <input id="buscador" type="search" placeholder="Buscar Pokémon, técnica, rival…" autocomplete="off">
+      </label>
+    </nav>
+
+    <!-- Teletipo de última hora -->
+    <div class="teletipo" aria-label="Última hora">
+      <span class="teletipo__etiqueta">Última hora</span>
+      <div class="teletipo__ventana"><div class="teletipo__pista" id="teletipo"></div></div>
+    </div>
+
+    <main id="contenido" class="contenido">
+      <p class="aviso-carga" id="estado-carga">Rotativas en marcha… cargando la edición.</p>
+
+      <section id="portada" class="portada" aria-label="Noticia de portada"></section>
+
+      <div class="diario">
+        <section id="columnas" class="columnas" aria-label="Más noticias"></section>
+
+        <aside class="lateral" aria-label="Columna lateral">
+          <div class="caja">
+            <h2 class="caja__titulo">Tipos en forma</h2>
+            <ul id="tipos-forma" class="tipos-forma"></ul>
+          </div>
+          <div class="caja">
+            <h2 class="caja__titulo">Breves del vestuario</h2>
+            <ul id="breves" class="breves"></ul>
+          </div>
+          <div class="caja caja--anuncio">
+            <p class="anuncio__titulo">¿Ha pasado algo en el campo?</p>
+            <p>Envía el aviso a la redacción y lo verás maquetado al instante.</p>
+            <button class="boton boton--sello" data-abrir-redaccion>Simular aviso</button>
+          </div>
+        </aside>
+      </div>
+
+      <p id="sin-resultados" class="sin-resultados" hidden>
+        Ninguna noticia coincide con la búsqueda. Prueba con otro Pokémon o cambia de sección.
+      </p>
+    </main>
+
+    <footer class="pie">
+      <p>
+        <strong>El Periódico de Kanto</strong> · Publicación fan sin ánimo de lucro, sin relación oficial con PokéSoccer ni con The Pokémon Company.
+      </p>
+      <p class="pie__meta">
+        <span id="actualizado">—</span> ·
+        <button class="enlace-discreto" data-abrir-redaccion>Redacción</button>
+      </p>
+    </footer>
+  </div>
+
+  <!-- Botón discreto flotante -->
+  <button class="boton-redaccion" data-abrir-redaccion title="Redacción / Simular aviso">
+    <span aria-hidden="true">✎</span> Redacción
+  </button>
+
+  <!-- Vista de lectura -->
+  <dialog id="lector" class="lector" aria-labelledby="lector-titular">
+    <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    <article id="lector-articulo"></article>
+  </dialog>
+
+  <!-- Mesa de redacción: simulador de avisos -->
+  <dialog id="redaccion" class="redaccion" aria-labelledby="redaccion-titulo">
+    <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    <header class="redaccion__cabecera">
+      <p class="redaccion__ante">Mesa de redacción</p>
+      <h2 id="redaccion-titulo">Simular aviso de PokéSoccer</h2>
+      <p class="redaccion__ayuda">Pega o escribe un aviso tal cual sale en el juego. El redactor automático lo convierte en noticia al instante.</p>
+    </header>
+
+    <div class="redaccion__rejilla">
+      <div class="redaccion__form">
+        <div class="ejemplos" id="ejemplos" aria-label="Avisos de ejemplo"></div>
+
+        <label class="campo">
+          <span>Aviso crudo</span>
+          <textarea id="aviso" rows="4" maxlength="1000" placeholder="¡Has fichado a Charizard!"></textarea>
+        </label>
+
+        <div class="campo-fila">
+          <label class="campo">
+            <span>Jornada</span>
+            <input id="aviso-jornada" type="number" min="1" max="999">
+          </label>
+          <label class="campo">
+            <span>Vía</span>
+            <select id="aviso-via">
+              <option value="panel">Panel manual</option>
+              <option value="bookmarklet">Bookmarklet</option>
+              <option value="userscript">Userscript</option>
+              <option value="prueba">Prueba</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="acciones">
+          <button class="boton" id="btn-guardar-local">Publicar en este navegador</button>
+          <button class="boton boton--rojo" id="btn-enviar">Enviar a Artifex</button>
+          <button class="boton boton--claro" id="btn-copiar">Copiar JSON del evento</button>
+        </div>
+        <p class="estado" id="estado-redaccion" role="status" aria-live="polite"></p>
+
+        <details class="config">
+          <summary>Configuración de la conexión</summary>
+          <label class="campo">
+            <span>URL del webhook de Artifex</span>
+            <input id="cfg-webhook" type="url" placeholder="https://…/webhook/…" autocomplete="off">
+          </label>
+          <label class="campo">
+            <span>Clave compartida (opcional, la comprueba Artifex)</span>
+            <input id="cfg-clave" type="text" autocomplete="off" placeholder="p. ej. kanto-2026">
+          </label>
+          <label class="campo">
+            <span>URL pública de este periódico</span>
+            <input id="cfg-periodico" type="url" autocomplete="off">
+          </label>
+          <button class="boton boton--claro" id="btn-guardar-cfg">Guardar configuración</button>
+          <p class="nota">Se guarda solo en este navegador. <strong>Nunca</strong> pongas aquí el token de GitHub: el token vive dentro de Artifex.</p>
+          <div class="bookmarklet-caja">
+            <p>Arrastra este botón a tu barra de marcadores y púlsalo en <code>pokesoccer.com</code> cuando salga un aviso:</p>
+            <a id="bookmarklet" class="bookmarklet" href="#">📰 Enviar a Kanto</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="redaccion__vista">
+        <p class="redaccion__ante">Vista previa de la noticia</p>
+        <div id="vista-previa" class="vista-previa">
+          <p class="vista-previa__vacia">Escribe un aviso para ver la noticia maquetada.</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="redactor.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
