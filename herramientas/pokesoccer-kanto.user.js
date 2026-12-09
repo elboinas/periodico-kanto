@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      3.2.0
+// @version      3.3.0
 // @require      https://elboinas.github.io/periodico-kanto/herramientas/instantanea.js
 // @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
 // @match        https://pokesoccer.com/*
@@ -289,7 +289,17 @@
       var habia = crudo[k] !== undefined, previo = estado[k];
       crudo[k] = s; estado[k] = d; ultimo = d;
       if (habia) detectar(previo, d).forEach(function (e) { publicar(e); });
+      previaSiToca(d);
     }
+  }
+
+  // Previa automática: una por jornada (publicar() no repite el mismo texto + jornada)
+  function previaSiToca(d) {
+    if (!d || !d.league) return;
+    var r = d.league.round || 0;
+    var rival = rivalDeJornada(d, r);
+    if (!rival) return;
+    publicar({ tipo: 'previa', texto: 'Previa de la jornada ' + (r + 1) + ' (temporada ' + (d.league.season || 1) + '): ' + rival, jornada: r + 1 });
   }
   setInterval(revisarGuardado, INTERVALO_MS);
   revisarGuardado(); // primera lectura: solo memoriza, no publica
