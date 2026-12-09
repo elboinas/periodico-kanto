@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:35:41.108Z",
+  "actualizado": "2026-12-09T18:35:47.703Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -250,6 +250,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 1,
+      "tipo": "otro",
+      "texto": "note · Golduck, mejor jugador del partido"
+    },
     {
       "jornada": 1,
       "tipo": "aficion",
