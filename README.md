@@ -23,7 +23,7 @@ periodico-kanto/
     └── pokesoccer-kanto.user.js ← captura automática (Tampermonkey)
 ```
 
-> `partida.json` y `noticias.json` ya traen **datos reales de mi partida** (Atlético Paniagua, temporada 1, jornada 1). Para cambiar el nombre del club que usa el periódico, edita `club.nombre_fijo` en `partida.json`.
+> `partida.json` y `noticias.json` ya traen **datos reales de mi partida** (Aletico Paniagua, temporada 1, jornada 1). Para cambiar el nombre del club que usa el periódico, edita `club.nombre_fijo` en `partida.json`.
 
 **Qué se actualiza solo en la web:** la tabla de clasificación completa (Pos, Equipo, PJ, PG, PE, PP, GF, GC, DG, PTS y forma), los resultados de la jornada de todos los equipos, el calendario de la próxima, los fichajes (nuestros y del resto de la liga) y «La Grada», con el termómetro de la afición y sus mensajes más compartidos. Los formatos y ejemplos de cada evento están en [artifex/payloads-ejemplo.md](artifex/payloads-ejemplo.md).
 

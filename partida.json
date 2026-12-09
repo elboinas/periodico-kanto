@@ -6,9 +6,9 @@
     "color": "#d92626",
     "formacion": "4-3-3",
     "manager": "elptoboinas",
-    "nombre": "Atlético Paniagua",
+    "nombre": "Aletico Paniagua",
     "nombre_auto": false,
-    "nombre_fijo": "Atlético Paniagua"
+    "nombre_fijo": "Aletico Paniagua"
   },
   "temporada": 1,
   "jornada": 1,
@@ -190,7 +190,7 @@
     "tabla": [
       {
         "dg": 0,
-        "equipo": "Atlético Paniagua",
+        "equipo": "Aletico Paniagua",
         "gc": 0,
         "gf": 0,
         "pe": 0,
@@ -416,7 +416,7 @@
     "equipos": [
       {
         "color": "#d92626",
-        "nombre": "Atlético Paniagua",
+        "nombre": "Aletico Paniagua",
         "yo": true
       },
       {
@@ -586,7 +586,7 @@
       "jornada": 1,
       "partidos": [
         [
-          "Atlético Paniagua",
+          "Aletico Paniagua",
           "Club Pradera"
         ],
         [
@@ -625,7 +625,7 @@
       "id": "f-1-nos-arbok-862k",
       "tipo": "alta",
       "propio": true,
-      "club": "Atlético Paniagua",
+      "club": "Aletico Paniagua",
       "jugador": "Arbok",
       "especie": "Arbok",
       "precio": "€862K",
@@ -635,13 +635,13 @@
       "rareza": "común",
       "temporada": 1,
       "jornada": 1,
-      "texto": "Atlético Paniagua ficha a Arbok por €862K."
+      "texto": "Aletico Paniagua ficha a Arbok por €862K."
     },
     {
       "id": "f-1-nos-onix-414k",
       "tipo": "alta",
       "propio": true,
-      "club": "Atlético Paniagua",
+      "club": "Aletico Paniagua",
       "jugador": "Onix",
       "especie": "Onix",
       "precio": "€414K",
@@ -651,13 +651,13 @@
       "rareza": "común",
       "temporada": 1,
       "jornada": 1,
-      "texto": "Atlético Paniagua ficha a Onix por €414K."
+      "texto": "Aletico Paniagua ficha a Onix por €414K."
     },
     {
       "id": "f-1-nos-primeape-15m",
       "tipo": "alta",
       "propio": true,
-      "club": "Atlético Paniagua",
+      "club": "Aletico Paniagua",
       "jugador": "Primeape",
       "especie": "Primeape",
       "precio": "€1,5M",
@@ -667,7 +667,7 @@
       "rareza": "común",
       "temporada": 1,
       "jornada": 1,
-      "texto": "Atlético Paniagua ficha a Primeape por €1,5M."
+      "texto": "Aletico Paniagua ficha a Primeape por €1,5M."
     }
   ],
   "aficion": {
