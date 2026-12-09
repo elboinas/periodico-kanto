@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:35:02.150Z",
+  "actualizado": "2026-12-09T18:35:09.498Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -250,6 +250,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 1,
+      "tipo": "sobre",
+      "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
+    },
     {
       "jornada": 1,
       "tipo": "resultado",
