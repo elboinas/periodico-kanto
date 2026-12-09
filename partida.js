@@ -92,13 +92,20 @@
   }
 
   /* ---------- Fichajes (propios y del resto de la liga) ---------- */
+  // Id estable que no depende de cómo escriba el juego el nombre de nuestro club
+  function idDe(f) {
+    var limpio = function (s) { return norm(s).replace(/[^a-z0-9]+/g, ''); };
+    return 'f-' + (f.temporada || 0) + '-' + (f.propio ? 'nos' : limpio(f.club)) + '-' + limpio(f.jugador || f.especie) + '-' + limpio(f.precio);
+  }
+
   function fusionarFichajes(p, lista) {
-    var previos = p.fichajes || [];
+    var previos = (p.fichajes || []).map(function (f) { return Object.assign({}, f, { id: idDe(f) }); })
+      .filter(function (f, i, a) { return a.findIndex(function (g) { return g.id === f.id; }) === i; });
     var ids = {};
     previos.forEach(function (f) { ids[f.id] = true; });
     var nuevos = [];
     lista.forEach(function (f) {
-      var id = 'f-' + (f.temporada || 0) + '-' + norm(f.texto).replace(/[^a-z0-9]+/g, '-').slice(0, 60);
+      var id = idDe(f);
       if (ids[id]) return;
       ids[id] = true;
       var j = f.propio ? buscarJugador(p, f.especie || f.jugador) : null;
@@ -131,11 +138,11 @@
   function novedades(antes, despues) {
     antes = antes || {};
     var ra = antes.liga && antes.liga.resultados, rd = despues.liga && despues.liga.resultados;
-    var idsF = {}; (antes.fichajes || []).forEach(function (f) { idsF[f.id] = true; });
+    var idsF = {}; (antes.fichajes || []).forEach(function (f) { idsF[idDe(f)] = true; });
     var idsM = {}; ((antes.aficion && antes.aficion.mensajes) || []).forEach(function (m) { idsM[m.id] = true; });
     return {
       resultados: rd && (!ra || ra.jornada !== rd.jornada) ? rd : null,
-      fichajes: (despues.fichajes || []).filter(function (f) { return !idsF[f.id]; }),
+      fichajes: (despues.fichajes || []).filter(function (f) { return !idsF[idDe(f)]; }),
       mensajes: ((despues.aficion && despues.aficion.mensajes) || []).filter(function (m) { return !idsM[m.id]; })
     };
   }
@@ -161,9 +168,14 @@
       if (p.ejemplo) { p.ultimo_partido = null; p.racha = base.racha; p.historial = []; p.tramas = []; }
       // club.nombre_fijo (editable a mano en partida.json) manda sobre el nombre que traiga el juego
       var nombreFijo = p.club && p.club.nombre_fijo;
-      if (s.club && nombreFijo && s.club.nombre !== nombreFijo) {
-        s = renombrar(s, s.club.nombre, nombreFijo);
-        s.club.nombre_fijo = nombreFijo; s.club.nombre_auto = false;
+      if (s.club && nombreFijo) {
+        // El juego puede llamar al club de otra forma ("aletico paniagua") en la tabla, el calendario
+        // y los fichajes, aunque el bookmarklet ya haya corregido club.nombre: se cambian todas.
+        var autos = [s.club.nombre];
+        ((s.liga && s.liga.tabla) || []).forEach(function (f) { if (f.yo) autos.push(f.equipo); });
+        ((s.liga && s.liga.equipos) || []).forEach(function (e) { if (e.yo) autos.push(e.nombre); });
+        autos.forEach(function (a) { if (a && a !== nombreFijo) s = renombrar(s, a, nombreFijo); });
+        s.club.nombre = nombreFijo; s.club.nombre_fijo = nombreFijo; s.club.nombre_auto = false;
       }
       ['club', 'temporada', 'jornada', 'proximo_rival', 'clasificacion', 'rivales_directos', 'plantilla', 'economia']
         .forEach(function (k) { if (s[k] !== undefined) p[k] = s[k]; });
