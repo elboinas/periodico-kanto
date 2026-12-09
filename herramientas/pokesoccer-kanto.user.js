@@ -1,0 +1,355 @@
+// ==UserScript==
+// @name         PokéSoccer → El Periódico de Kanto
+// @namespace    periodico-kanto
+// @version      2.0.0
+// @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
+// @match        https://pokesoccer.com/*
+// @match        https://*.pokesoccer.com/*
+// @grant        GM_xmlhttpRequest
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_registerMenuCommand
+// @connect      *
+// @run-at       document-idle
+// ==/UserScript==
+
+/*
+ * CÓMO LEE TU PARTIDA
+ * -------------------
+ * PokéSoccer guarda la partida en el navegador (localStorage), en claves
+ * "pokesoccer_v5" (ranura 1) y similares, y la sincroniza con su nube.
+ * Este script NO toca nada: cada 2 segundos lee ese guardado y lo compara
+ * con la versión anterior. De las diferencias saca los eventos:
+ *
+ *   league.table[yo].pj sube        → partido jugado (marcador = goles a favor/en contra que han subido)
+ *   league.fx[jornada]              → quién era el rival
+ *   posición en league.table        → liderato / campeón
+ *   jugadores nuevos en xi/bench    → fichaje (o sobre, si a la vez baja "packs")
+ *   jugador con mismo id y otra sp  → evolución
+ *   mail[] crece                    → correo del club
+ *   mkt.offers crece                → alerta de mercado
+ *   league.season sube              → nueva temporada
+ *
+ * Además observa el aviso emergente #toast de la web (por si el juego avisa
+ * de algo que no se refleja en el guardado).
+ *
+ * Configuración: menú de Tampermonkey → "Kanto: configurar webhook".
+ * Modo "confirmar" (por defecto): te pregunta antes de publicar cada noticia.
+ */
+(function () {
+  'use strict';
+
+  var INTERVALO_MS = 2000;
+  var CLAVE_GUARDADO = /^pokesoccer_v\d+$/;
+
+  var cfg = {
+    webhook: GM_getValue('webhook', ''),
+    clave: GM_getValue('clave', ''),
+    modo: GM_getValue('modo', 'confirmar') // 'confirmar' | 'automatico'
+  };
+
+  GM_registerMenuCommand('Kanto: configurar webhook', function () {
+    var w = prompt('URL del webhook de Artifex:', cfg.webhook);
+    if (w === null) return;
+    var k = prompt('Clave compartida (opcional):', cfg.clave);
+    cfg.webhook = w.trim(); cfg.clave = (k || '').trim();
+    GM_setValue('webhook', cfg.webhook); GM_setValue('clave', cfg.clave);
+    pastilla('Configuración guardada');
+  });
+  GM_registerMenuCommand('Kanto: alternar modo automático / confirmar', function () {
+    cfg.modo = cfg.modo === 'automatico' ? 'confirmar' : 'automatico';
+    GM_setValue('modo', cfg.modo);
+    pastilla('Modo: ' + cfg.modo);
+  });
+
+  /* ------------------------------------------------------------------ */
+  /*  Utilidades sobre el guardado                                       */
+  /* ------------------------------------------------------------------ */
+
+  function nombre(sp) {
+    return String(sp || '').split('-').map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('-');
+  }
+
+  function rareza(j) {
+    var r = [];
+    if (j.tier === 'legend') r.push('legendario');
+    else if (j.tier === 'epic') r.push('épico');
+    else if (j.tier === 'rare') r.push('raro');
+    if (j.shiny) r.push('variocolor');
+    return r.join(' ');
+  }
+
+  function jugadores(d) {
+    var m = {};
+    [].concat(d.xi || [], d.bench || [], d.roster || [], d.squad || []).forEach(function (j) {
+      if (j && typeof j === 'object' && j.id != null) m[j.id] = j;
+    });
+    return m;
+  }
+
+  function miIndice(d) {
+    var t = (d.league && d.league.teams) || [];
+    for (var i = 0; i < t.length; i++) if (t[i] && t[i].me) return i;
+    return 0;
+  }
+
+  function nombreEquipo(d, i) {
+    var t = d.league.teams[i] || {};
+    return t.me ? (d.club || 'Mi club') : (t.name || 'el rival');
+  }
+
+  function posicion(d) {
+    var tab = (d.league && d.league.table) || [];
+    var yo = miIndice(d);
+    var orden = tab.map(function (f, i) {
+      return { i: i, pts: 3 * (f.g || 0) + (f.e || 0), dg: (f.gf || 0) - (f.gc || 0), gf: f.gf || 0 };
+    }).sort(function (a, b) { return b.pts - a.pts || b.dg - a.dg || b.gf - a.gf; });
+    for (var k = 0; k < orden.length; k++) if (orden[k].i === yo) return k + 1;
+    return null;
+  }
+
+  function rivalDeJornada(d, jornadaIdx) {
+    var fx = d.league && d.league.fx && d.league.fx[jornadaIdx];
+    var yo = miIndice(d);
+    if (!Array.isArray(fx)) return null;
+    for (var i = 0; i < fx.length; i++) {
+      var p = fx[i];
+      if (p[0] === yo) return nombreEquipo(d, p[1]);
+      if (p[1] === yo) return nombreEquipo(d, p[0]);
+    }
+    return null;
+  }
+
+  function textoDe(obj) {
+    if (obj == null) return '';
+    if (typeof obj === 'string') return obj;
+    var campos = ['title', 'titulo', 'subject', 'asunto', 't', 'txt', 'text', 'texto', 'body', 'msg', 'mensaje'];
+    var partes = campos.map(function (c) { return typeof obj[c] === 'string' ? obj[c] : ''; }).filter(Boolean);
+    if (partes.length) return partes.join(': ');
+    return Object.keys(obj).map(function (k) { return typeof obj[k] === 'string' ? obj[k] : ''; }).filter(Boolean).join(' · ');
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Comparación de dos guardados → lista de eventos                    */
+  /* ------------------------------------------------------------------ */
+
+  function detectar(a, b) {
+    var ev = [];
+    if (!a || !b || !b.league || !a.league) return ev;
+    var yo = miIndice(b);
+    var jornada = (b.league.round || 0);
+
+    // 1) Partido(s) jugado(s)
+    var fa = (a.league.table || [])[yo] || {}, fb = (b.league.table || [])[yo] || {};
+    var dpj = (fb.pj || 0) - (fa.pj || 0);
+    if (dpj === 1) {
+      var gf = (fb.gf || 0) - (fa.gf || 0), gc = (fb.gc || 0) - (fa.gc || 0);
+      var rival = rivalDeJornada(b, a.league.round || 0);
+      var res = gf > gc ? 'Victoria' : gf < gc ? 'Derrota' : 'Empate';
+      ev.push({
+        tipo: 'resultado',
+        texto: res + ' ' + gf + '-' + gc + (rival ? ' contra ' + rival : '') + ' en la jornada ' + ((a.league.round || 0) + 1),
+        jornada: (a.league.round || 0) + 1,
+        datos: { marcador: gf + '-' + gc, rival: rival }
+      });
+      ev = ev.concat(rachas(res, b));
+    } else if (dpj > 1) {
+      ev.push({
+        tipo: 'otro',
+        texto: 'Se han disputado ' + dpj + ' jornadas: ' + ((fb.g || 0) - (fa.g || 0)) + ' victorias, ' +
+          ((fb.e || 0) - (fa.e || 0)) + ' empates y ' + ((fb.p || 0) - (fa.p || 0)) + ' derrotas',
+        jornada: jornada
+      });
+    }
+
+    // 2) Liderato
+    var pa = posicion(a), pb = posicion(b);
+    if (dpj > 0 && pb === 1 && pa !== 1 && (fb.pj || 0) >= 3) {
+      ev.push({ tipo: 'racha', texto: '¡Líderes de la liga tras la jornada ' + jornada + '!', jornada: jornada });
+    }
+
+    // 3) Nueva temporada (¿campeones?)
+    if ((b.league.season || 0) > (a.league.season || 0)) {
+      if (pa === 1) ev.push({ tipo: 'racha', texto: '¡Campeones de liga en la temporada ' + a.league.season + '!', jornada: jornada });
+      ev.push({ tipo: 'otro', texto: 'Arranca la temporada ' + b.league.season + ' de la liga', jornada: 1 });
+    }
+
+    // 4) Jugadores: fichajes, sobres, evoluciones
+    var ja = jugadores(a), jb = jugadores(b);
+    var abrioSobre = (b.packs || 0) < (a.packs || 0);
+    Object.keys(jb).forEach(function (id) {
+      var n = jb[id], v = ja[id];
+      if (!v) {
+        var r = rareza(n);
+        ev.push(abrioSobre
+          ? { tipo: 'sobre', texto: 'Has abierto un sobre: ¡' + nombre(n.sp) + (r ? ' ' + r : '') + '!', datos: { pokemon: nombre(n.sp) }, jornada: jornada }
+          : { tipo: 'fichaje', texto: '¡Has fichado a ' + nombre(n.sp) + (r ? ' (' + r + ')' : '') + '!', datos: { pokemon: nombre(n.sp) }, jornada: jornada });
+      } else if (v.sp && n.sp && v.sp !== n.sp) {
+        ev.push({ tipo: 'evolucion', texto: nombre(v.sp) + ' ha evolucionado a ' + nombre(n.sp), datos: { pokemon: nombre(n.sp) }, jornada: jornada });
+      } else {
+        // Lesiones: cualquier campo nuevo tipo inj/lesion/baja con valor "verdadero"
+        Object.keys(n).forEach(function (k) {
+          if (/inj|lesi|baja|hurt/i.test(k) && n[k] && !v[k]) {
+            ev.push({ tipo: 'lesion', texto: nombre(n.sp) + ' se ha lesionado' + (typeof n[k] === 'number' ? ': baja de ' + n[k] + ' jornadas' : ''), datos: { pokemon: nombre(n.sp) }, jornada: jornada });
+          }
+        });
+      }
+    });
+    if ((b.packs || 0) > (a.packs || 0)) {
+      ev.push({ tipo: 'sobre', texto: 'Has conseguido ' + (b.packs - a.packs) + ' sobre(s) nuevo(s) para abrir', jornada: jornada });
+    }
+
+    // 5) Correo del club
+    var ma = (a.mail || []).map(function (m) { return JSON.stringify(m); });
+    (b.mail || []).forEach(function (m) {
+      if (ma.indexOf(JSON.stringify(m)) === -1) {
+        var t = textoDe(m);
+        if (t) ev.push({ tipo: null, texto: t.slice(0, 600), jornada: jornada });
+      }
+    });
+
+    // 6) Mercado
+    var oa = ((a.mkt && a.mkt.offers) || []).map(function (o) { return JSON.stringify(o); });
+    ((b.mkt && b.mkt.offers) || []).forEach(function (o) {
+      if (oa.indexOf(JSON.stringify(o)) === -1) {
+        var sp = o && (o.sp || (o.p && o.p.sp) || (o.player && o.player.sp));
+        var precio = o && (o.price || o.precio || o.coste || o.cost);
+        ev.push({
+          tipo: 'mercado',
+          texto: 'Alerta de mercado: ' + (sp ? nombre(sp) : textoDe(o) || 'nueva oferta') + (precio ? ' por ' + precio + ' monedas' : ''),
+          datos: sp ? { pokemon: nombre(sp) } : undefined,
+          jornada: jornada
+        });
+      }
+    });
+
+    return ev;
+  }
+
+  // Rachas: se llevan en la memoria del userscript
+  function rachas(res, d) {
+    var r = GM_getValue('racha', { tipo: null, n: 0 });
+    if (r.tipo === res) r.n++; else r = { tipo: res, n: 1 };
+    GM_setValue('racha', r);
+    if (res === 'Victoria' && (r.n === 3 || r.n === 5 || r.n === 10)) {
+      return [{ tipo: 'racha', texto: 'Racha de ' + r.n + ' victorias seguidas', jornada: d.league.round }];
+    }
+    if (res === 'Derrota' && r.n === 3) {
+      return [{ tipo: 'otro', texto: 'Crisis en el club: 3 derrotas seguidas', jornada: d.league.round }];
+    }
+    return [];
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Vigilancia del guardado                                            */
+  /* ------------------------------------------------------------------ */
+
+  var crudo = {}, estado = {};
+
+  function revisarGuardado() {
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (!CLAVE_GUARDADO.test(k)) continue;
+      var s = localStorage.getItem(k);
+      if (s === crudo[k]) continue;
+      var d;
+      try { d = JSON.parse(s); } catch (e) { continue; }
+      if (crudo[k] !== undefined) {
+        detectar(estado[k], d).forEach(function (e) { publicar(e); });
+      }
+      crudo[k] = s; estado[k] = d;
+    }
+  }
+  setInterval(revisarGuardado, INTERVALO_MS);
+  revisarGuardado(); // primera lectura: solo memoriza, no publica
+
+  /* Aviso emergente #toast de la web --------------------------------- */
+  var toast = document.getElementById('toast');
+  if (toast) {
+    var ultimoToast = '';
+    new MutationObserver(function () {
+      var t = (toast.innerText || '').replace(/\s+/g, ' ').trim();
+      if (!t || t === ultimoToast || toast.style.opacity === '0') return;
+      ultimoToast = t;
+      // Solo avisos con pinta de noticia (evita "Guardado", etc.)
+      if (/fich|sobre|victori|derrot|empat|gol|supert|lesi|evolu|nivel|mercado|oferta|racha|campe|ascen|l[ií]der/i.test(t)) {
+        publicar({ tipo: null, texto: t, jornada: null, origenAviso: 'toast' });
+      }
+    }).observe(toast, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['style', 'class'] });
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Publicación                                                        */
+  /* ------------------------------------------------------------------ */
+
+  var enviados = GM_getValue('enviados', []); // evita duplicados entre recargas
+
+  function publicar(e) {
+    var firma = e.texto + '|' + (e.jornada || '');
+    if (enviados.indexOf(firma) !== -1) return;
+    enviados.push(firma);
+    enviados = enviados.slice(-200);
+    GM_setValue('enviados', enviados);
+    if (cfg.modo === 'automatico') enviar(e);
+    else pastilla(e.texto, e);
+  }
+
+  function enviar(e) {
+    if (!cfg.webhook) { pastilla('Configura primero el webhook (menú de Tampermonkey).'); return; }
+    var ev = {
+      version: 1,
+      origen: location.hostname,
+      via: 'userscript',
+      capturado: new Date().toISOString(),
+      texto_crudo: e.texto,
+      jornada: e.jornada || null,
+      url: location.origin + location.pathname
+    };
+    if (e.tipo) ev.tipo = e.tipo;
+    if (e.datos) ev.datos = e.datos;
+    if (cfg.clave) ev.clave = cfg.clave;
+    GM_xmlhttpRequest({
+      method: 'POST',
+      url: cfg.webhook,
+      headers: { 'Content-Type': 'application/json' },
+      data: JSON.stringify(ev),
+      onload: function (r) { pastilla(r.status < 300 ? '📰 Enviado a Kanto' : 'Artifex respondió ' + r.status); },
+      onerror: function () { pastilla('No se pudo contactar con Artifex'); }
+    });
+  }
+
+  /* Pastillas flotantes ------------------------------------------------ */
+  var caja = document.createElement('div');
+  caja.id = 'kanto-pastillas';
+  caja.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:2147483647;display:flex;flex-direction:column;gap:6px;max-width:340px;font:14px/1.35 Georgia,serif';
+  document.body.appendChild(caja);
+
+  function pastilla(msg, evento) {
+    var p = document.createElement('div');
+    p.style.cssText = 'background:#f4ecd8;color:#1b1a17;border:2px solid #1b1a17;box-shadow:3px 3px 0 #c8102e;padding:8px 10px';
+    var s = document.createElement('div');
+    s.textContent = (evento ? '📰 ' : '') + msg;
+    p.appendChild(s);
+    if (evento) {
+      var fila = document.createElement('div');
+      fila.style.cssText = 'margin-top:6px;display:flex;gap:6px';
+      var si = boton('Publicar', '#c8102e', '#fff');
+      var no = boton('Ignorar', 'transparent', '#1b1a17');
+      si.onclick = function () { enviar(evento); p.remove(); };
+      no.onclick = function () { p.remove(); };
+      fila.appendChild(si); fila.appendChild(no); p.appendChild(fila);
+    }
+    caja.appendChild(p);
+    setTimeout(function () { p.remove(); }, evento ? 60000 : 4000);
+  }
+
+  function boton(txt, bg, color) {
+    var b = document.createElement('button');
+    b.textContent = txt;
+    b.style.cssText = 'border:1px solid #1b1a17;background:' + bg + ';color:' + color + ';padding:3px 10px;cursor:pointer;font:inherit';
+    return b;
+  }
+
+  // Para pruebas desde la consola de Tampermonkey
+  window.__kantoDetectar = detectar;
+})();
