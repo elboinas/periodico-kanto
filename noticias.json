@@ -1,7 +1,71 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T17:00:00Z",
+  "actualizado": "2026-12-09T17:43:06.706Z",
   "noticias": [
+    {
+      "id": "nk-20261209-i5qg6h",
+      "fecha": "2026-12-09T17:42:59.440Z",
+      "jornada": 1,
+      "seccion": "mercado",
+      "titular": "Arbok firma y llega para revolucionar el once",
+      "subtitulo": "La dirección deportiva cierra la operación en un tiempo récord.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Arbok es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Arbok por €862K!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Veneno a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Arbok se suma a un vestuario en el que ya brillan Capitán Charizard, Alakazam y Ninetales.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Arbok responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Arbok",
+      "tipo_elemental": "veneno",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Veneno",
+        "Arbok"
+      ],
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "desconocida",
+        "texto_crudo": "¡Has fichado a Arbok por €862K!"
+      }
+    },
+    {
+      "id": "nk-20261209-1oodhl5",
+      "fecha": "2026-12-09T17:42:59.440Z",
+      "jornada": 1,
+      "seccion": "mercado",
+      "titular": "Onix firma y llega para revolucionar el once",
+      "subtitulo": "La dirección deportiva cierra la operación en un tiempo récord.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Onix es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Onix por €414K!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Roca a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Onix se suma a un vestuario en el que ya brillan Capitán Charizard, Alakazam y Ninetales.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Onix responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Onix",
+      "tipo_elemental": "roca",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Roca",
+        "Onix"
+      ],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "desconocida",
+        "texto_crudo": "¡Has fichado a Onix por €414K!"
+      }
+    },
     {
       "id": "nk-20261209-aficion-1u3j5z9",
       "fecha": "2026-12-09T11:45:00.000Z",
@@ -22,9 +86,19 @@
         "La herida viene de lejos: abonos pagados por media grada cerrada «por obras», un césped en el que «los Diglett hacen hoyos y nadie los tapa» y una camiseta sin patrocinador. Pero entre tanto enfado asoma una rendija: @pidgey_vuela_alto promete que, si alguien arregla el estadio, «volveremos».",
         "El mensaje es claro: la paciencia está bajo mínimos y la afición pide hechos, no palabras. El míster elptoboinas tiene deberes dentro y fuera del campo, y el primero es ganarse a su propia grada."
       ],
-      "etiquetas": ["La Grada", "Afición", "@nidoran_f_socia", "@caterpie_dice_la_verdad", "@pidgey_vuela_alto"],
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@nidoran_f_socia",
+        "@caterpie_dice_la_verdad",
+        "@pidgey_vuela_alto"
+      ],
       "firma": "Voz del Estadio",
-      "fuente": { "origen": "pokesoccer.com", "via": "cronista", "texto_crudo": "11 mensajes de la red social del club (temporada 1, pretemporada)" }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "11 mensajes de la red social del club (temporada 1, pretemporada)"
+      }
     },
     {
       "id": "nk-20261209-previa-liga-j1",
@@ -46,9 +120,18 @@
         "El partido más igualado sobre el papel es el Ciudad Plateada CF – Inter Orquídea, con apenas 4 puntos de media de diferencia. En el otro extremo, el Real Unión Islas Naranja recibe al Club Escarcha con 14 puntos de ventaja en la media.",
         "Y en medio de todos ellos, el Atlético Paniagua: el club con la plantilla más modesta de la liga, una afición en pie de guerra y un debut ante el Club Pradera, un 5-4-1 de Tierra y Roca que no regala nada."
       ],
-      "etiquetas": ["La Liga", "Jornada 1", "Real Unión Islas Naranja", "Unión Celeste"],
+      "etiquetas": [
+        "La Liga",
+        "Jornada 1",
+        "Real Unión Islas Naranja",
+        "Unión Celeste"
+      ],
       "firma": "Sección de Liga · Meseta Añil",
-      "fuente": { "origen": "pokesoccer.com", "via": "cronista", "texto_crudo": "Calendario de la jornada 1" }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Calendario de la jornada 1"
+      }
     },
     {
       "id": "nk-20261209-fichajes-verano",
@@ -69,9 +152,18 @@
         "Primeape, defensa central de media 68, es la operación estrella y el fichaje más caro del verano. Arbok (65) se adueña del lateral derecho y Onix (61) ocupará el izquierdo: una línea defensiva rehecha casi por completo.",
         "Con las arcas tiritando tras la operación, el club confía en que la defensa nueva y la pegada de Charizard y Alakazam basten para competir desde el primer día."
       ],
-      "etiquetas": ["Fichajes", "Primeape", "Arbok", "Onix"],
+      "etiquetas": [
+        "Fichajes",
+        "Primeape",
+        "Arbok",
+        "Onix"
+      ],
       "firma": "Sección de Mercado · Ciudad Azulona",
-      "fuente": { "origen": "pokesoccer.com", "via": "sincronizacion", "texto_crudo": "Atlético Paniagua ficha a Primeape por €1,5M. · Onix por €414K. · Arbok por €862K." }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "sincronizacion",
+        "texto_crudo": "Atlético Paniagua ficha a Primeape por €1,5M. · Onix por €414K. · Arbok por €862K."
+      }
     },
     {
       "id": "nk-20261209-previa-j1",
@@ -93,9 +185,18 @@
       "marcador": null,
       "supertecnica": null,
       "rival": "Club Pradera",
-      "etiquetas": ["Jornada 1", "Club Pradera", "Charizard", "Alakazam"],
+      "etiquetas": [
+        "Jornada 1",
+        "Club Pradera",
+        "Charizard",
+        "Alakazam"
+      ],
       "firma": "Redacción · Ciudad Verde",
-      "fuente": { "origen": "pokesoccer.com", "via": "sincronizacion", "texto_crudo": "Temporada 1, jornada 1: Atlético Paniagua contra Club Pradera" }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "sincronizacion",
+        "texto_crudo": "Temporada 1, jornada 1: Atlético Paniagua contra Club Pradera"
+      }
     }
   ]
 }

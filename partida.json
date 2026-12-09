@@ -1,74 +1,846 @@
-{"version":1,"actualizado":"2026-12-09T11:45:00.000Z","ejemplo":false,
-"club":{"nombre":"Atlético Paniagua","nombre_auto":false,"manager":"elptoboinas","color":"#d92626","formacion":"4-3-3","nombre_fijo":"Atlético Paniagua"},
-"temporada":1,"jornada":1,"proximo_rival":"Club Pradera","ultimo_partido":null,"racha":{"actual":null,"n":0,"ultimos":[]},
-"clasificacion":{"posicion":null,"puntos":0,"pj":0,"g":0,"e":0,"p":0,"gf":0,"gc":0,"equipos":16,"top":[]},
-"rivales_directos":[],
-"plantilla":[
-{"nombre":"Poliwrath","especie":"Poliwrath","posicion":"POR","media":61,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Onix","especie":"Onix","posicion":"LI","media":61,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Kangaskhan","especie":"Kangaskhan","posicion":"DC","media":62,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Eevee","especie":"Eevee","posicion":"MC","media":60,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Arbok","especie":"Arbok","posicion":"LD","media":65,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Ninetales","especie":"Ninetales","posicion":"MC","media":67,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Exeggutor","especie":"Exeggutor","posicion":"MCD","media":60,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Hypno","especie":"Hypno","posicion":"MC","media":64,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Golduck","especie":"Golduck","posicion":"EI","media":66,"rareza":"común","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Charizard","especie":"Charizard","posicion":"DC","media":75,"rareza":"inicial","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Alakazam","especie":"Alakazam","posicion":"DC","media":75,"rareza":"épico","shiny":false,"titular":true,"estado":"ok","baja_jornadas":null},
-{"nombre":"Primeape","especie":"Primeape","posicion":"DFC","media":68,"rareza":"común","shiny":false,"titular":false,"estado":"ok","baja_jornadas":null}],
-"enfermeria":[],"economia":{"dinero":22.24,"sobres":0},
-"tramas":[{"id":"debut-liga","texto":"Debut liguero ante Club Pradera","estado":"abierta","origen":"ia"},{"id":"grada-indignada","texto":"La afición, en pie de guerra con el club","estado":"abierta","origen":"ia"}],
-"historial":[],
-"liga":{
-"tabla":[
-{"pos":1,"equipo":"Atlético Paniagua","yo":true,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":2,"equipo":"Real Unión Islas Naranja","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":3,"equipo":"Unión Celeste","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":4,"equipo":"Ciudad Plateada CF","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":5,"equipo":"Azafrán FC","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":6,"equipo":"SS Carmín","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":7,"equipo":"Juventudes Paleta CF","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":8,"equipo":"Isla Canela Balonpié","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":9,"equipo":"Deportivo Lavanda","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":10,"equipo":"Fucsia CF","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":11,"equipo":"Atlético Ciudad Verde","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":12,"equipo":"Casinos Azulona CF","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":13,"equipo":"Inter Orquídea","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":14,"equipo":"Athletic Arena","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":15,"equipo":"Club Escarcha","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]},
-{"pos":16,"equipo":"Club Pradera","yo":false,"pj":0,"pg":0,"pe":0,"pp":0,"gf":0,"gc":0,"dg":0,"pts":0,"forma":[]}],
-"equipos":[
-{"nombre":"Atlético Paniagua","yo":true,"color":"#d92626"},
-{"nombre":"Real Unión Islas Naranja","media":99,"tipos":["Volador"],"color":"#f97316","formacion":"4-3-3","elite":true},
-{"nombre":"Unión Celeste","media":99,"tipos":["Agua"],"color":"#1e3a8a","formacion":"4-3-3","elite":true},
-{"nombre":"Ciudad Plateada CF","media":88,"tipos":["Roca","Tierra"],"color":"#6b7280","formacion":"4-2-3-1","elite":true},
-{"nombre":"Azafrán FC","media":87,"tipos":["Psíquico","Fantasma"],"color":"#a21caf","formacion":"4-3-3","elite":true},
-{"nombre":"SS Carmín","media":90,"tipos":["Eléctrico","Normal"],"color":"#7c3aed","formacion":"3-5-2","elite":true},
-{"nombre":"Juventudes Paleta CF","media":85,"tipos":["Normal"],"color":"#166534","formacion":"3-5-2","elite":true},
-{"nombre":"Isla Canela Balonpié","media":70,"tipos":["Fuego"],"color":"#b91c1c","formacion":"4-3-1-2","elite":true},
-{"nombre":"Deportivo Lavanda","media":78,"tipos":["Bicho"],"color":"#d97706","formacion":"4-5-1","elite":false},
-{"nombre":"Fucsia CF","media":81,"tipos":["Dragón","Volador"],"color":"#2563eb","formacion":"4-1-2-1-2","elite":false},
-{"nombre":"Atlético Ciudad Verde","media":75,"tipos":["Psíquico","Eléctrico"],"color":"#059669","formacion":"5-4-1","elite":false},
-{"nombre":"Casinos Azulona CF","media":76,"tipos":["Planta","Hada"],"color":"#d97706","formacion":"4-3-3","elite":false},
-{"nombre":"Inter Orquídea","media":84,"tipos":["Agua","Hielo"],"color":"#7c3aed","formacion":"4-3-3","elite":false},
-{"nombre":"Athletic Arena","media":82,"tipos":["Normal","Psíquico"],"color":"#c0392b","formacion":"3-5-2","elite":false},
-{"nombre":"Club Escarcha","media":85,"tipos":["Veneno","Bicho"],"color":"#2563eb","formacion":"4-5-1","elite":false},
-{"nombre":"Club Pradera","media":79,"tipos":["Tierra","Roca"],"color":"#059669","formacion":"5-4-1","elite":false}],
-"resultados":null,"forma":{},
-"siguiente":{"jornada":1,"partidos":[["Atlético Paniagua","Club Pradera"],["Real Unión Islas Naranja","Club Escarcha"],["Unión Celeste","Athletic Arena"],["Ciudad Plateada CF","Inter Orquídea"],["Azafrán FC","Casinos Azulona CF"],["SS Carmín","Atlético Ciudad Verde"],["Juventudes Paleta CF","Fucsia CF"],["Isla Canela Balonpié","Deportivo Lavanda"]]}},
-"fichajes":[
-{"id":"f-1-atletico-paniagua-ficha-a-arbok-por-862k-","tipo":"alta","propio":true,"club":"Atlético Paniagua","jugador":"Arbok","especie":"Arbok","precio":"€862K","shiny":false,"posicion":"LD","media":65,"rareza":"común","temporada":1,"jornada":1,"texto":"Atlético Paniagua ficha a Arbok por €862K."},
-{"id":"f-1-atletico-paniagua-ficha-a-onix-por-414k-","tipo":"alta","propio":true,"club":"Atlético Paniagua","jugador":"Onix","especie":"Onix","precio":"€414K","shiny":false,"posicion":"LI","media":61,"rareza":"común","temporada":1,"jornada":1,"texto":"Atlético Paniagua ficha a Onix por €414K."},
-{"id":"f-1-atletico-paniagua-ficha-a-primeape-por-1-5m-","tipo":"alta","propio":true,"club":"Atlético Paniagua","jugador":"Primeape","especie":"Primeape","precio":"€1,5M","shiny":false,"posicion":"DFC","media":68,"rareza":"común","temporada":1,"jornada":1,"texto":"Atlético Paniagua ficha a Primeape por €1,5M."}],
-"aficion":{"termometro":"indignada","mensajes":[
-{"id":"1796833754534.6865","autor":"Pidgey","usuario":"pidgey_vuela_alto","texto":"Malvendieron a nuestros mejores jugadores por cuatro duros. Vergüenza.","animo":-1,"likes":326,"compartidos":20,"temporada":1,"jornada":1},
-{"id":"1796833754534.3848","autor":"Caterpie","usuario":"caterpie_dice_la_verdad","texto":"Nuevo mánager, misma basura. Este club me da igual quien lo dirija: lo odio.","animo":-1,"likes":379,"compartidos":27,"temporada":1,"jornada":1},
-{"id":"1796833754534.141","autor":"Zubat","usuario":"zubat_nocturno","texto":"La antigua directiva ARRUINÓ el club. Años de historia tirados a la basura.","animo":-1,"likes":226,"compartidos":13,"temporada":1,"jornada":1},
-{"id":"1796833754533.9053","autor":"Jigglypuff","usuario":"jiggly_canta_goles","texto":"Ningún patrocinador quiere poner su nombre en nuestra camiseta. ¿Normal? Con esa directiva sí.","animo":-1,"likes":252,"compartidos":22,"temporada":1,"jornada":1},
-{"id":"1796833754533.8845","autor":"Spearow","usuario":"spearow_critico","texto":"Nuevo mánager: elptoboinas. A ver si este no nos roba también.","animo":-1,"likes":334,"compartidos":24,"temporada":1,"jornada":1},
-{"id":"1796833754533.492","autor":"Vulpix","usuario":"vulpix_6colas","texto":"El césped está tan mal que los Diglett hacen hoyos y nadie los tapa.","animo":-1,"likes":211,"compartidos":16,"temporada":1,"jornada":1},
-{"id":"1796833754533.4238","autor":"Nidoran♀","usuario":"nidoran_f_socia","texto":"Las gradas se caen a trozos y los vestuarios huelen a Grimer. ¿En qué se gastaron el dinero?","animo":-1,"likes":415,"compartidos":14,"temporada":1,"jornada":1},
-{"id":"1796833754533.3662","autor":"Jigglypuff","usuario":"jiggly_canta_goles","texto":"Me estafaron con el abono de temporada: lo pagué y cerraron media grada \"por obras\" que nunca hicieron.","animo":-1,"likes":185,"compartidos":24,"temporada":1,"jornada":1},
-{"id":"1796833754533.2163","autor":"Paras","usuario":"paras_de_grada","texto":"Vendieron entradas falsas para el derbi. Mi hijo lloró en la puerta del estadio.","animo":-1,"likes":362,"compartidos":15,"temporada":1,"jornada":1},
-{"id":"1796833754533.1968","autor":"Pidgey","usuario":"pidgey_vuela_alto","texto":"Si alguien de la nueva gestión lee esto: arreglad el estadio y volveremos. Lo prometo.","animo":-1,"likes":324,"compartidos":27,"temporada":1,"jornada":1},
-{"id":"1796833754533.0815","autor":"Mankey","usuario":"mankey_furioso","texto":"Llevo 40 años de socia y nunca vi al club tan hundido. Ojalá esto cambie.","animo":-1,"likes":175,"compartidos":20,"temporada":1,"jornada":1}]}}
+{
+  "version": 1,
+  "actualizado": "2026-12-09T17:43:06.706Z",
+  "ejemplo": false,
+  "club": {
+    "color": "#d92626",
+    "formacion": "4-3-3",
+    "manager": "elptoboinas",
+    "nombre": "Atlético Paniagua",
+    "nombre_auto": false
+  },
+  "temporada": 1,
+  "jornada": 1,
+  "proximo_rival": "Club Pradera",
+  "ultimo_partido": null,
+  "racha": {
+    "actual": null,
+    "n": 0,
+    "ultimos": []
+  },
+  "clasificacion": {
+    "e": 0,
+    "equipos": 16,
+    "g": 0,
+    "gc": 0,
+    "gf": 0,
+    "p": 0,
+    "pj": 0,
+    "posicion": null,
+    "puntos": 0,
+    "top": []
+  },
+  "rivales_directos": [],
+  "plantilla": [
+    {
+      "baja_jornadas": null,
+      "especie": "Poliwrath",
+      "estado": "ok",
+      "media": 61,
+      "nombre": "Poliwrath",
+      "posicion": "POR",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Onix",
+      "estado": "ok",
+      "media": 61,
+      "nombre": "Onix",
+      "posicion": "LI",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Kangaskhan",
+      "estado": "ok",
+      "media": 62,
+      "nombre": "Kangaskhan",
+      "posicion": "DC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Eevee",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Eevee",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Arbok",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Arbok",
+      "posicion": "LD",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Ninetales",
+      "estado": "ok",
+      "media": 67,
+      "nombre": "Ninetales",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Exeggutor",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Exeggutor",
+      "posicion": "MCD",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Hypno",
+      "estado": "ok",
+      "media": 64,
+      "nombre": "Hypno",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Golduck",
+      "estado": "ok",
+      "media": 66,
+      "nombre": "Golduck",
+      "posicion": "EI",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Charizard",
+      "estado": "ok",
+      "media": 75,
+      "nombre": "Capitán Charizard",
+      "posicion": "DC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Alakazam",
+      "estado": "ok",
+      "media": 75,
+      "nombre": "Alakazam",
+      "posicion": "DC",
+      "rareza": "épico",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Primeape",
+      "estado": "ok",
+      "media": 68,
+      "nombre": "Primeape",
+      "posicion": "DFC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    }
+  ],
+  "enfermeria": [],
+  "economia": {
+    "dinero": 22.24,
+    "sobres": 0
+  },
+  "tramas": [
+    {
+      "id": "debut-liga",
+      "texto": "Debut liguero ante Club Pradera",
+      "estado": "abierta",
+      "origen": "ia"
+    },
+    {
+      "id": "grada-indignada",
+      "texto": "La afición, en pie de guerra con el club",
+      "estado": "abierta",
+      "origen": "ia"
+    }
+  ],
+  "historial": [],
+  "liga": {
+    "tabla": [
+      {
+        "dg": 0,
+        "equipo": "aletico paniagua",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 1,
+        "pp": 0,
+        "pts": 0,
+        "yo": true,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Real Unión Islas Naranja",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 2,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Unión Celeste",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 3,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Ciudad Plateada CF",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 4,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Azafrán FC",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 5,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "SS Carmín",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 6,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Juventudes Paleta CF",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 7,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Isla Canela Balonpié",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 8,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Deportivo Lavanda",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 9,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Fucsia CF",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 10,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Atlético Ciudad Verde",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 11,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Casinos Azulona CF",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 12,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Inter Orquídea",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 13,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Athletic Arena",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 14,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Club Escarcha",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 15,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      },
+      {
+        "dg": 0,
+        "equipo": "Club Pradera",
+        "gc": 0,
+        "gf": 0,
+        "pe": 0,
+        "pg": 0,
+        "pj": 0,
+        "pos": 16,
+        "pp": 0,
+        "pts": 0,
+        "yo": false,
+        "forma": []
+      }
+    ],
+    "equipos": [
+      {
+        "color": "#d92626",
+        "nombre": "aletico paniagua",
+        "yo": true
+      },
+      {
+        "color": "#f97316",
+        "elite": true,
+        "formacion": "4-3-3",
+        "media": 99,
+        "nombre": "Real Unión Islas Naranja",
+        "tipos": [
+          "Volador"
+        ]
+      },
+      {
+        "color": "#1e3a8a",
+        "elite": true,
+        "formacion": "4-3-3",
+        "media": 99,
+        "nombre": "Unión Celeste",
+        "tipos": [
+          "Agua"
+        ]
+      },
+      {
+        "color": "#6b7280",
+        "elite": true,
+        "formacion": "4-2-3-1",
+        "media": 88,
+        "nombre": "Ciudad Plateada CF",
+        "tipos": [
+          "Roca",
+          "Tierra"
+        ]
+      },
+      {
+        "color": "#a21caf",
+        "elite": true,
+        "formacion": "4-3-3",
+        "media": 87,
+        "nombre": "Azafrán FC",
+        "tipos": [
+          "Psíquico",
+          "Fantasma"
+        ]
+      },
+      {
+        "color": "#7c3aed",
+        "elite": true,
+        "formacion": "3-5-2",
+        "media": 90,
+        "nombre": "SS Carmín",
+        "tipos": [
+          "Eléctrico",
+          "Normal"
+        ]
+      },
+      {
+        "color": "#166534",
+        "elite": true,
+        "formacion": "3-5-2",
+        "media": 85,
+        "nombre": "Juventudes Paleta CF",
+        "tipos": [
+          "Normal"
+        ]
+      },
+      {
+        "color": "#b91c1c",
+        "elite": true,
+        "formacion": "4-3-1-2",
+        "media": 70,
+        "nombre": "Isla Canela Balonpié",
+        "tipos": [
+          "Fuego"
+        ]
+      },
+      {
+        "color": "#d97706",
+        "elite": false,
+        "formacion": "4-5-1",
+        "media": 78,
+        "nombre": "Deportivo Lavanda",
+        "tipos": [
+          "Bicho"
+        ]
+      },
+      {
+        "color": "#2563eb",
+        "elite": false,
+        "formacion": "4-1-2-1-2",
+        "media": 81,
+        "nombre": "Fucsia CF",
+        "tipos": [
+          "Dragón",
+          "Volador"
+        ]
+      },
+      {
+        "color": "#059669",
+        "elite": false,
+        "formacion": "5-4-1",
+        "media": 75,
+        "nombre": "Atlético Ciudad Verde",
+        "tipos": [
+          "Psíquico",
+          "Eléctrico"
+        ]
+      },
+      {
+        "color": "#d97706",
+        "elite": false,
+        "formacion": "4-3-3",
+        "media": 76,
+        "nombre": "Casinos Azulona CF",
+        "tipos": [
+          "Planta",
+          "Hada"
+        ]
+      },
+      {
+        "color": "#7c3aed",
+        "elite": false,
+        "formacion": "4-3-3",
+        "media": 84,
+        "nombre": "Inter Orquídea",
+        "tipos": [
+          "Agua",
+          "Hielo"
+        ]
+      },
+      {
+        "color": "#c0392b",
+        "elite": false,
+        "formacion": "3-5-2",
+        "media": 82,
+        "nombre": "Athletic Arena",
+        "tipos": [
+          "Normal",
+          "Psíquico"
+        ]
+      },
+      {
+        "color": "#2563eb",
+        "elite": false,
+        "formacion": "4-5-1",
+        "media": 85,
+        "nombre": "Club Escarcha",
+        "tipos": [
+          "Veneno",
+          "Bicho"
+        ]
+      },
+      {
+        "color": "#059669",
+        "elite": false,
+        "formacion": "5-4-1",
+        "media": 79,
+        "nombre": "Club Pradera",
+        "tipos": [
+          "Tierra",
+          "Roca"
+        ]
+      }
+    ],
+    "resultados": null,
+    "forma": {},
+    "siguiente": {
+      "jornada": 1,
+      "partidos": [
+        [
+          "aletico paniagua",
+          "Club Pradera"
+        ],
+        [
+          "Real Unión Islas Naranja",
+          "Club Escarcha"
+        ],
+        [
+          "Unión Celeste",
+          "Athletic Arena"
+        ],
+        [
+          "Ciudad Plateada CF",
+          "Inter Orquídea"
+        ],
+        [
+          "Azafrán FC",
+          "Casinos Azulona CF"
+        ],
+        [
+          "SS Carmín",
+          "Atlético Ciudad Verde"
+        ],
+        [
+          "Juventudes Paleta CF",
+          "Fucsia CF"
+        ],
+        [
+          "Isla Canela Balonpié",
+          "Deportivo Lavanda"
+        ]
+      ]
+    }
+  },
+  "fichajes": [
+    {
+      "id": "f-1-aletico-paniagua-ficha-a-arbok-por-862k-",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Atlético Paniagua",
+      "jugador": "Arbok",
+      "especie": "Arbok",
+      "precio": "€862K",
+      "shiny": false,
+      "posicion": "LD",
+      "media": 65,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "aletico paniagua ficha a Arbok por €862K."
+    },
+    {
+      "id": "f-1-aletico-paniagua-ficha-a-onix-por-414k-",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Atlético Paniagua",
+      "jugador": "Onix",
+      "especie": "Onix",
+      "precio": "€414K",
+      "shiny": false,
+      "posicion": "LI",
+      "media": 61,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "aletico paniagua ficha a Onix por €414K."
+    },
+    {
+      "id": "f-1-aletico-paniagua-ficha-a-primeape-por-1-5m-",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Atlético Paniagua",
+      "jugador": "Primeape",
+      "especie": "Primeape",
+      "precio": "€1,5M",
+      "shiny": false,
+      "posicion": "DFC",
+      "media": 68,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "aletico paniagua ficha a Primeape por €1,5M."
+    },
+    {
+      "id": "f-1-atletico-paniagua-ficha-a-arbok-por-862k-",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Atlético Paniagua",
+      "jugador": "Arbok",
+      "especie": "Arbok",
+      "precio": "€862K",
+      "shiny": false,
+      "posicion": "LD",
+      "media": 65,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "Atlético Paniagua ficha a Arbok por €862K."
+    },
+    {
+      "id": "f-1-atletico-paniagua-ficha-a-onix-por-414k-",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Atlético Paniagua",
+      "jugador": "Onix",
+      "especie": "Onix",
+      "precio": "€414K",
+      "shiny": false,
+      "posicion": "LI",
+      "media": 61,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "Atlético Paniagua ficha a Onix por €414K."
+    },
+    {
+      "id": "f-1-atletico-paniagua-ficha-a-primeape-por-1-5m-",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Atlético Paniagua",
+      "jugador": "Primeape",
+      "especie": "Primeape",
+      "precio": "€1,5M",
+      "shiny": false,
+      "posicion": "DFC",
+      "media": 68,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "Atlético Paniagua ficha a Primeape por €1,5M."
+    }
+  ],
+  "aficion": {
+    "termometro": "indignada",
+    "mensajes": [
+      {
+        "id": "1796833754534.6865",
+        "autor": "Pidgey",
+        "usuario": "pidgey_vuela_alto",
+        "texto": "Malvendieron a nuestros mejores jugadores por cuatro duros. Vergüenza.",
+        "animo": -1,
+        "likes": 326,
+        "compartidos": 20,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754534.3848",
+        "autor": "Caterpie",
+        "usuario": "caterpie_dice_la_verdad",
+        "texto": "Nuevo mánager, misma basura. Este club me da igual quien lo dirija: lo odio.",
+        "animo": -1,
+        "likes": 379,
+        "compartidos": 27,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754534.141",
+        "autor": "Zubat",
+        "usuario": "zubat_nocturno",
+        "texto": "La antigua directiva ARRUINÓ el club. Años de historia tirados a la basura.",
+        "animo": -1,
+        "likes": 226,
+        "compartidos": 13,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.9053",
+        "autor": "Jigglypuff",
+        "usuario": "jiggly_canta_goles",
+        "texto": "Ningún patrocinador quiere poner su nombre en nuestra camiseta. ¿Normal? Con esa directiva sí.",
+        "animo": -1,
+        "likes": 252,
+        "compartidos": 22,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.8845",
+        "autor": "Spearow",
+        "usuario": "spearow_critico",
+        "texto": "Nuevo mánager: elptoboinas. A ver si este no nos roba también.",
+        "animo": -1,
+        "likes": 334,
+        "compartidos": 24,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.492",
+        "autor": "Vulpix",
+        "usuario": "vulpix_6colas",
+        "texto": "El césped está tan mal que los Diglett hacen hoyos y nadie los tapa.",
+        "animo": -1,
+        "likes": 211,
+        "compartidos": 16,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.4238",
+        "autor": "Nidoran♀",
+        "usuario": "nidoran_f_socia",
+        "texto": "Las gradas se caen a trozos y los vestuarios huelen a Grimer. ¿En qué se gastaron el dinero?",
+        "animo": -1,
+        "likes": 415,
+        "compartidos": 14,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.3662",
+        "autor": "Jigglypuff",
+        "usuario": "jiggly_canta_goles",
+        "texto": "Me estafaron con el abono de temporada: lo pagué y cerraron media grada \"por obras\" que nunca hicieron.",
+        "animo": -1,
+        "likes": 185,
+        "compartidos": 24,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.2163",
+        "autor": "Paras",
+        "usuario": "paras_de_grada",
+        "texto": "Vendieron entradas falsas para el derbi. Mi hijo lloró en la puerta del estadio.",
+        "animo": -1,
+        "likes": 362,
+        "compartidos": 15,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.1968",
+        "autor": "Pidgey",
+        "usuario": "pidgey_vuela_alto",
+        "texto": "Si alguien de la nueva gestión lee esto: arreglad el estadio y volveremos. Lo prometo.",
+        "animo": -1,
+        "likes": 324,
+        "compartidos": 27,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.0815",
+        "autor": "Mankey",
+        "usuario": "mankey_furioso",
+        "texto": "Llevo 40 años de socia y nunca vi al club tan hundido. Ojalá esto cambie.",
+        "animo": -1,
+        "likes": 175,
+        "compartidos": 20,
+        "temporada": 1,
+        "jornada": 1
+      }
+    ]
+  }
+}
