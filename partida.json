@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:54:26.333Z",
+  "actualizado": "2026-12-09T18:54:38.303Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -188,12 +188,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Golduck",
+      "especie": "Arcanine",
       "estado": "ok",
-      "media": 66,
-      "nombre": "Golduck",
-      "posicion": "EI",
-      "rareza": "común",
+      "media": 78,
+      "nombre": "Arcanine",
+      "posicion": "MCO",
+      "rareza": "épico",
       "shiny": false,
       "titular": true
     },
@@ -221,12 +221,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Arcanine",
+      "especie": "Golduck",
       "estado": "ok",
-      "media": 78,
-      "nombre": "Arcanine",
-      "posicion": "MCO",
-      "rareza": "épico",
+      "media": 66,
+      "nombre": "Golduck",
+      "posicion": "EI",
+      "rareza": "común",
       "shiny": false,
       "titular": false
     },
@@ -237,17 +237,6 @@
       "media": 62,
       "nombre": "Kangaskhan",
       "posicion": "DC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Poliwrath",
-      "estado": "ok",
-      "media": 61,
-      "nombre": "Poliwrath",
-      "posicion": "POR",
       "rareza": "común",
       "shiny": false,
       "titular": false
@@ -277,7 +266,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 5.5475,
+    "dinero": 5.8475,
     "sobres": 0
   },
   "tramas": [
@@ -295,6 +284,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 2,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @spearow_critico: «¿Vender a Poliwrath? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
+    },
     {
       "jornada": 3,
       "tipo": "otro",
@@ -364,11 +358,6 @@
       "jornada": 1,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
-    },
-    {
-      "jornada": 1,
-      "tipo": "resultado",
-      "texto": "Empate 1-1 contra Club Pradera en la jornada 1"
     }
   ],
   "liga": {
@@ -972,6 +961,22 @@
   },
   "fichajes": [
     {
+      "id": "f-1--poliwrath-",
+      "tipo": "alta",
+      "propio": false,
+      "club": null,
+      "jugador": "Poliwrath",
+      "especie": "Poliwrath",
+      "precio": null,
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Aletico Paniagua vende a Poliwrath por €300K."
+    },
+    {
       "id": "f-1-nos-poliwrath-21m",
       "tipo": "alta",
       "propio": true,
@@ -1311,6 +1316,17 @@
   "aficion": {
     "termometro": "indignada",
     "mensajes": [
+      {
+        "animo": -1,
+        "autor": "Spearow",
+        "compartidos": 25,
+        "id": "1796842471777.3997",
+        "jornada": 3,
+        "likes": 99,
+        "temporada": 1,
+        "texto": "¿Vender a Poliwrath? Espero que no sea como con la antigua directiva, que malvendía a todos.",
+        "usuario": "spearow_critico"
+      },
       {
         "animo": 1,
         "autor": "Rattata",
