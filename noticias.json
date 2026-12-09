@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:12:53.086Z",
+  "actualizado": "2026-12-09T19:12:57.445Z",
   "noticias": [
+    {
+      "id": "nk-20261209-9v1f74",
+      "fecha": "2026-12-09T19:12:35.509Z",
+      "jornada": 3,
+      "seccion": "rumores",
+      "titular": "Se mueve el mercado: Beedrill",
+      "subtitulo": "El teléfono de la secretaría técnica no deja de sonar.",
+      "cuerpo": [
+        "El mercado de PokéSoccer nunca duerme. El último aviso decía así: «Alerta de mercado: Beedrill».",
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando de cualquier movimiento en esta sección."
+      ],
+      "pokemon_protagonista": "Beedrill",
+      "tipo_elemental": "bicho",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Bicho",
+        "Beedrill"
+      ],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Alerta de mercado: Beedrill"
+      }
+    },
     {
       "id": "nk-20261209-1tcyjs8",
       "fecha": "2026-12-09T19:12:35.499Z",

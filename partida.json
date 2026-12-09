@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:12:53.089Z",
+  "actualizado": "2026-12-09T19:12:57.447Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -287,6 +287,11 @@
   "historial": [
     {
       "jornada": 3,
+      "tipo": "mercado",
+      "texto": "Alerta de mercado: Beedrill"
+    },
+    {
+      "jornada": 3,
       "tipo": "otro",
       "texto": "arc · zorua"
     },
@@ -354,11 +359,6 @@
       "jornada": 2,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
-    },
-    {
-      "jornada": 1,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Venusaur!"
     }
   ],
   "liga": {
