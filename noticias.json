@@ -1,7 +1,71 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:53:29.016Z",
+  "actualizado": "2026-12-09T18:53:35.994Z",
   "noticias": [
+    {
+      "id": "nk-20261209-rm6c9t",
+      "fecha": "2026-12-09T18:53:22.137Z",
+      "jornada": 3,
+      "seccion": "mercado",
+      "titular": "Poliwrath firma y llega para revolucionar el once",
+      "subtitulo": "La dirección deportiva cierra la operación en un tiempo récord.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Poliwrath es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «Poliwrath fichado. Alinéalo en Formación».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Agua a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Poliwrath se suma a un vestuario en el que ya brillan Venusaur, Capitán Charizard y Alakazam.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Poliwrath responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Poliwrath",
+      "tipo_elemental": "agua",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Agua",
+        "Poliwrath"
+      ],
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Poliwrath fichado. Alinéalo en Formación"
+      }
+    },
+    {
+      "id": "nk-20261209-px1tow",
+      "fecha": "2026-12-09T18:53:22.137Z",
+      "jornada": 3,
+      "seccion": "mercado",
+      "titular": "¡Bombazo! Arcanine ya es nuevo jugador del club",
+      "subtitulo": "La afición ya sueña con ver a Arcanine sobre el césped en la próxima jornada.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Arcanine es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Arcanine por €9,2M!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Fuego a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Arcanine se suma a un vestuario en el que ya brillan Venusaur, Capitán Charizard y Alakazam.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Arcanine responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Arcanine",
+      "tipo_elemental": "fuego",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Fuego",
+        "Arcanine"
+      ],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "desconocida",
+        "texto_crudo": "¡Has fichado a Arcanine por €9,2M!"
+      }
+    },
     {
       "id": "nk-20261209-sggjr1",
       "fecha": "2026-12-09T18:53:01.353Z",

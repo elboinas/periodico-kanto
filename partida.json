@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:53:29.019Z",
+  "actualizado": "2026-12-09T18:53:35.997Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -240,11 +240,22 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Arcanine",
+      "estado": "ok",
+      "media": 78,
+      "nombre": "Arcanine",
+      "posicion": "MCO",
+      "rareza": "épico",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 16.07,
+    "dinero": 6.8815,
     "sobres": 1
   },
   "tramas": [
@@ -262,6 +273,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 3,
+      "tipo": "fichaje",
+      "texto": "Poliwrath fichado. Alinéalo en Formación"
+    },
     {
       "jornada": 2,
       "tipo": "resultado",
@@ -923,6 +939,22 @@
     }
   },
   "fichajes": [
+    {
+      "id": "f-1-nos-arcanine-92m",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Arcanine",
+      "especie": "Arcanine",
+      "precio": "€9,2M",
+      "shiny": false,
+      "posicion": "MCO",
+      "media": 78,
+      "rareza": "épico",
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Aletico Paniagua ficha a Arcanine por €9,2M."
+    },
     {
       "id": "f-1-ciudadplateadacf-pinsirbichomedia79-96mpinsirsaledelclub",
       "tipo": "alta",
