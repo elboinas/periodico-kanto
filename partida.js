@@ -55,6 +55,15 @@
     var s = entrada.partida;
     if (s && typeof s === 'object') {
       if (p.ejemplo) { p.ultimo_partido = null; p.racha = base.racha; p.historial = []; p.tramas = []; }
+      // El guardado no trae nombre de club: se conserva el que ya tenga el periódico
+      var nombreFijo = p.club && p.club.nombre && !p.club.nombre_auto ? p.club.nombre : null;
+      if (s.club && s.club.nombre_auto && nombreFijo) {
+        var auto = s.club.nombre;
+        s = JSON.parse(JSON.stringify(s));
+        s.club.nombre = nombreFijo; s.club.nombre_auto = false;
+        (s.clasificacion && s.clasificacion.top || []).forEach(function (f) { if (f.yo || f.equipo === auto) f.equipo = nombreFijo; });
+        (s.rivales_directos || []).forEach(function (f) { if (f.equipo === auto) f.equipo = nombreFijo; });
+      }
       ['club', 'temporada', 'jornada', 'proximo_rival', 'clasificacion', 'rivales_directos', 'plantilla', 'economia']
         .forEach(function (k) { if (s[k] !== undefined) p[k] = s[k]; });
       if (Array.isArray(s.enfermeria)) p.enfermeria = s.enfermeria;

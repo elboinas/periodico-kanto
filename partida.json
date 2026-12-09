@@ -3,7 +3,7 @@
   "actualizado": "2026-12-09T09:31:00Z",
   "ejemplo": true,
   "club": {
-    "nombre": "Club de elptoboinas",
+    "nombre": "Atlético Paniagia",
     "manager": "elptoboinas",
     "color": "#d7263d",
     "formacion": "4-3-3"
@@ -30,7 +30,7 @@
     "gc": 5,
     "equipos": 16,
     "top": [
-      { "pos": 1, "equipo": "Club de elptoboinas", "pts": 17, "yo": true },
+      { "pos": 1, "equipo": "Atlético Paniagia", "pts": 17, "yo": true },
       { "pos": 2, "equipo": "Real Unión Islas Naranja", "pts": 16, "yo": false },
       { "pos": 3, "equipo": "Gimnasio Celeste", "pts": 13, "yo": false },
       { "pos": 4, "equipo": "Liga Añil", "pts": 12, "yo": false },

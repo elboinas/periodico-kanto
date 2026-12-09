@@ -564,7 +564,9 @@
   }
 
   function codigoBookmarklet(c, fuentes) {
-    var conf = { webhook: c.webhook || '', clave: c.clave || '', periodico: c.periodico || '' };
+    var pc = estado.partida && estado.partida.club;
+    var conf = { webhook: c.webhook || '', clave: c.clave || '', periodico: c.periodico || '',
+      club: pc && pc.nombre && !pc.nombre_auto ? pc.nombre : '' };
     var cuerpo = '(function(){var CFG=' + JSON.stringify(conf) + ';var self=window;' +
       minimizar(fuentes[0]).replace(/typeof self !== 'undefined' \? self : this/, 'window') + '\n' +
       'var KantoInstantanea=window.KantoInstantanea;' + minimizar(fuentes[1]) + '})();';
