@@ -1,7 +1,137 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:37:54.452Z",
+  "actualizado": "2026-12-09T18:53:07.009Z",
   "noticias": [
+    {
+      "id": "nk-20261209-bxvlfk",
+      "fecha": "2026-12-09T18:53:01.356Z",
+      "jornada": 2,
+      "seccion": "mercado",
+      "titular": "Lotería en las oficinas: nuevas caras para la plantilla",
+      "subtitulo": "El presidente rasga el envoltorio con la afición conteniendo la respiración.",
+      "cuerpo": [
+        "Hubo silencio, crujido de papel metalizado y, por fin, la revelación. El parte oficial lo resumía así: «Has conseguido 1 sobre(s) nuevo(s) para abrir».",
+        "Las nuevas incorporaciones amplían el fondo de armario del equipo.",
+        "La novedad se suma a un vestuario en el que ya brillan Venusaur, Capitán Charizard y Alakazam.",
+        "La secretaría técnica estudia ya cómo encajar las novedades en la rotación de la próxima jornada."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "sobre",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal"
+      ],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
+      }
+    },
+    {
+      "id": "nk-20261209-jornada_liga-jyvbmq",
+      "fecha": "2026-12-09T18:53:07.008Z",
+      "jornada": 2,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 2",
+        "Real Unión Islas Naranja"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Athletic Arena 0-2 Club Pradera | Inter Orquídea 0-4 Real Unión Islas Naranja | Casinos Azulona CF 0-3 Unión Celeste | Atlético Ciudad Verde 0-0 Ciudad Plateada CF | Fucsia CF 2-4 Azafrán FC | Deportivo Lavanda 0-3 SS Carmín | Isla Canela Balonpié 0-2 Juventudes Paleta CF"
+      },
+      "titular": "Jornada 2: el Real Unión Islas Naranja arrolla al Inter Orquídea (4-0)",
+      "subtitulo": "El Unión Celeste es el líder con 6 puntos; el Fucsia CF cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 2: Athletic Arena 0-2 Club Pradera; Inter Orquídea 0-4 Real Unión Islas Naranja; Casinos Azulona CF 0-3 Unión Celeste; Atlético Ciudad Verde 0-0 Ciudad Plateada CF; Fucsia CF 2-4 Azafrán FC; Deportivo Lavanda 0-3 SS Carmín; Isla Canela Balonpié 0-2 Juventudes Paleta CF.",
+        "El golpe de la jornada lo dio el Real Unión Islas Naranja, que no dejó opción al Inter Orquídea. Hubo 1 empate en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Unión Celeste suma 6 puntos (2V 0E 0D, +7 de diferencia de goles). Abajo, el Fucsia CF es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261209-mercado_liga-18yris",
+      "fecha": "2026-12-09T18:53:07.008Z",
+      "jornada": 3,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Pinsir",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Ciudad Plateada CF",
+        "Fucsia CF",
+        "Atlético Ciudad Verde",
+        "Casinos Azulona CF"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Ciudad Plateada CF ficha a Pinsir (Bicho, media 79) por €9,6M. Pinsir sale del club. | Fucsia CF ficha a Poliwrath (Agua/Lucha, media 75) por €4,6M. Kingler sale del club. | Atlético Ciudad Verde ficha a Beedrill (Bicho/Veneno, media 67) por €1,1M. Onix sale del club. | Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club. | Club Escarcha se lleva a Lickitung en la puja por €540K. | Azafrán FC se lleva a Marowak en la puja por €1,4M. | Juventudes Paleta CF se lleva a Nidoqueen en la puja por €1,9M."
+      },
+      "titular": "Mercado de la liga: 7 fichajes en 5 clubes",
+      "subtitulo": "Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.",
+      "cuerpo": [
+        "El mercado no descansa. El Ciudad Plateada CF incorpora a Pinsir (Bicho, media 79) (€9,6M. Pinsir sale del club). El Fucsia CF incorpora a Poliwrath (Agua/Lucha, media 75) (€4,6M. Kingler sale del club). El Atlético Ciudad Verde incorpora a Beedrill (Bicho/Veneno, media 67) (€1,1M. Onix sale del club). El Casinos Azulona CF incorpora a Golem (Roca/Tierra, media 69) (€1,6M. Seadra sale del club). El Un rival incorpora a Lickitung, Marowak y Nidoqueen.",
+        "Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.",
+        "Seguiremos de cerca el mercado del resto de la liga en esta misma sección."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
+    {
+      "id": "nk-20261209-aficion-32xb91",
+      "fecha": "2026-12-09T18:53:07.008Z",
+      "jornada": 3,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@sandshrew_desde_siempre",
+        "@rattata_top_aficion",
+        "@rattata_top_aficion"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "@rattata_top_aficion: Kangaskhan y Onix: la sociedad que nos va a dar la liga. | @sandshrew_desde_siempre: Qué química tienen Kangaskhan y Onix. | @rattata_top_aficion: Esa defensa hoy era un colador. 0-5."
+      },
+      "titular": "La afición del Aletico Paniagua espera señales",
+      "subtitulo": "3 mensajes de aficionados y más de 330 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @sandshrew_desde_siempre, que resumía así el sentir de buena parte de la grada: «Qué química tienen Kangaskhan y Onix.» Más de 150 aficionados le dieron la razón.",
+        "No fue una voz aislada. @rattata_top_aficion escribía «Kangaskhan y Onix: la sociedad que nos va a dar la liga.»; @rattata_top_aficion escribía «Esa defensa hoy era un colador. 0-5.».",
+        "La grada se mantiene a la espera. Los próximos resultados decidirán hacia dónde se inclina la balanza.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261209-1uyx8ns",
       "fecha": "2026-12-09T18:37:43.357Z",
