@@ -744,6 +744,14 @@ dialog::backdrop { background: rgba(27,26,23,.6); backdrop-filter: blur(2px); }
 .resultados--proxima .resultados__marcador { background: none; color: var(--tinta-suave); font-weight: 500; }
 .resultados li.resultados__vacio { display: block; font-style: italic; color: var(--tinta-suave); }
 
+/* ---------- Publicación directa desde el bookmarklet ---------- */
+.aviso-publicacion {
+  margin: 12px 0 0; padding: 10px 14px; border: 2px solid var(--tinta);
+  background: var(--amarillo); font-weight: 600; box-shadow: 4px 4px 0 var(--tinta);
+}
+.aviso-publicacion--ok { background: #d8ecd9; border-color: var(--sec-vestuario); }
+.aviso-publicacion--error { background: #f6d4d9; border-color: var(--rojo); }
+
 /* ---------- La Grada ---------- */
 .caja--grada { border-top-color: var(--sec-grada); }
 .grada__termometro { margin: 0 0 6px; font: 500 13px var(--f-titular); letter-spacing: .06em; text-transform: uppercase; color: var(--sec-grada); }

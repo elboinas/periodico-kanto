@@ -78,6 +78,7 @@
     </div>
 
     <main id="contenido" class="contenido">
+      <p class="aviso-publicacion" id="aviso-publicacion" role="status" aria-live="polite" hidden></p>
       <p class="aviso-carga" id="estado-carga">Rotativas en marcha… cargando la edición.</p>
       <p class="aviso-ejemplo" id="aviso-ejemplo" hidden>
         Edición de muestra: estos son datos de ejemplo. En cuanto envíes el primer aviso desde tu partida
@@ -238,7 +239,7 @@
 
         <div class="acciones">
           <button class="boton" id="btn-guardar-local">Publicar en este navegador</button>
-          <button class="boton boton--rojo" id="btn-enviar">Enviar a Artifex</button>
+          <button class="boton boton--rojo" id="btn-enviar">Publicar en el periódico</button>
           <button class="boton boton--claro" id="btn-copiar">Copiar JSON del evento</button>
         </div>
         <p class="estado" id="estado-redaccion" role="status" aria-live="polite"></p>
@@ -246,7 +247,11 @@
         <details class="config">
           <summary>Configuración de la conexión</summary>
           <label class="campo">
-            <span>URL del webhook de Artifex</span>
+            <span>Token de GitHub (github_pat_…) · se guarda solo en este navegador</span>
+            <input id="cfg-token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+          </label>
+          <label class="campo">
+            <span>URL del webhook (opcional: solo si usas Artifex u otro servicio)</span>
             <input id="cfg-webhook" type="url" placeholder="https://…/webhook/…" autocomplete="off">
           </label>
           <label class="campo">
@@ -258,7 +263,7 @@
             <input id="cfg-periodico" type="url" autocomplete="off">
           </label>
           <button class="boton boton--claro" id="btn-guardar-cfg">Guardar configuración</button>
-          <p class="nota">Se guarda solo en este navegador. <strong>Nunca</strong> pongas aquí el token de GitHub: el token vive dentro de Artifex.</p>
+          <p class="nota">Todo se guarda solo en este navegador. El token no sale de aquí salvo hacia <code>api.github.com</code>, y solo puede escribir en este periódico. Para quitarlo, vacía el campo y pulsa Guardar.</p>
           <div class="bookmarklet-caja">
             <p>Arrastra este botón a tu barra de marcadores y púlsalo en <code>pokesoccer.com</code>: abre un panel con <em>Enviar aviso</em>, <em>Reporte de partido</em> y <em>Sincronizar</em>. Vuelve a arrastrarlo si cambias la configuración.</p>
             <a id="bookmarklet" class="bookmarklet" href="#">📰 Kanto</a>

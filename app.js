@@ -552,6 +552,7 @@
     $('#aviso-jornada').value = jornadaActual();
     if (textoInicial) $('#aviso').value = textoInicial;
     $('#cfg-webhook').value = cfg.webhook || '';
+    $('#cfg-token').value = leerToken() ? '••••••••' : '';
     $('#cfg-clave').value = cfg.clave || '';
     $('#cfg-periodico').value = cfg.periodico || '';
     actualizarBookmarklet();
@@ -570,12 +571,85 @@
     avisar('Publicada en este navegador como borrador local. Solo la ves tú.', 'ok');
   }
 
+  /* Publicación directa en GitHub (sin Artifex) ------------------------
+   * El token vive SOLO en el localStorage de este navegador (origen del periódico).
+   * Se usa para lanzar el repository_dispatch que ejecuta la Action. */
+  var LS_TOKEN = 'kanto.token';
+  function leerToken() { try { return localStorage.getItem(LS_TOKEN) || ''; } catch (e) { return ''; } }
+
+  function repoPeriodico() {
+    if (cfg.repo) return cfg.repo;
+    var dueno = location.hostname.split('.')[0];
+    var repo = location.pathname.split('/').filter(Boolean)[0];
+    return /\.github\.io$/.test(location.hostname) && repo ? dueno + '/' + repo : 'elboinas/periodico-kanto';
+  }
+
+  function publicarGitHub(carga) {
+    var token = leerToken();
+    if (!token) return Promise.reject(new Error('Falta el token de GitHub (Redacción rápida → Configuración).'));
+    var c = { evento: carga.evento };
+    if (carga.partida) c.partida = carga.partida;
+    return fetch('https://api.github.com/repos/' + repoPeriodico() + '/dispatches', {
+      method: 'POST',
+      headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+      body: JSON.stringify({ event_type: 'aviso-pokesoccer', client_payload: c })
+    }).then(function (r) {
+      if (r.status === 204) return;
+      if (r.status === 401) throw new Error('GitHub no acepta el token (¿caducado o mal copiado?).');
+      if (r.status === 403 || r.status === 404) throw new Error('El token no tiene permiso: necesita «Contents: Read and write» en ' + repoPeriodico() + '.');
+      if (r.status === 422) throw new Error('GitHub rechazó el aviso (demasiado grande o mal formado).');
+      throw new Error('GitHub respondió ' + r.status + '.');
+    });
+  }
+
+  // Al publicar, recarga la edición cuando la Action haya tenido tiempo de terminar
+  function recargarTrasPublicar() {
+    [70, 130, 200].forEach(function (s) { setTimeout(cargar, s * 1000); });
+  }
+
+  // Banda de estado para lo que llega del bookmarklet (#publicar=…)
+  function bandaPublicacion(msg, tipo) {
+    var b = $('#aviso-publicacion');
+    b.hidden = !msg;
+    b.textContent = msg || '';
+    b.className = 'aviso-publicacion' + (tipo ? ' aviso-publicacion--' + tipo : '');
+  }
+
+  function publicarDesdeHash(codificado) {
+    var carga;
+    try { carga = JSON.parse(decodeURIComponent(codificado)); } catch (e) { return bandaPublicacion('El aviso llegó dañado. Vuelve a pulsar el botón en PokéSoccer.', 'error'); }
+    // Quita el hash YA: si recargas la página no se vuelve a enviar
+    history.replaceState(null, '', location.pathname + location.search);
+    if (!carga || !carga.evento) return;
+    if (!leerToken()) {
+      // Sin token: como antes, abre la Redacción rápida con el texto
+      return abrirRedaccion(carga.evento.texto_crudo);
+    }
+    var que = carga.evento.tipo === 'sync' ? 'Sincronizando tu partida' : 'Publicando: «' + carga.evento.texto_crudo.slice(0, 80) + '»';
+    bandaPublicacion('📰 ' + que + '…');
+    publicarGitHub(carga)
+      .then(function () {
+        bandaPublicacion('✔ Enviado a la redacción. En 1–2 minutos verás la edición actualizada en esta página (se recarga sola). Ya puedes cerrar esta pestaña y volver al juego.', 'ok');
+        recargarTrasPublicar();
+      })
+      .catch(function (err) { bandaPublicacion('✘ No se pudo publicar: ' + err.message, 'error'); });
+  }
+
   function enviarArtifex() {
     previsualizar();
     if (!ultimoEvento) return avisar('Escribe primero un aviso.', 'error');
+    if (!cfg.webhook && leerToken()) {
+      var bt = $('#btn-enviar');
+      bt.disabled = true;
+      avisar('Publicando en GitHub…');
+      return publicarGitHub({ evento: ultimoEvento })
+        .then(function () { avisar('¡Enviado! En 1–2 minutos aparecerá en el periódico.', 'ok'); recargarTrasPublicar(); })
+        .catch(function (err) { avisar('No se pudo publicar: ' + err.message, 'error'); })
+        .then(function () { bt.disabled = false; });
+    }
     if (!cfg.webhook) {
       $('.config').open = true;
-      return avisar('Configura antes la URL del webhook de Artifex.', 'error');
+      return avisar('Pega antes tu token de GitHub en la configuración (o la URL de un webhook).', 'error');
     }
     var boton = $('#btn-enviar');
     boton.disabled = true;
@@ -609,6 +683,14 @@
   }
 
   function guardarConfig() {
+    var tk = $('#cfg-token').value.trim();
+    if (tk && tk !== '••••••••') {
+      if (!/^(github_pat_|ghp_)[A-Za-z0-9_]+$/.test(tk)) return avisar('Eso no parece un token de GitHub (empieza por github_pat_…).', 'error');
+      try { localStorage.setItem(LS_TOKEN, tk); } catch (e) { /* almacenamiento bloqueado */ }
+    } else if (!tk) {
+      try { localStorage.removeItem(LS_TOKEN); } catch (e) { /* nada */ }
+    }
+    $('#cfg-token').value = leerToken() ? '••••••••' : '';
     cfg.webhook = $('#cfg-webhook').value.trim();
     cfg.clave = $('#cfg-clave').value.trim();
     cfg.periodico = $('#cfg-periodico').value.trim() || cfg.periodico;
@@ -649,7 +731,9 @@
         a.href = codigoBookmarklet(cfg, f);
         $('#bookmarklet-estado').textContent = cfg.webhook
           ? 'Listo: envía al webhook configurado (' + Math.round(a.href.length / 1024) + ' KB).'
-          : 'Sin webhook: abrirá la Redacción rápida con el aviso. Configura el webhook y vuelve a arrastrarlo.';
+          : leerToken()
+            ? '✔ Listo: al pulsarlo en PokéSoccer se abre una pestaña del periódico que publica tu partida en GitHub.'
+            : 'Falta el token: sin él, el botón solo abre la Redacción rápida con el texto. Pega el token arriba y pulsa Guardar.';
       })
       .catch(function () { $('#bookmarklet-estado').textContent = 'No pude cargar herramientas/captura.js.'; });
   }
@@ -763,6 +847,7 @@
     var h = location.hash.slice(1);
     if (!h) return;
     if (h.indexOf('n/') === 0) abrirNoticia(decodeURIComponent(h.slice(2)), true);
+    else if (h.indexOf('publicar=') === 0) publicarDesdeHash(h.slice('publicar='.length));
     else if (h.indexOf('redaccion') === 0) {
       var texto = h.indexOf('=') !== -1 ? decodeURIComponent(h.slice(h.indexOf('=') + 1)) : '';
       abrirRedaccion(texto);
