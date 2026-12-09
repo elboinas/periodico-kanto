@@ -22,6 +22,13 @@
 
   var g = KantoInstantanea.leerGuardado(window.localStorage);
   var snap = g ? KantoInstantanea.instantanea(g.d) : null;
+  // El juego no guarda el nombre del club: se usa el del periódico
+  if (snap && snap.club.nombre_auto && CFG.club) {
+    var auto = snap.club.nombre;
+    snap.club.nombre = CFG.club; snap.club.nombre_auto = false;
+    snap.clasificacion.top.forEach(function (f) { if (f.yo) f.equipo = CFG.club; });
+    snap.rivales_directos.forEach(function (f) { if (f.equipo === auto) f.equipo = CFG.club; });
+  }
   var anterior = null;
   try { anterior = JSON.parse(localStorage.getItem(MEMO) || 'null'); } catch (e) { /* nada */ }
 

@@ -109,6 +109,7 @@
     return {
       club: {
         nombre: nombreClub(d),
+        nombre_auto: !d.club, // el juego no guarda nombre: el periódico conserva el suyo
         manager: typeof d.manager === 'string' ? d.manager : null,
         color: d.color || null,
         formacion: d.form || null
