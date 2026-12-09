@@ -1,7 +1,68 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:14:01.484Z",
+  "actualizado": "2026-12-09T19:18:40.926Z",
   "noticias": [
+    {
+      "id": "nk-20261209-mercado_liga-1u1ur27",
+      "fecha": "2026-12-09T19:18:40.926Z",
+      "jornada": 4,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Tentacruel",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Un rival"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Aletico Paniagua vende a Tentacruel por €1,1M. | Aletico Paniagua vende a Sandslash por €774K."
+      },
+      "titular": "Mercado de la liga: 2 fichajes en 1 club",
+      "subtitulo": "Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.",
+      "cuerpo": [
+        "El mercado no descansa. El Un rival incorpora a Tentacruel y Sandslash.",
+        "Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.",
+        "Seguiremos de cerca el mercado del resto de la liga en esta misma sección."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
+    {
+      "id": "nk-20261209-aficion-1utx36i",
+      "fecha": "2026-12-09T19:18:40.926Z",
+      "jornada": 4,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@weedle_peña"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "@weedle_peña: Me duele ver a Sandslash con otra camiseta."
+      },
+      "titular": "La grada estalla: «Me duele ver a Sandslash con otra camiseta»",
+      "subtitulo": "1 mensaje de aficionados y más de 130 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @weedle_peña, que resumía así el sentir de buena parte de la grada: «Me duele ver a Sandslash con otra camiseta.» Más de 130 aficionados le dieron la razón.",
+        "El mensaje es claro: la paciencia está bajo mínimos y la afición pide hechos, no palabras. El míster elptoboinas tiene deberes dentro y fuera del campo.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261209-1x8uz0c",
       "fecha": "2026-12-09T19:13:41.398Z",
