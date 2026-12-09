@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:53:41.265Z",
+  "actualizado": "2026-12-09T18:53:48.054Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -262,12 +262,23 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Seaking",
+      "estado": "ok",
+      "media": 70,
+      "nombre": "Seaking",
+      "posicion": "LI",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
     "dinero": 4.7425,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -284,6 +295,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 2,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Seaking!"
+    },
     {
       "jornada": 2,
       "tipo": "fichaje",
