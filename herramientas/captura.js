@@ -102,7 +102,15 @@
     var cuerpo = { evento: evento, partida: snap };
     if (CFG.clave) cuerpo.clave = CFG.clave;
     var msg = $('msg');
-    if (!CFG.webhook) { abrirPeriodico(evento.texto_crudo); return; }
+    if (!CFG.webhook) {
+      // Sin webhook: el periódico (que guarda tu token) publica en GitHub por nosotros
+      if (!CFG.periodico) { msg.textContent = 'Falta la URL del periódico en la configuración.'; return; }
+      window.open(CFG.periodico + '#publicar=' + encodeURIComponent(JSON.stringify({ evento: evento, partida: snap })), '_blank');
+      if (snap) localStorage.setItem(MEMO, JSON.stringify(snap));
+      anterior = snap;
+      msg.textContent = '✔ Abierto el periódico en otra pestaña: allí se publica. Mira el aviso amarillo de arriba.';
+      return;
+    }
     msg.textContent = 'Enviando…';
     fetch(CFG.webhook, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(cuerpo) })
       .then(function () {

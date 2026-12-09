@@ -1,7 +1,7 @@
-// ==UserScript==
+﻿// ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      3.0.0
+// @version      3.1.0
 // @require      https://elboinas.github.io/periodico-kanto/herramientas/instantanea.js
 // @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
 // @match        https://pokesoccer.com/*
@@ -44,11 +44,20 @@
   var CLAVE_GUARDADO = /^pokesoccer_v\d+$/;
 
   var cfg = {
+    token: GM_getValue('token', ''),          // token de GitHub: publicación directa, sin Artifex
+    repo: GM_getValue('repo', 'elboinas/periodico-kanto'),
     webhook: GM_getValue('webhook', ''),
     clave: GM_getValue('clave', ''),
     modo: GM_getValue('modo', 'confirmar') // 'confirmar' | 'automatico'
   };
 
+  GM_registerMenuCommand('Kanto: pegar token de GitHub', function () {
+    var t = prompt('Token de GitHub (github_pat_…). Se guarda solo en Tampermonkey. Déjalo vacío para quitarlo:', '');
+    if (t === null) return;
+    cfg.token = t.trim();
+    GM_setValue('token', cfg.token);
+    pastilla(cfg.token ? 'Token guardado: publicaré directamente en GitHub' : 'Token borrado');
+  });
   GM_registerMenuCommand('Kanto: configurar webhook', function () {
     var w = prompt('URL del webhook de Artifex:', cfg.webhook);
     if (w === null) return;
@@ -317,7 +326,7 @@
   }
 
   function enviar(e) {
-    if (!cfg.webhook) { pastilla('Configura primero el webhook (menú de Tampermonkey).'); return; }
+    if (!cfg.webhook && !cfg.token) { pastilla('Pega primero tu token de GitHub (menú de Tampermonkey → Kanto: pegar token).'); return; }
     var ev = {
       version: 1,
       origen: location.hostname,
@@ -334,6 +343,21 @@
     try {
       if (ultimo && typeof KantoInstantanea !== 'undefined') cuerpo.partida = KantoInstantanea.instantanea(ultimo);
     } catch (err) { /* sin instantánea, solo el evento */ }
+    if (!cfg.webhook) {
+      // Directo a GitHub: lanza la Action del periódico
+      GM_xmlhttpRequest({
+        method: 'POST',
+        url: 'https://api.github.com/repos/' + cfg.repo + '/dispatches',
+        headers: { 'Authorization': 'Bearer ' + cfg.token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json' },
+        data: JSON.stringify({ event_type: 'aviso-pokesoccer', client_payload: cuerpo }),
+        onload: function (r) {
+          pastilla(r.status === 204 ? '📰 Enviado al periódico (1–2 min)' :
+            r.status === 401 ? 'GitHub no acepta el token (¿caducado?)' : 'GitHub respondió ' + r.status);
+        },
+        onerror: function () { pastilla('No se pudo contactar con GitHub'); }
+      });
+      return;
+    }
     if (cfg.clave) cuerpo.clave = cfg.clave;
     GM_xmlhttpRequest({
       method: 'POST',
