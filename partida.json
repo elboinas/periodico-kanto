@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:53:11.988Z",
+  "actualizado": "2026-12-09T18:53:19.151Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -261,6 +261,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 3,
+      "tipo": "previa",
+      "texto": "Previa de la jornada 3 (temporada 1): Athletic Arena"
+    },
     {
       "jornada": 2,
       "tipo": "aficion",

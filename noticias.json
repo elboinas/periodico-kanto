@@ -1,7 +1,42 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:53:11.986Z",
+  "actualizado": "2026-12-09T18:53:19.149Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j3",
+      "fecha": "2026-12-09T18:53:19.148Z",
+      "jornada": 3,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "pokemon_protagonista": "Venusaur",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Athletic Arena",
+      "etiquetas": [
+        "Previa",
+        "Jornada 3",
+        "Athletic Arena",
+        "Venusaur",
+        "Capitán Charizard"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 3 (temporada 1): Athletic Arena"
+      },
+      "titular": "Previa J3: el Aletico Paniagua se mide a un Athletic Arena que parte como favorito",
+      "subtitulo": "En casa y con Venusaur y Capitán Charizard como estandartes, ante un rival de media 82 y tipo Normal y Psíquico.",
+      "cuerpo": [
+        "Llega la jornada 3 y el Aletico Paniagua abre las puertas de su estadio al Athletic Arena. Los nuestros son 12º con 1 puntos, y el rival, 15º con 0.",
+        "El Athletic Arena es un bloque de tipo Normal y Psíquico que forma con un 3-5-2 y una media de 82, 15 puntos por encima de nuestro once titular (67).",
+        "La responsabilidad recae sobre Venusaur (DFC, 77) y Capitán Charizard (DC, 75). La enfermería está vacía: el míster tiene a todos disponibles.",
+        "La grada llega indignada y en pie de guerra: solo una buena tarde puede empezar a cerrar heridas.",
+        "En el resto de la jornada destacan el Club Escarcha – Inter Orquídea y el Club Pradera – Casinos Azulona CF."
+      ],
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261209-aficion-1wx5cs6",
       "fecha": "2026-12-09T18:53:11.986Z",
