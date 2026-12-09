@@ -1,19 +1,48 @@
 # El Periódico de Kanto
 
-Diario deportivo retro-editorial que publica automáticamente como noticias los avisos de mis partidas en **PokéSoccer** (`pokesoccer.com`).
+Diario deportivo retro-editorial **atado a mi propia partida** de **PokéSoccer** (`pokesoccer.com`): cada cosa que pasa en mi save se convierte en una noticia con continuidad (clasificación, racha, enfermería, tramas abiertas), escrita por Claude desde Artifex.
 Web estática (HTML + CSS + JS puros) alojada en GitHub Pages. Sin frameworks ni proceso de build.
 
 ```
 periodico-kanto/
 ├── index.html                  ← la web
 ├── styles.css
-├── app.js                      ← carga, filtros, lector, mesa de redacción
-├── redactor.js                 ← aviso crudo → noticia (lo usan la web Y GitHub Actions)
-├── noticias.json               ← la "base de datos" del periódico
-├── scripts/publicar.js         ← lo ejecuta GitHub Actions para añadir una noticia
+├── app.js                      ← carga, filtros, buscador, panel "Mi club", lector, Redacción rápida
+├── redactor.js                 ← aviso crudo → noticia (respaldo automático si la IA falla)
+├── partida.js                  ← mantiene partida.json (último partido, racha, enfermería, tramas)
+├── partida.json                ← ESTADO VIVO DE MI PARTIDA (club, temporada, jornada, tabla, plantilla…)
+├── noticias.json               ← las noticias publicadas
+├── scripts/publicar.js         ← lo ejecuta GitHub Actions: valida la noticia de la IA y actualiza ambos JSON
 ├── .github/workflows/publicar.yml
-└── herramientas/pokesoccer-kanto.user.js   ← captura semiautomática (Tampermonkey)
+├── artifex/prompt-sistema.md   ← PROMPT DE SISTEMA + flujo exacto de Artifex (webhook → Claude → GitHub)
+└── herramientas/
+    ├── instantanea.js          ← guardado de PokéSoccer → instantánea con formato partida.json
+    ├── captura.js              ← panel del bookmarklet (Enviar aviso · Reporte de partido · Sincronizar)
+    └── pokesoccer-kanto.user.js ← captura automática (Tampermonkey)
 ```
+
+> **Los datos de `partida.json` son de ejemplo** (`"ejemplo": true`; la web muestra un aviso). En cuanto llegue el primer envío con instantánea real desde el bookmarklet o el userscript, se sustituyen por los de tu save y se borran las noticias de muestra.
+
+## 0. Cómo se ata el periódico a tu partida
+
+```
+ pokesoccer.com  ──(solo LECTURA del guardado localStorage "pokesoccer_v5")──┐
+   bookmarklet 📰 Kanto: Enviar aviso · Reporte de partido · Sincronizar      │
+   userscript: detecta resultados, fichajes, sobres, evoluciones… solo        │
+                                                                              ▼
+                         { evento, partida: instantánea, clave }  →  Artifex (webhook)
+                                                                              │
+              GET partida.json + noticias.json (Pages)  ◄─────────────────────┤
+              Claude (claude-opus-5-5) + prompt de sistema → { noticia, tramas }
+                                                                              │
+                         POST /dispatches { evento, partida, noticia, tramas }▼
+                         GitHub Actions: valida → noticias.json + partida.json → Pages
+```
+
+- **Instantánea** (`herramientas/instantanea.js`): club y mánager, temporada, jornada, próximo rival, clasificación (posición, puntos, V/E/D, goles, top 5), rivales directos, plantilla (XI + banquillo con posición, media, rareza, shiny, lesión), enfermería, dinero y sobres.
+- **Lo que añade `partida.js` en cada evento**: último partido (marcador, rival, supertécnica), racha (actual + últimos 5), altas en enfermería, evoluciones, historial breve y **tramas** (automáticas: rachas, lesiones, liderato, descenso, falta de portero; y las que abra o cierre la IA).
+- **Reporte de partido**: el bookmarklet compara tu guardado con el del último envío; si se ha jugado una jornada, deduce el marcador por la diferencia de goles a favor/en contra y el rival por el calendario.
+- **Sin IA también funciona**: si Artifex no manda `noticia` (o la manda mal), la Action escribe la crónica con `redactor.js`, que también usa el contexto de la partida.
 
 ---
 
@@ -187,10 +216,12 @@ En ~1 minuto habrá un commit nuevo en `noticias.json` y la noticia saldrá en l
 4. Caducidad: 90 días, por ejemplo. Copia el token (`github_pat_…`) y guárdalo **solo** en Artifex.
 
 ### Paso 4 · Flujo en Artifex
-Crea un flujo con estos pasos (los nombres exactos dependen de Artifex; la idea es la misma en cualquier herramienta de automatización con webhooks):
+**Versión con IA (recomendada): sigue [`artifex/prompt-sistema.md`](artifex/prompt-sistema.md)**, que tiene el prompt de sistema exacto, el esquema JSON de salida y los 5 pasos (webhook → clave → contexto de Pages → Claude → GitHub). Necesitas además una clave de API de Anthropic (console.anthropic.com → API keys), guardada como secreto en Artifex.
+
+Versión mínima sin IA, para probar primero la tubería (la Action redacta con `redactor.js`). Crea un flujo con estos pasos (los nombres exactos dependen de Artifex; la idea es la misma en cualquier herramienta de automatización con webhooks):
 
 1. **Disparador: Webhook (POST)**. Copia su URL pública. Acepta el cuerpo como JSON; si llega como texto (el bookmarklet envía `text/plain` para esquivar CORS), añade un paso *Parse JSON* sobre el cuerpo.
-2. **Condición**: `body.clave == "tu-clave"` → si no coincide, termina. (Y que `body.texto_crudo` no esté vacío.)
+2. **Condición**: `body.clave == "tu-clave"` → si no coincide, termina. (Y que `body.evento.texto_crudo` no esté vacío.)
 3. **Acción: HTTP Request**
    - Método: `POST`
    - URL: `https://api.github.com/repos/TU_USUARIO/periodico-kanto/dispatches`
@@ -215,21 +246,22 @@ Prueba la llamada a GitHub desde tu PC (sustituye el token y el usuario):
 
 ```powershell
 $h = @{ Authorization = "Bearer github_pat_XXXX"; Accept = "application/vnd.github+json" }
-$b = '{"event_type":"aviso-pokesoccer","client_payload":{"texto_crudo":"Victoria 3-1 con Tormenta de Fuego","via":"prueba"}}'
+$b = '{"event_type":"aviso-pokesoccer","client_payload":{"evento":{"texto_crudo":"Victoria 3-1 con Tormenta de Fuego","via":"prueba"}}}'
 Invoke-RestMethod -Method Post -Uri "https://api.github.com/repos/TU_USUARIO/periodico-kanto/dispatches" -Headers $h -Body $b -ContentType "application/json"
 ```
 
 ### Paso 5 · Conectar la web y el bookmarklet
-1. Abre tu periódico → **✎ Redacción → Configuración de la conexión**.
+1. Abre tu periódico → **Redacción rápida** (botón ✎ discreto abajo a la derecha, el enlace del pie o la tecla **R**) → **Configuración de la conexión**.
 2. Pega la URL del webhook de Artifex y tu clave → *Guardar configuración*.
-3. Arrastra el botón **📰 Enviar a Kanto** a la barra de marcadores.
+3. Arrastra el botón **📰 Kanto** a la barra de marcadores (si cambias la configuración, vuelve a arrastrarlo).
+4. Desde el móvil u otro PC: abre el periódico, pulsa ✎ y pega el aviso. Llega sin instantánea, pero Artifex usa el `partida.json` publicado.
 
 ### Paso 6 · Prueba de punta a punta
-1. En la web: Redacción → escribe `Squirtle ha evolucionado a Wartortle` → **Enviar a Artifex**.
-2. Artifex → ejecución del flujo en verde, HTTP 204 de GitHub.
-3. GitHub → **Actions**: la ejecución *repository_dispatch* termina en verde y hay un commit en `noticias.json`.
-4. Recarga el periódico (o espera 2 min): la evolución aparece en portada.
-5. Ahora en `pokesoccer.com`: juega, y cuando salga un aviso pulsa **📰 Enviar a Kanto**.
+1. En `pokesoccer.com`, pulsa **📰 Kanto → Sincronizar**. En ~1 min `partida.json` tiene tu club real y desaparece el aviso de «datos de ejemplo».
+2. Juega un partido y pulsa **📰 Kanto → Reporte de partido**.
+3. Artifex → ejecución del flujo en verde: respuesta de Claude con `noticia` y HTTP 204 de GitHub.
+4. GitHub → **Actions**: la ejecución *repository_dispatch* termina en verde con un commit de `noticias.json` y `partida.json`.
+5. Recarga el periódico: la crónica sale en *Crónicas de Partido*, y el panel *Mi club* muestra el marcador, la racha y la tabla nuevos.
 
 ### Problemas típicos
 | Síntoma | Causa / solución |
@@ -240,11 +272,14 @@ Invoke-RestMethod -Method Post -Uri "https://api.github.com/repos/TU_USUARIO/per
 | La web no muestra la noticia nueva | Caché de Pages: espera 1–2 min y recarga con Ctrl+F5. |
 | El bookmarklet abre el periódico en vez de enviar | PokéSoccer bloquea peticiones externas (CSP): usa el userscript, que no tiene esa limitación. |
 | "Enviado (sin confirmación)" en el panel | El webhook no devuelve cabeceras CORS; funciona igual, pero no se puede leer la respuesta. |
+| Sale la noticia pero no la de la IA | En el log de la Action aparece `Noticia de la IA descartada (campo)`. Revisa que Artifex reenvía `noticia` dentro de `client_payload`. |
+| "No encuentro tu partida en este navegador" | El bookmarklet se pulsó fuera de `pokesoccer.com` o en un navegador donde no tienes la partida cargada. |
+| El reporte dice "Parte de la jornada" en vez del resultado | Es el primer envío (no había instantánea previa) o has jugado varias jornadas entre envíos. Pulsa *Reporte* después de cada partido. |
 
 ### Probar en local
 - Doble clic en `index.html` → funciona con noticias de respaldo (el navegador no deja leer `noticias.json` desde `file://`).
 - Con servidor: `python -m http.server 8000` dentro de la carpeta y abre `http://localhost:8000`.
-- Probar el script de Actions (necesita Node 18+): `$env:EVENTO='{"texto_crudo":"¡Has fichado a Charizard!"}'; node scripts/publicar.js`
+- Probar el script de Actions (necesita Node 18+): `$env:EVENTO='{"evento":{"texto_crudo":"¡Has fichado a Charizard!"}}'; node scripts/publicar.js`
 
 ---
 

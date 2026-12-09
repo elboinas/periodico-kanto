@@ -19,6 +19,7 @@
   --sec-cronicas: #2a4b8d;
   --sec-supertecnicas: #6b3fa0;
   --sec-vestuario: #2e7d5b;
+  --sec-rumores: #5a5a5a;
 
   --f-mancheta: 'Playfair Display', 'Times New Roman', Georgia, serif;
   --f-titular: 'Oswald', 'Arial Narrow', Impact, sans-serif;
@@ -213,6 +214,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .etiqueta--cronicas { --sec: var(--sec-cronicas); }
 .etiqueta--supertecnicas { --sec: var(--sec-supertecnicas); }
 .etiqueta--vestuario { --sec: var(--sec-vestuario); }
+.etiqueta--rumores { --sec: var(--sec-rumores); }
 
 .tipo {
   display: inline-flex; align-items: center; gap: 5px;
@@ -380,6 +382,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tarjeta--cronicas { --sec: var(--sec-cronicas); }
 .tarjeta--supertecnicas { --sec: var(--sec-supertecnicas); }
 .tarjeta--vestuario { --sec: var(--sec-vestuario); }
+.tarjeta--rumores { --sec: var(--sec-rumores); }
+.tarjeta--rumores .tarjeta__titular { font-style: italic; }
 .tarjeta--alta { grid-column: span 2; }
 .tarjeta--alta .tarjeta__titular { font-size: 30px; }
 .tarjeta__titular {
@@ -625,3 +629,53 @@ dialog::backdrop { background: rgba(27,26,23,.6); backdrop-filter: blur(2px); }
   .lector article { padding: 22px 18px 30px; }
   .redaccion__form, .redaccion__vista, .redaccion__cabecera { padding-left: 16px; padding-right: 16px; }
 }
+
+/* ---------- Mi club: datos vivos de partida.json ---------- */
+.franja__marcador { font-weight: 700; }
+.aviso-ejemplo {
+  margin: 12px 0 0; padding: 8px 12px;
+  border: 2px dashed var(--sec-mercado); background: rgba(184,134,11,.08);
+  font-size: 14px;
+}
+.caja--club { border-top-color: var(--rojo); }
+.caja__sub {
+  margin: 14px 0 6px; padding-bottom: 3px; border-bottom: 1px solid var(--regla);
+  font-family: var(--f-titular); font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+}
+.caja--club ul, .caja--club ol { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.caja--club li { display: flex; gap: 6px; align-items: baseline; padding: 2px 0; }
+.caja--club button {
+  border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; text-align: left;
+  text-decoration: underline dotted; text-underline-offset: 3px;
+}
+.caja--club button:hover { color: var(--rojo); }
+.ultimo-partido__ante { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.ultimo-partido__marcador {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center;
+  margin: 6px 0; font-family: var(--f-titular); text-transform: uppercase; font-size: 13px;
+}
+.ultimo-partido__marcador span:last-child { text-align: right; }
+.ultimo-partido__marcador strong {
+  font-size: 28px; padding: 0 8px; background: var(--tinta); color: var(--papel);
+}
+.ultimo-partido--V strong { background: var(--sec-vestuario); }
+.ultimo-partido--D strong { background: var(--rojo); }
+.ultimo-partido__tec, .ultimo-partido__prox { margin: 2px 0; font-size: 13px; font-style: italic; }
+.racha { display: flex; gap: 4px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+.racha__bola {
+  width: 22px; height: 22px; border-radius: 50%; display: inline-grid; place-items: center;
+  font: 700 11px var(--f-titular); color: #fff; background: #888;
+}
+.racha__bola--V { background: var(--sec-vestuario); }
+.racha__bola--D { background: var(--rojo); }
+.racha__texto { margin-left: 6px; font-size: 13px; font-style: italic; }
+.tabla li span:first-child { width: 22px; }
+.tabla li span:last-child { margin-left: auto; font-weight: 700; }
+.tabla__yo { background: rgba(200,16,46,.08); }
+.cruz { color: var(--rojo); }
+.plantilla__pos { width: 34px; font: 700 11px var(--f-titular); color: #4a463d; }
+.plantilla__media { margin-left: auto; font-weight: 700; }
+.plantilla--suplente { opacity: .7; }
+.plantilla--baja button { text-decoration: line-through; color: var(--rojo); }
+.tramas li::before { content: '▸'; color: var(--rojo); }
+.boton-redaccion { width: 36px; height: 36px; padding: 0; border-radius: 50%; opacity: .35; }

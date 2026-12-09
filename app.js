@@ -34,7 +34,10 @@
     'Lucario sube al nivel 25'
   ];
 
+  var P = window.KantoPartida;
+
   var estado = {
+    partida: null,
     publicadas: [],
     borradores: leerJSON(LS_BORRADORES, []),
     filtro: 'todas',
@@ -99,6 +102,7 @@
   }
 
   function jornadaActual(lista) {
+    if (estado.partida && estado.partida.jornada) return estado.partida.jornada;
     return (lista || todas()).reduce(function (m, n) { return Math.max(m, +n.jornada || 0); }, 0) || 1;
   }
 
@@ -107,6 +111,17 @@
   /* ------------------------------------------------------------------ */
 
   function cargar() {
+    return Promise.all([cargarPartida(), cargarNoticias()]).then(pintar);
+  }
+
+  function cargarPartida() {
+    return fetch('partida.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (p) { estado.partida = p; })
+      .catch(function (err) { console.warn('[Kanto] Sin partida.json:', err.message); });
+  }
+
+  function cargarNoticias() {
     var url = 'noticias.json?t=' + Date.now();
     return fetch(url, { cache: 'no-store' })
       .then(function (r) {
@@ -125,8 +140,7 @@
           estado.publicadas = AVISOS_RESPALDO.map(function (a) { return R.redactar(a); });
           estado.origen = 'respaldo';
         }
-      })
-      .then(pintar);
+      });
   }
 
   function valida(n) {
@@ -164,7 +178,8 @@
     // Cabecera
     $('#fecha-edicion').textContent = capital(fmtLarga.format(new Date()));
     $('#numero-edicion').textContent = 'Edición nº ' + (total.length ? total.length : 1);
-    $('#jornada-actual').textContent = 'Jornada ' + jornadaActual(total);
+    var pt = estado.partida;
+    $('#jornada-actual').textContent = 'Temporada ' + ((pt && pt.temporada) || 1) + ' · Jornada ' + jornadaActual(total);
     $('#actualizado').textContent = estado.origen === 'respaldo'
       ? 'Edición de respaldo (sin conexión con noticias.json)'
       : 'Última actualización: ' + (estado.actualizado ? fechaCorta(estado.actualizado) : '—');
@@ -179,6 +194,86 @@
 
     pintarTeletipo(total);
     pintarLateral(total);
+    pintarPartida();
+  }
+
+  /* Datos vivos de la partida (partida.json) -------------------------- */
+  var LETRA = { V: 'victoria', E: 'empate', D: 'derrota' };
+
+  function pintarPartida() {
+    var p = estado.partida;
+    $('#mi-club').hidden = !p;
+    $('#aviso-ejemplo').hidden = !(p && p.ejemplo);
+    if (!p) return;
+
+    var club = (p.club && p.club.nombre) || 'Mi club';
+    var c = p.clasificacion || {};
+    var r = p.racha || {};
+    var u = p.ultimo_partido;
+
+    $('#oreja-club').textContent = club;
+    $('#oreja-manager').textContent = p.club && p.club.manager ? 'Míster: ' + p.club.manager : 'Pueblo Paleta';
+    $('#oreja-posicion').textContent = c.posicion ? c.posicion + 'º · ' + c.puntos + ' pts' : 'Pretemporada';
+    $('#oreja-racha').textContent = textoRacha(r) || 'Césped en perfecto estado';
+    $('#mi-club-titulo').textContent = club;
+
+    $('#franja-marcador').textContent = u ? 'Último: ' + u.marcador + (u.rival ? ' vs ' + u.rival : '') : 'Sin partidos todavía';
+    $('#franja-marcador').previousElementSibling.hidden = false;
+
+    $('#ultimo-partido').innerHTML = u
+      ? '<p class="ultimo-partido__ante">Último partido · J' + esc(u.jornada) + '</p>' +
+        '<p class="ultimo-partido__marcador ultimo-partido--' + esc(u.resultado) + '">' +
+          '<span>' + esc(club) + '</span><strong>' + esc(u.marcador) + '</strong><span>' + esc(u.rival || 'Rival') + '</span></p>' +
+        (u.supertecnica ? '<p class="ultimo-partido__tec">Supertécnica: «' + esc(u.supertecnica) + '»</p>' : '')
+      : '<p class="ultimo-partido__ante">Aún no se ha jugado ningún partido.</p>';
+    if (p.proximo_rival) $('#ultimo-partido').innerHTML += '<p class="ultimo-partido__prox">Próximo: <button data-buscar="' + esc(p.proximo_rival) + '">' + esc(p.proximo_rival) + '</button></p>';
+
+    $('#racha').innerHTML = (r.ultimos || []).map(function (x) {
+      return '<span class="racha__bola racha__bola--' + esc(x) + '" title="' + esc(LETRA[x] || '') + '">' + esc(x) + '</span>';
+    }).join('') + (r.n >= 2 ? '<span class="racha__texto">' + esc(textoRacha(r)) + '</span>' : '');
+
+    $('#tabla').innerHTML = (c.top || []).map(function (f) {
+      return '<li class="' + (f.yo ? 'tabla__yo' : '') + '"><span>' + f.pos + '.</span>' +
+        (f.yo ? '<strong>' + esc(f.equipo) + '</strong>' : '<button data-buscar="' + esc(f.equipo) + '">' + esc(f.equipo) + '</button>') +
+        '<span>' + f.pts + '</span></li>';
+    }).join('') || '<li>La liga aún no ha empezado.</li>';
+    if (c.posicion && c.posicion > 5) $('#tabla').innerHTML += '<li class="tabla__yo"><span>' + c.posicion + '.</span><strong>' + esc(club) + '</strong><span>' + c.puntos + '</span></li>';
+
+    $('#enfermeria').innerHTML = (p.enfermeria || []).map(function (x) {
+      return '<li><span class="cruz" aria-hidden="true">✚</span><button data-buscar="' + esc(x.nombre) + '">' + esc(x.nombre) + '</button>' +
+        (x.jornadas ? ' · ' + x.jornadas + ' jornada' + (x.jornadas > 1 ? 's' : '') : '') + '</li>';
+    }).join('') || '<li>Enfermería vacía. Todos disponibles.</li>';
+
+    $('#plantilla').innerHTML = (p.plantilla || []).map(function (j) {
+      return '<li class="' + (j.estado === 'lesionado' ? 'plantilla--baja' : '') + (j.titular ? '' : ' plantilla--suplente') + '">' +
+        '<span class="plantilla__pos">' + esc(j.posicion || '—') + '</span>' +
+        '<button data-buscar="' + esc(j.nombre) + '">' + esc(j.nombre) + (j.shiny ? ' ✦' : '') + '</button>' +
+        '<span class="plantilla__media">' + esc(j.media || '') + '</span></li>';
+    }).join('') || '<li>Plantilla sin sincronizar.</li>';
+
+    $('#tramas').innerHTML = (p.tramas || []).filter(function (t) { return t.estado !== 'cerrada'; }).map(function (t) {
+      return '<li>' + esc(t.texto) + '</li>';
+    }).join('') || '<li>Sin tramas abiertas.</li>';
+
+    // Sugerencias del buscador: plantilla + rivales
+    var nombres = (p.plantilla || []).map(function (j) { return j.nombre; })
+      .concat((c.top || []).filter(function (f) { return !f.yo; }).map(function (f) { return f.equipo; }))
+      .concat((p.rivales_directos || []).map(function (f) { return f.equipo; }))
+      .concat(p.proximo_rival ? [p.proximo_rival] : []);
+    $('#sugerencias').innerHTML = nombres.filter(function (n, i) { return n && nombres.indexOf(n) === i; })
+      .map(function (n) { return '<option value="' + esc(n) + '">'; }).join('');
+  }
+
+  function textoRacha(r) {
+    if (!r || !r.actual || r.n < 2) return '';
+    return r.n + ' ' + { V: 'victorias', E: 'empates', D: 'derrotas' }[r.actual] + ' seguid' + (r.actual === 'D' || r.actual === 'V' ? 'as' : 'os');
+  }
+
+  function buscar(texto) {
+    $('#buscador').value = texto;
+    estado.busqueda = texto;
+    pintar();
+    $('#contenido').scrollIntoView({ behavior: 'smooth' });
   }
 
   function capital(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
@@ -196,10 +291,10 @@
 
   var ROTULO_EVENTO = {
     racha: 'Racha', resultado: 'Crónica', fichaje: 'Fichaje', sobre: 'Sobres', mercado: 'Mercado',
-    lesion: 'Parte médico', evolucion: 'Evolución', nivel: 'Nivel', gol_supertecnica: 'Golazo', otro: 'Última hora'
+    lesion: 'Parte médico', evolucion: 'Evolución', nivel: 'Nivel', gol_supertecnica: 'Golazo', otro: 'Rumor'
   };
   var COLOR_SECCION = {
-    portada: '#c8102e', mercado: '#b8860b', cronicas: '#2a4b8d', supertecnicas: '#6b3fa0', vestuario: '#2e7d5b'
+    portada: '#c8102e', mercado: '#b8860b', cronicas: '#2a4b8d', supertecnicas: '#6b3fa0', vestuario: '#2e7d5b', rumores: '#5a5a5a'
   };
 
   function htmlFoto(n) {
@@ -304,7 +399,7 @@
         '<span>' + cuenta[k] + '</span></li>';
     }).join('') || '<li>Sin datos todavía</li>';
 
-    var breves = lista.filter(function (n) { return n.seccion === 'vestuario' || n.seccion === 'mercado'; }).slice(0, 5);
+    var breves = lista.filter(function (n) { return n.seccion === 'vestuario' || n.seccion === 'rumores'; }).slice(0, 5);
     $('#breves').innerHTML = breves.map(function (n) {
       return '<li><button data-id="' + esc(n.id) + '">' + esc(n.titular) + '</button>' +
         '<time datetime="' + esc(n.fecha) + '">' + esc(fechaCorta(n.fecha)) + '</time></li>';
@@ -349,8 +444,14 @@
       texto_crudo: texto,
       jornada: parseInt($('#aviso-jornada').value, 10) || null
     };
-    if (cfg.clave) ev.clave = cfg.clave;
     return ev;
+  }
+
+  // Lo que recibe el webhook de Artifex (mismo formato que el bookmarklet y el userscript)
+  function cargaWebhook(ev) {
+    var c = { evento: ev };
+    if (cfg.clave) c.clave = cfg.clave;
+    return c;
   }
 
   var ultimoEvento = null, ultimaNoticia = null;
@@ -365,7 +466,7 @@
     }
     try {
       ultimoEvento = ev;
-      ultimaNoticia = R.redactar(ev, { jornadaPorDefecto: jornadaActual() });
+      ultimaNoticia = R.redactar(ev, { jornadaPorDefecto: jornadaActual(), partida: P && P.contexto(estado.partida) });
       caja.innerHTML = htmlArticulo(ultimaNoticia, false);
     } catch (e) {
       caja.innerHTML = '<p class="estado estado--error">' + esc(e.message) + '</p>';
@@ -410,7 +511,7 @@
     var boton = $('#btn-enviar');
     boton.disabled = true;
     avisar('Enviando a Artifex…');
-    var cuerpo = JSON.stringify(ultimoEvento);
+    var cuerpo = JSON.stringify(cargaWebhook(ultimoEvento));
 
     fetch(cfg.webhook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: cuerpo })
       .then(function (r) {
@@ -432,7 +533,7 @@
   function copiarEvento() {
     previsualizar();
     if (!ultimoEvento) return avisar('Escribe primero un aviso.', 'error');
-    var txt = JSON.stringify(ultimoEvento, null, 2);
+    var txt = JSON.stringify(cargaWebhook(ultimoEvento), null, 2);
     (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject())
       .then(function () { avisar('JSON del evento copiado al portapapeles.', 'ok'); })
       .catch(function () { window.prompt('Copia el JSON del evento:', txt); });
@@ -448,30 +549,38 @@
     avisar('Configuración guardada en este navegador.', 'ok');
   }
 
-  /* Bookmarklet generado con tu configuración ------------------------ */
-  function codigoBookmarklet(c) {
-    var fuente = '(function(){' +
-      'var W=' + JSON.stringify(c.webhook || '') + ',P=' + JSON.stringify(c.periodico || '') + ',K=' + JSON.stringify(c.clave || '') + ';' +
-      'function vis(e){var r=e.getBoundingClientRect();return r.width>0&&r.height>0}' +
-      'var t=String(window.getSelection()||"").trim();' +
-      'if(!t){var s=document.querySelectorAll("[role=alert],[role=status],[aria-live],.toast,.Toastify__toast,.notification,.snackbar,.swal2-popup,[class*=toast],[class*=notif],[class*=Notif],[class*=alert],[class*=modal]");' +
-      'for(var i=s.length-1;i>=0;i--){var x=(s[i].innerText||"").trim();if(x&&x.length<400&&vis(s[i])){t=x;break}}}' +
-      't=prompt("Aviso para El Periódico de Kanto (puedes editarlo):",t.replace(/\\s+/g," "));' +
-      'if(!t)return;' +
-      'function abrir(){window.open(P+"#redaccion="+encodeURIComponent(t),"_blank")}' +
-      'if(!W){abrir();return}' +
-      'var ev={version:1,origen:location.hostname,via:"bookmarklet",capturado:new Date().toISOString(),texto_crudo:t,jornada:null,url:location.origin+location.pathname};' +
-      'if(K)ev.clave=K;' +
-      'fetch(W,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(ev)})' +
-      '.then(function(){alert("📰 Aviso enviado a la redacción de Kanto")})' +
-      '.catch(function(){abrir()})' +
-      '})();';
-    return 'javascript:' + encodeURIComponent(fuente);
+  /* Bookmarklet: instantanea.js + captura.js + tu configuración ------- */
+  var fuentesBookmarklet = null;
+
+  function cargarFuentesBookmarklet() {
+    if (fuentesBookmarklet) return Promise.resolve(fuentesBookmarklet);
+    return Promise.all(['herramientas/instantanea.js', 'herramientas/captura.js'].map(function (u) {
+      return fetch(u, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(u); return r.text(); });
+    })).then(function (t) { fuentesBookmarklet = t; return t; });
+  }
+
+  function minimizar(js) {
+    return js.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s+/gm, '').replace(/\n+/g, '\n');
+  }
+
+  function codigoBookmarklet(c, fuentes) {
+    var conf = { webhook: c.webhook || '', clave: c.clave || '', periodico: c.periodico || '' };
+    var cuerpo = '(function(){var CFG=' + JSON.stringify(conf) + ';var self=window;' +
+      minimizar(fuentes[0]).replace(/typeof self !== 'undefined' \? self : this/, 'window') + '\n' +
+      'var KantoInstantanea=window.KantoInstantanea;' + minimizar(fuentes[1]) + '})();';
+    return 'javascript:' + encodeURIComponent(cuerpo);
   }
 
   function actualizarBookmarklet() {
     var a = $('#bookmarklet');
-    a.href = codigoBookmarklet(cfg);
+    cargarFuentesBookmarklet()
+      .then(function (f) {
+        a.href = codigoBookmarklet(cfg, f);
+        $('#bookmarklet-estado').textContent = cfg.webhook
+          ? 'Listo: envía al webhook configurado (' + Math.round(a.href.length / 1024) + ' KB).'
+          : 'Sin webhook: abrirá la Redacción rápida con el aviso. Configura el webhook y vuelve a arrastrarlo.';
+      })
+      .catch(function () { $('#bookmarklet-estado').textContent = 'No pude cargar herramientas/captura.js.'; });
   }
 
   /* ------------------------------------------------------------------ */
@@ -503,6 +612,9 @@
       var abrir = e.target.closest('[data-abrir-redaccion]');
       if (abrir) { abrirRedaccion(); return; }
 
+      var bus = e.target.closest('[data-buscar]');
+      if (bus) { buscar(bus.getAttribute('data-buscar')); return; }
+
       var borrar = e.target.closest('[data-borrar]');
       if (borrar) {
         var id = borrar.getAttribute('data-borrar');
@@ -519,6 +631,11 @@
     });
 
     document.addEventListener('keydown', function (e) {
+      // Atajo discreto: R abre la Redacción rápida
+      if ((e.key === 'r' || e.key === 'R') && !e.ctrlKey && !e.metaKey && !e.altKey &&
+          !/input|textarea|select/i.test(e.target.tagName) && !document.querySelector('dialog[open]')) {
+        e.preventDefault(); abrirRedaccion(); return;
+      }
       if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('article[data-id]')) {
         e.preventDefault();
         abrirNoticia(e.target.getAttribute('data-id'));

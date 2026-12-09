@@ -20,16 +20,18 @@
       <span class="franja__sep">·</span>
       <span id="numero-edicion">Edición nº —</span>
       <span class="franja__sep">·</span>
-      <span id="jornada-actual">Jornada —</span>
+      <span id="jornada-actual">Temporada — · Jornada —</span>
+      <span class="franja__sep">·</span>
+      <span id="franja-marcador" class="franja__marcador"></span>
       <span class="franja__precio">Precio: 1 Pokédólar</span>
     </div>
 
     <!-- Cabecera (mancheta) -->
     <header class="cabecera">
       <div class="oreja oreja--izq">
-        <span class="oreja__titulo">Fundado en</span>
-        <span>Pueblo Paleta</span>
-        <span class="oreja__pequeno">Año I de la Liga</span>
+        <span class="oreja__titulo">Diario oficioso del</span>
+        <span id="oreja-club">Mi club</span>
+        <span class="oreja__pequeno" id="oreja-manager">Pueblo Paleta</span>
       </div>
 
       <div class="cabecera__centro">
@@ -43,9 +45,9 @@
       </div>
 
       <div class="oreja oreja--der">
-        <span class="oreja__titulo">El tiempo</span>
-        <span id="tiempo">Soleado en Ciudad Verde</span>
-        <span class="oreja__pequeno">Césped en perfecto estado</span>
+        <span class="oreja__titulo">Clasificación</span>
+        <span id="oreja-posicion">—</span>
+        <span class="oreja__pequeno" id="oreja-racha">Césped en perfecto estado</span>
       </div>
     </header>
 
@@ -54,14 +56,16 @@
       <div class="secciones__botones" role="tablist">
         <button class="seccion-btn activo" data-filtro="todas" role="tab" aria-selected="true">Todas</button>
         <button class="seccion-btn" data-filtro="portada" role="tab" aria-selected="false">Portada</button>
+        <button class="seccion-btn" data-filtro="cronicas" role="tab" aria-selected="false">Crónicas de Partido</button>
         <button class="seccion-btn" data-filtro="mercado" role="tab" aria-selected="false">Mercado y Sobres</button>
-        <button class="seccion-btn" data-filtro="cronicas" role="tab" aria-selected="false">Crónicas</button>
+        <button class="seccion-btn" data-filtro="vestuario" role="tab" aria-selected="false">Vestuario y Enfermería</button>
+        <button class="seccion-btn" data-filtro="rumores" role="tab" aria-selected="false">Rumores</button>
         <button class="seccion-btn" data-filtro="supertecnicas" role="tab" aria-selected="false">Supertécnicas</button>
-        <button class="seccion-btn" data-filtro="vestuario" role="tab" aria-selected="false">Vestuario</button>
       </div>
       <label class="buscador">
-        <span class="sr-only">Buscar por Pokémon o palabra clave</span>
-        <input id="buscador" type="search" placeholder="Buscar Pokémon, técnica, rival…" autocomplete="off">
+        <span class="sr-only">Buscar por Pokémon de tu plantilla o rival</span>
+        <input id="buscador" type="search" list="sugerencias" placeholder="Busca a tus Pokémon o a un rival…" autocomplete="off">
+        <datalist id="sugerencias"></datalist>
       </label>
     </nav>
 
@@ -73,6 +77,10 @@
 
     <main id="contenido" class="contenido">
       <p class="aviso-carga" id="estado-carga">Rotativas en marcha… cargando la edición.</p>
+      <p class="aviso-ejemplo" id="aviso-ejemplo" hidden>
+        Edición de muestra: estos son datos de ejemplo. En cuanto envíes el primer aviso desde tu partida
+        (bookmarklet o userscript), el periódico pasará a contar <strong>tu</strong> temporada.
+      </p>
 
       <section id="portada" class="portada" aria-label="Noticia de portada"></section>
 
@@ -80,6 +88,19 @@
         <section id="columnas" class="columnas" aria-label="Más noticias"></section>
 
         <aside class="lateral" aria-label="Columna lateral">
+          <div class="caja caja--club" id="mi-club">
+            <h2 class="caja__titulo" id="mi-club-titulo">Mi club</h2>
+            <div id="ultimo-partido" class="ultimo-partido"></div>
+            <div id="racha" class="racha"></div>
+            <h3 class="caja__sub">Clasificación</h3>
+            <ol id="tabla" class="tabla"></ol>
+            <h3 class="caja__sub">Enfermería</h3>
+            <ul id="enfermeria" class="enfermeria"></ul>
+            <h3 class="caja__sub">Plantilla</h3>
+            <ul id="plantilla" class="plantilla"></ul>
+            <h3 class="caja__sub">Tramas abiertas</h3>
+            <ul id="tramas" class="tramas"></ul>
+          </div>
           <div class="caja">
             <h2 class="caja__titulo">Tipos en forma</h2>
             <ul id="tipos-forma" class="tipos-forma"></ul>
@@ -90,8 +111,8 @@
           </div>
           <div class="caja caja--anuncio">
             <p class="anuncio__titulo">¿Ha pasado algo en el campo?</p>
-            <p>Envía el aviso a la redacción y lo verás maquetado al instante.</p>
-            <button class="boton boton--sello" data-abrir-redaccion>Simular aviso</button>
+            <p>Pega el aviso del juego en la Redacción rápida y lo verás maquetado al instante.</p>
+            <button class="boton boton--sello" data-abrir-redaccion>Redacción rápida</button>
           </div>
         </aside>
       </div>
@@ -113,8 +134,8 @@
   </div>
 
   <!-- Botón discreto flotante -->
-  <button class="boton-redaccion" data-abrir-redaccion title="Redacción / Simular aviso">
-    <span aria-hidden="true">✎</span> Redacción
+  <button class="boton-redaccion" data-abrir-redaccion title="Redacción rápida (tecla R)" aria-label="Redacción rápida">
+    <span aria-hidden="true">✎</span>
   </button>
 
   <!-- Vista de lectura -->
@@ -128,8 +149,8 @@
     <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
     <header class="redaccion__cabecera">
       <p class="redaccion__ante">Mesa de redacción</p>
-      <h2 id="redaccion-titulo">Simular aviso de PokéSoccer</h2>
-      <p class="redaccion__ayuda">Pega o escribe un aviso tal cual sale en el juego. El redactor automático lo convierte en noticia al instante.</p>
+      <h2 id="redaccion-titulo">Redacción rápida</h2>
+      <p class="redaccion__ayuda">Pega un aviso tal cual sale en el juego (también desde el móvil u otro PC). Al enviarlo, la IA de Artifex lo cruza con tu partida y escribe la crónica; aquí ves el borrador del redactor automático.</p>
     </header>
 
     <div class="redaccion__rejilla">
@@ -181,8 +202,9 @@
           <button class="boton boton--claro" id="btn-guardar-cfg">Guardar configuración</button>
           <p class="nota">Se guarda solo en este navegador. <strong>Nunca</strong> pongas aquí el token de GitHub: el token vive dentro de Artifex.</p>
           <div class="bookmarklet-caja">
-            <p>Arrastra este botón a tu barra de marcadores y púlsalo en <code>pokesoccer.com</code> cuando salga un aviso:</p>
-            <a id="bookmarklet" class="bookmarklet" href="#">📰 Enviar a Kanto</a>
+            <p>Arrastra este botón a tu barra de marcadores y púlsalo en <code>pokesoccer.com</code>: abre un panel con <em>Enviar aviso</em>, <em>Reporte de partido</em> y <em>Sincronizar</em>. Vuelve a arrastrarlo si cambias la configuración.</p>
+            <a id="bookmarklet" class="bookmarklet" href="#">📰 Kanto</a>
+            <p class="nota" id="bookmarklet-estado"></p>
           </div>
         </details>
       </div>
@@ -197,6 +219,7 @@
   </dialog>
 
   <script src="redactor.js"></script>
+  <script src="partida.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

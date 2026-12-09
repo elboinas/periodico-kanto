@@ -20,11 +20,12 @@
   /* ------------------------------------------------------------------ */
 
   var SECCIONES = {
-    portada:       { nombre: 'Portada',               corto: 'Portada' },
-    mercado:       { nombre: 'Mercado y Sobres',      corto: 'Mercado' },
-    cronicas:      { nombre: 'Crónicas de Liga',      corto: 'Crónicas' },
-    supertecnicas: { nombre: 'Supertécnicas',         corto: 'Supertécnicas' },
-    vestuario:     { nombre: 'Enfermería y Vestuario', corto: 'Vestuario' }
+    portada:       { nombre: 'Portada',                corto: 'Portada' },
+    cronicas:      { nombre: 'Crónicas de Partido',    corto: 'Crónicas' },
+    mercado:       { nombre: 'Mercado y Sobres',       corto: 'Mercado' },
+    vestuario:     { nombre: 'Vestuario y Enfermería', corto: 'Vestuario' },
+    rumores:       { nombre: 'Rumores',                corto: 'Rumores' },
+    supertecnicas: { nombre: 'Supertécnicas',          corto: 'Supertécnicas' }
   };
 
   var TIPOS = {
@@ -596,11 +597,11 @@
 
     // Sección
     var seccion = {
-      fichaje: 'mercado', sobre: 'mercado', mercado: 'mercado',
+      fichaje: 'mercado', sobre: 'mercado', mercado: 'rumores',
       resultado: 'cronicas', racha: 'portada',
       gol_supertecnica: 'supertecnicas',
       lesion: 'vestuario', evolucion: 'vestuario', nivel: 'vestuario',
-      otro: 'cronicas'
+      otro: 'rumores'
     }[tipoEvento];
     if (desenlace === 'goleada' || (tipoEvento === 'evolucion') || (rarezaTop && tipoEvento !== 'lesion')) seccion = 'portada';
     if (evento.seccion && SECCIONES[evento.seccion]) seccion = evento.seccion;
@@ -608,7 +609,7 @@
     // Variables de plantilla
     var resumen = crudo
       .replace(/[¡!]/g, '')
-      .replace(/^\s*(alerta|aviso|noticia|info|notificaci[oó]n)[^:]{0,20}:\s*/i, '')
+      .replace(/^\s*(alerta|aviso|noticia|info|notificaci[oó]n|oferta recibida)[^:]{0,20}:\s*/i, '')
       .replace(/^[¿?\s]+/, '').replace(/[.\s]+$/, '');
     if (resumen.length > 70) resumen = resumen.slice(0, 67).replace(/\s+\S*$/, '') + '…';
     resumen = resumen.charAt(0).toLowerCase() + resumen.slice(1);
@@ -664,6 +665,8 @@
     var subtitulo = capitalizar(rellenar(elegir(subLista, semilla >>> 3), v));
     if (!subtitulo) subtitulo = 'La redacción de Kanto recoge el último aviso llegado desde el campo.';
     var cuerpo = pl.cuerpo.map(function (p) { return capitalizar(rellenar(p, v)); }).filter(Boolean);
+    var extra = parrafoContexto(opciones.partida, tipoEvento, poke ? poke.nombre : null);
+    if (extra) cuerpo.splice(cuerpo.length - 1, 0, extra);
 
     var etiquetas = [SECCIONES[seccion].nombre, tipoNombre];
     if (poke) etiquetas.push(poke.nombre);
@@ -693,6 +696,34 @@
         texto_crudo: crudo
       }
     };
+  }
+
+  // Una frase que ata la noticia a la situación del club (partida.json → KantoPartida.contexto)
+  function parrafoContexto(ctx, tipo, protagonista) {
+    if (!ctx || !ctx.club) return null;
+    var club = ctx.club;
+    var otros = (ctx.titulares || []).filter(function (n) { return n !== protagonista; }).slice(0, 3);
+    switch (tipo) {
+      case 'resultado':
+      case 'racha':
+        if (!ctx.posicion) return null;
+        return 'El ' + club + ' suma ' + ctx.puntos + ' puntos y ' +
+          (ctx.posicion === 1 ? 'manda en la clasificación' : 'ocupa la ' + ctx.posicion + 'ª plaza') +
+          (ctx.proximo_rival ? '. Próxima parada: ' + ctx.proximo_rival + '.' : '.');
+      case 'lesion':
+        return 'Un contratiempo serio para el míster' + (ctx.manager ? ' ' + ctx.manager : '') +
+          ', que tendrá que recomponer el once' + (otros.length ? ' alrededor de ' + lista(otros) : '') + '.';
+      case 'fichaje':
+      case 'sobre':
+      case 'evolucion':
+        return otros.length ? (protagonista || 'La novedad') + ' se suma a un vestuario en el que ya brillan ' + lista(otros) + '.' : null;
+      default:
+        return null;
+    }
+  }
+
+  function lista(a) {
+    return a.length > 1 ? a.slice(0, -1).join(', ') + ' y ' + a[a.length - 1] : a[0];
   }
 
   function toInt(x) {
