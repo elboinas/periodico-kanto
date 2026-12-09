@@ -52,12 +52,12 @@ jobs:
           # Varios avisos casi a la vez: si el push choca, se rehace sobre la última versión.
           for intento in 1 2 3 4 5; do
             node scripts/publicar.js
-            git add noticias.json
+            git add noticias.json partida.json
             if git diff --cached --quiet; then
               echo "Nada nuevo que publicar."
               exit 0
             fi
-            git commit -m "Noticia automática desde PokéSoccer"
+            git commit -m "Noticia y partida actualizadas desde PokéSoccer"
             if git push origin HEAD:main; then
               exit 0
             fi
