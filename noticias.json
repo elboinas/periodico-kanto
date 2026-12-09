@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:35:27.192Z",
+  "actualizado": "2026-12-09T18:35:41.106Z",
   "noticias": [
+    {
+      "id": "nk-20261209-aficion-243wyg",
+      "fecha": "2026-12-09T18:35:41.106Z",
+      "jornada": 2,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@pidgey_vuela_alto",
+        "@meowth_abonado",
+        "@rattata_top_aficion"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "4 mensaje(s) nuevo(s) de la afición: @caterpie_dice_la_verdad: «Empatar 1-1 contra ese rival es como perder.» · @meowth_abonado: «El césped parece un campo de patatas. Así no hay quien juegue al toque.» · @rattata_top_aficion: «Golduck es el mejor fichaje que ha hecho este club en años.»"
+      },
+      "titular": "Cartas de la afición: entre la queja y la esperanza",
+      "subtitulo": "5 mensajes de aficionados y más de 740 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @pidgey_vuela_alto, que resumía así el sentir de buena parte de la grada: «Malvendieron a nuestros mejores jugadores por cuatro duros. Vergüenza.» Más de 320 aficionados le dieron la razón.",
+        "No fue una voz aislada. @meowth_abonado escribía «El césped parece un campo de patatas. Así no hay quien juegue al toque.»; @rattata_top_aficion escribía «Golduck es el mejor fichaje que ha hecho este club en años.»; @diglett_bajo_el_cesped escribía «1-1. Faltó gol, elptoboinas. Hay que buscar un delantero.».",
+        "Hay enfado, pero también una rendija abierta. La grada quiere creer; solo necesita un motivo.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261209-bxzt7m",
       "fecha": "2026-12-09T18:34:51.459Z",

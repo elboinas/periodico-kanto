@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:35:35.940Z",
+  "actualizado": "2026-12-09T18:35:41.108Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -250,6 +250,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 1,
+      "tipo": "aficion",
+      "texto": "4 mensaje(s) nuevo(s) de la afición: @caterpie_dice_la_verdad: «Empatar 1-1 contra ese rival es como perder.» · @meowth_abonado: «El césped parece un campo de patatas. Así no hay quien juegue al toque"
+    },
     {
       "jornada": 1,
       "tipo": "otro",
