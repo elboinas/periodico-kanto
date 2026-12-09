@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:12:49.022Z",
+  "actualizado": "2026-12-09T19:12:53.089Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -287,6 +287,11 @@
   "historial": [
     {
       "jornada": 3,
+      "tipo": "otro",
+      "texto": "arc · zorua"
+    },
+    {
+      "jornada": 3,
       "tipo": "resultado",
       "texto": "Empate 1-1 contra Athletic Arena en la jornada 3"
     },
@@ -354,11 +359,6 @@
       "jornada": 1,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Venusaur!"
-    },
-    {
-      "jornada": 2,
-      "tipo": "fichaje",
-      "texto": "Venusaur fichado. Alinéalo en Formación"
     }
   ],
   "liga": {

@@ -1,7 +1,36 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:12:49.020Z",
+  "actualizado": "2026-12-09T19:12:53.086Z",
   "noticias": [
+    {
+      "id": "nk-20261209-1tcyjs8",
+      "fecha": "2026-12-09T19:12:35.499Z",
+      "jornada": 3,
+      "seccion": "rumores",
+      "titular": "Teletipo de PokéSoccer: arc · zorua",
+      "subtitulo": "Una novedad que no ha pasado desapercibida en el vestuario.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «arc · zorua».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "arc · zorua"
+      }
+    },
     {
       "id": "nk-20261209-gtos9y",
       "fecha": "2026-12-09T19:12:35.470Z",
