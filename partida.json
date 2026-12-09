@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T17:46:54.605Z",
+  "actualizado": "2026-12-09T18:12:05.498Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -185,7 +185,13 @@
       "origen": "ia"
     }
   ],
-  "historial": [],
+  "historial": [
+    {
+      "jornada": 1,
+      "tipo": "previa",
+      "texto": "Previa de la jornada 1 (temporada 1): Club Pradera"
+    }
+  ],
   "liga": {
     "tabla": [
       {

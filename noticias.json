@@ -1,7 +1,42 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T17:00:00Z",
+  "actualizado": "2026-12-09T18:12:05.497Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j1",
+      "fecha": "2026-12-09T18:12:05.497Z",
+      "jornada": 1,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "tierra",
+      "urgencia": "media",
+      "pokemon_protagonista": "Capitán Charizard",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Club Pradera",
+      "etiquetas": [
+        "Previa",
+        "Jornada 1",
+        "Club Pradera",
+        "Capitán Charizard",
+        "Alakazam"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 1 (temporada 1): Club Pradera"
+      },
+      "titular": "Previa J1: el Aletico Paniagua se mide a un Club Pradera que parte como favorito",
+      "subtitulo": "En casa y con Capitán Charizard y Alakazam como estandartes, ante un rival de media 79 y tipo Tierra y Roca.",
+      "cuerpo": [
+        "Llega la jornada 1 y el Aletico Paniagua abre las puertas de su estadio al Club Pradera. Es el estreno liguero: nadie tiene un solo punto y todo está por escribir.",
+        "El Club Pradera es un bloque de tipo Tierra y Roca que forma con un 5-4-1 y una media de 79, 14 puntos por encima de nuestro once titular (65).",
+        "La responsabilidad recae sobre Capitán Charizard (DC, 75) y Alakazam (DC, 75). La enfermería está vacía: el míster tiene a todos disponibles.",
+        "La grada llega indignada y en pie de guerra: solo una buena tarde puede empezar a cerrar heridas.",
+        "En el resto de la jornada destacan el Real Unión Islas Naranja – Club Escarcha y el Unión Celeste – Athletic Arena."
+      ],
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261209-aficion-1u3j5z9",
       "fecha": "2026-12-09T11:45:00.000Z",
@@ -22,9 +57,19 @@
         "La herida viene de lejos: abonos pagados por media grada cerrada «por obras», un césped en el que «los Diglett hacen hoyos y nadie los tapa» y una camiseta sin patrocinador. Pero entre tanto enfado asoma una rendija: @pidgey_vuela_alto promete que, si alguien arregla el estadio, «volveremos».",
         "El mensaje es claro: la paciencia está bajo mínimos y la afición pide hechos, no palabras. El míster elptoboinas tiene deberes dentro y fuera del campo, y el primero es ganarse a su propia grada."
       ],
-      "etiquetas": ["La Grada", "Afición", "@nidoran_f_socia", "@caterpie_dice_la_verdad", "@pidgey_vuela_alto"],
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@nidoran_f_socia",
+        "@caterpie_dice_la_verdad",
+        "@pidgey_vuela_alto"
+      ],
       "firma": "Voz del Estadio",
-      "fuente": { "origen": "pokesoccer.com", "via": "cronista", "texto_crudo": "11 mensajes de la red social del club (temporada 1, pretemporada)" }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "11 mensajes de la red social del club (temporada 1, pretemporada)"
+      }
     },
     {
       "id": "nk-20261209-previa-liga-j1",
@@ -46,9 +91,18 @@
         "El partido más igualado sobre el papel es el Ciudad Plateada CF – Inter Orquídea, con apenas 4 puntos de media de diferencia. En el otro extremo, el Real Unión Islas Naranja recibe al Club Escarcha con 14 puntos de ventaja en la media.",
         "Y en medio de todos ellos, el Aletico Paniagua: el club con la plantilla más modesta de la liga, una afición en pie de guerra y un debut ante el Club Pradera, un 5-4-1 de Tierra y Roca que no regala nada."
       ],
-      "etiquetas": ["La Liga", "Jornada 1", "Real Unión Islas Naranja", "Unión Celeste"],
+      "etiquetas": [
+        "La Liga",
+        "Jornada 1",
+        "Real Unión Islas Naranja",
+        "Unión Celeste"
+      ],
       "firma": "Sección de Liga · Meseta Añil",
-      "fuente": { "origen": "pokesoccer.com", "via": "cronista", "texto_crudo": "Calendario de la jornada 1" }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Calendario de la jornada 1"
+      }
     },
     {
       "id": "nk-20261209-fichajes-verano",
@@ -69,9 +123,18 @@
         "Primeape, defensa central de media 68, es la operación estrella y el fichaje más caro del verano. Arbok (65) se adueña del lateral derecho y Onix (61) ocupará el izquierdo: una línea defensiva rehecha casi por completo.",
         "Con las arcas tiritando tras la operación, el club confía en que la defensa nueva y la pegada de Charizard y Alakazam basten para competir desde el primer día."
       ],
-      "etiquetas": ["Fichajes", "Primeape", "Arbok", "Onix"],
+      "etiquetas": [
+        "Fichajes",
+        "Primeape",
+        "Arbok",
+        "Onix"
+      ],
       "firma": "Sección de Mercado · Ciudad Azulona",
-      "fuente": { "origen": "pokesoccer.com", "via": "sincronizacion", "texto_crudo": "Aletico Paniagua ficha a Primeape por €1,5M. · Onix por €414K. · Arbok por €862K." }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "sincronizacion",
+        "texto_crudo": "Aletico Paniagua ficha a Primeape por €1,5M. · Onix por €414K. · Arbok por €862K."
+      }
     },
     {
       "id": "nk-20261209-previa-j1",
@@ -93,9 +156,18 @@
       "marcador": null,
       "supertecnica": null,
       "rival": "Club Pradera",
-      "etiquetas": ["Jornada 1", "Club Pradera", "Charizard", "Alakazam"],
+      "etiquetas": [
+        "Jornada 1",
+        "Club Pradera",
+        "Charizard",
+        "Alakazam"
+      ],
       "firma": "Redacción · Ciudad Verde",
-      "fuente": { "origen": "pokesoccer.com", "via": "sincronizacion", "texto_crudo": "Temporada 1, jornada 1: Aletico Paniagua contra Club Pradera" }
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "sincronizacion",
+        "texto_crudo": "Temporada 1, jornada 1: Aletico Paniagua contra Club Pradera"
+      }
     }
   ]
 }
