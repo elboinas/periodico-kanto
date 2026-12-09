@@ -138,7 +138,7 @@
     var ev = [];
     if (!a || !b || !b.league || !a.league) return ev;
     var yo = miIndice(b);
-    var jornada = (b.league.round || 0);
+    var jornada = Math.max(1, b.league.round || 0); // league.round = jornadas ya disputadas (empieza en 0)
 
     // 1) Partido(s) jugado(s)
     var fa = (a.league.table || [])[yo] || {}, fb = (b.league.table || [])[yo] || {};

@@ -23,7 +23,7 @@
   var g = KantoInstantanea.leerGuardado(window.localStorage);
   var snap = g ? KantoInstantanea.instantanea(g.d) : null;
   // El juego no guarda el nombre del club: se usa el del periódico
-  if (snap && snap.club.nombre_auto && CFG.club) {
+  if (snap && CFG.club && snap.club.nombre !== CFG.club) {
     var auto = snap.club.nombre;
     snap.club.nombre = CFG.club; snap.club.nombre_auto = false;
     snap.clasificacion.top.forEach(function (f) { if (f.yo) f.equipo = CFG.club; });
@@ -81,10 +81,10 @@
       var res = gf > gc ? 'Victoria' : gf < gc ? 'Derrota' : 'Empate';
       var rival = anterior.proximo_rival;
       return {
-        texto: res + ' ' + gf + '-' + gc + (rival ? ' contra ' + rival : '') + ' en la jornada ' + (anterior.jornada + 1) +
+        texto: res + ' ' + gf + '-' + gc + (rival ? ' contra ' + rival : '') + ' en la jornada ' + anterior.jornada +
           '. El ' + snap.club.nombre + ' queda ' + b.posicion + 'º con ' + b.puntos + ' puntos',
         tipo: 'resultado',
-        jornada: anterior.jornada + 1,
+        jornada: anterior.jornada,
         datos: { marcador: gf + '-' + gc, rival: rival }
       };
     }

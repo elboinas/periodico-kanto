@@ -74,7 +74,8 @@
       especie: nombre(j.sp),
       posicion: j.pos || null,
       media: j.o0 || null,
-      rareza: j.tier === 'legend' ? 'legendario' : j.tier === 'epic' ? 'épico' : j.tier === 'rare' ? 'raro' : 'común',
+      rareza: /legend/.test(j.tier) ? 'legendario' : /epic/.test(j.tier) ? 'épico' : /rar/.test(j.tier) ? 'raro' :
+        /inicial|starter/.test(j.tier) ? 'inicial' : 'común',
       shiny: !!j.shiny,
       titular: !!titular,
       estado: l ? 'lesionado' : 'ok',
@@ -95,7 +96,7 @@
       .concat((d.bench || []).filter(Boolean).map(function (j) { return jugador(j, false); }));
 
     // Rivales directos: los 2 de arriba y los 2 de abajo en la tabla
-    var directos = yo ? tabla.filter(function (f) { return !f.yo && Math.abs(f.pos - yo.pos) <= 2; })
+    var directos = yo && yo.pj ? tabla.filter(function (f) { return !f.yo && Math.abs(f.pos - yo.pos) <= 2; })
       .map(function (f) { return { equipo: f.equipo, posicion: f.pos, puntos: f.pts, diferencia: f.pts - yo.pts }; }) : [];
 
     // Próximo rival
@@ -115,15 +116,17 @@
         formacion: d.form || null
       },
       temporada: d.league.season || 1,
-      jornada: d.league.round || 0,
+      // league.round cuenta las jornadas ya disputadas (empieza en 0): la jornada en curso es round + 1
+      jornada: (d.league.round || 0) + 1,
+      jornadas_jugadas: d.league.round || 0,
       proximo_rival: proximo,
       clasificacion: {
-        posicion: yo ? yo.pos : null,
+        posicion: yo && yo.pj ? yo.pos : null, // sin partidos no hay posición real
         puntos: yo ? yo.pts : 0,
         pj: yo ? yo.pj : 0, g: yo ? yo.g : 0, e: yo ? yo.e : 0, p: yo ? yo.p : 0,
         gf: yo ? yo.gf : 0, gc: yo ? yo.gc : 0,
         equipos: tabla.length,
-        top: tabla.slice(0, 5).map(function (f) { return { pos: f.pos, equipo: f.equipo, pts: f.pts, yo: f.yo }; })
+        top: (yo && yo.pj ? tabla : []).slice(0, 5).map(function (f) { return { pos: f.pos, equipo: f.equipo, pts: f.pts, yo: f.yo }; })
       },
       rivales_directos: directos,
       plantilla: plantilla,
