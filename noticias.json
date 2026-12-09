@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:53:07.009Z",
+  "actualizado": "2026-12-09T18:53:11.986Z",
   "noticias": [
+    {
+      "id": "nk-20261209-aficion-1wx5cs6",
+      "fecha": "2026-12-09T18:53:11.986Z",
+      "jornada": 3,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@sandshrew_desde_siempre",
+        "@rattata_top_aficion",
+        "@rattata_top_aficion"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "3 mensaje(s) nuevo(s) de la afición: @rattata_top_aficion: «Kangaskhan y Onix: la sociedad que nos va a dar la liga.» · @sandshrew_desde_siempre: «Qué química tienen Kangaskhan y Onix.» · @rattata_top_aficion: «Esa defensa hoy era un colador. 0-5.»"
+      },
+      "titular": "La afición del Aletico Paniagua espera señales",
+      "subtitulo": "5 mensajes de aficionados y más de 520 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @sandshrew_desde_siempre, que resumía así el sentir de buena parte de la grada: «Qué química tienen Kangaskhan y Onix.» Más de 150 aficionados le dieron la razón.",
+        "No fue una voz aislada. @rattata_top_aficion escribía «Golduck es el mejor fichaje que ha hecho este club en años.»; @rattata_top_aficion escribía «Kangaskhan y Onix: la sociedad que nos va a dar la liga.»; @rattata_top_aficion escribía «Esa defensa hoy era un colador. 0-5.».",
+        "La grada se mantiene a la espera. Los próximos resultados decidirán hacia dónde se inclina la balanza.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261209-bxvlfk",
       "fecha": "2026-12-09T18:53:01.356Z",
