@@ -232,12 +232,8 @@
       return '<span class="racha__bola racha__bola--' + esc(x) + '" title="' + esc(LETRA[x] || '') + '">' + esc(x) + '</span>';
     }).join('') + (r.n >= 2 ? '<span class="racha__texto">' + esc(textoRacha(r)) + '</span>' : '');
 
-    $('#tabla').innerHTML = (c.top || []).map(function (f) {
-      return '<li class="' + (f.yo ? 'tabla__yo' : '') + '"><span>' + f.pos + '.</span>' +
-        (f.yo ? '<strong>' + esc(f.equipo) + '</strong>' : '<button data-buscar="' + esc(f.equipo) + '">' + esc(f.equipo) + '</button>') +
-        '<span>' + f.pts + '</span></li>';
-    }).join('') || '<li>La liga aún no ha empezado.</li>';
-    if (c.posicion && c.posicion > 5) $('#tabla').innerHTML += '<li class="tabla__yo"><span>' + c.posicion + '.</span><strong>' + esc(club) + '</strong><span>' + c.puntos + '</span></li>';
+    pintarMesa(p, club);
+    pintarGrada(p);
 
     $('#enfermeria').innerHTML = (p.enfermeria || []).map(function (x) {
       return '<li><span class="cruz" aria-hidden="true">✚</span><button data-buscar="' + esc(x.nombre) + '">' + esc(x.nombre) + '</button>' +
@@ -255,13 +251,86 @@
       return '<li>' + esc(t.texto) + '</li>';
     }).join('') || '<li>Sin tramas abiertas.</li>';
 
-    // Sugerencias del buscador: plantilla + rivales
+    // Sugerencias del buscador: plantilla + todos los equipos de la liga
     var nombres = (p.plantilla || []).map(function (j) { return j.nombre; })
-      .concat((c.top || []).filter(function (f) { return !f.yo; }).map(function (f) { return f.equipo; }))
+      .concat(((p.liga && p.liga.tabla) || []).filter(function (f) { return !f.yo; }).map(function (f) { return f.equipo; }))
       .concat((p.rivales_directos || []).map(function (f) { return f.equipo; }))
       .concat(p.proximo_rival ? [p.proximo_rival] : []);
     $('#sugerencias').innerHTML = nombres.filter(function (n, i) { return n && nombres.indexOf(n) === i; })
       .map(function (n) { return '<option value="' + esc(n) + '">'; }).join('');
+  }
+
+  /* Mesa de datos: clasificación completa, resultados de la jornada y fichajes */
+  var filtroFichajes = 'propios';
+
+  function botonEquipo(nombre, yo) {
+    return yo ? '<strong>' + esc(nombre) + '</strong>' : '<button data-buscar="' + esc(nombre) + '">' + esc(nombre) + '</button>';
+  }
+
+  function pintarMesa(p, club) {
+    var liga = p.liga || {};
+    var tabla = liga.tabla || [];
+    var colores = {};
+    (liga.equipos || []).forEach(function (e) { colores[e.nombre] = e.color; });
+    var n = tabla.length;
+    var jugadas = tabla.reduce(function (m, f) { return Math.max(m, f.pj || 0); }, 0);
+    $('#tabla-jornada').textContent = jugadas ? 'tras la jornada ' + jugadas : 'pretemporada';
+
+    $('#tabla-liga tbody').innerHTML = tabla.map(function (f) {
+      var zona = f.pos <= 3 ? ' tabla-liga--alta' : f.pos > n - 3 ? ' tabla-liga--baja' : '';
+      var color = colores[f.equipo] ? '<i class="escudo" style="background:' + esc(colores[f.equipo]) + '"></i>' : '';
+      var dg = (f.dg > 0 ? '+' : '') + f.dg;
+      return '<tr class="' + (f.yo ? 'tabla-liga--yo' : '') + zona + '">' +
+        '<td>' + f.pos + '</td><td class="tabla-liga__equipo">' + color + botonEquipo(f.equipo, f.yo) + '</td>' +
+        '<td>' + f.pj + '</td><td>' + f.pg + '</td><td>' + f.pe + '</td><td>' + f.pp + '</td>' +
+        '<td>' + f.gf + '</td><td>' + f.gc + '</td><td>' + dg + '</td><td><strong>' + f.pts + '</strong></td>' +
+        '<td class="tabla-liga__forma">' + (f.forma || []).map(function (x) {
+          return '<span class="racha__bola racha__bola--' + esc(x) + '">' + esc(x) + '</span>';
+        }).join('') + '</td></tr>';
+    }).join('') || '<tr><td colspan="11">Sincroniza la partida para ver la clasificación.</td></tr>';
+
+    // Resultados de la última jornada (todos los partidos: el nuestro y los demás)
+    var res = liga.resultados;
+    $('#resultados-titulo').textContent = res ? 'Resultados · Jornada ' + res.jornada : 'Resultados';
+    $('#resultados').innerHTML = res ? res.partidos.map(function (m) {
+      var nuestro = m.local === club || m.visitante === club;
+      return '<li class="' + (nuestro ? 'resultados--nuestro' : '') + '">' + botonEquipo(m.local, m.local === club) +
+        '<span class="resultados__marcador">' + m.goles_local + '–' + m.goles_visitante + '</span>' +
+        botonEquipo(m.visitante, m.visitante === club) + '</li>';
+    }).join('') : '<li class="resultados__vacio">Aún no se ha disputado ninguna jornada.</li>';
+
+    var sig = liga.siguiente;
+    $('#proxima-titulo').textContent = sig ? 'Próxima jornada · J' + sig.jornada : 'Próxima jornada';
+    $('#proxima').innerHTML = sig && sig.partidos.length ? sig.partidos.map(function (m) {
+      var nuestro = m[0] === club || m[1] === club;
+      return '<li class="' + (nuestro ? 'resultados--nuestro' : '') + '">' + botonEquipo(m[0], m[0] === club) +
+        '<span class="resultados__marcador">vs</span>' + botonEquipo(m[1], m[1] === club) + '</li>';
+    }).join('') : '<li class="resultados__vacio">Calendario sin publicar.</li>';
+
+    pintarFichajes(p);
+  }
+
+  function pintarFichajes(p) {
+    var lista = (p.fichajes || []).filter(function (f) { return filtroFichajes === 'propios' ? f.propio : !f.propio; });
+    $$('[data-fichajes]').forEach(function (b) { b.classList.toggle('activo', b.getAttribute('data-fichajes') === filtroFichajes); });
+    $('#fichajes').innerHTML = lista.map(function (f) {
+      return '<tr><td>' + esc(f.jornada || '—') + '</td>' +
+        '<td><button data-buscar="' + esc(f.jugador) + '">' + esc(f.jugador) + (f.shiny ? ' ✦' : '') + '</button>' +
+          (f.rareza && f.rareza !== 'común' ? ' <span class="rareza rareza--' + esc(f.rareza) + '">' + esc(f.rareza) + '</span>' : '') + '</td>' +
+        '<td>' + esc(f.posicion || '—') + '</td><td>' + esc(f.media || '—') + '</td>' +
+        '<td>' + esc(f.club || '—') + '</td><td>' + esc(f.precio || '—') + '</td></tr>';
+    }).join('') || '<tr><td colspan="6">' + (filtroFichajes === 'propios' ? 'Todavía no hemos fichado a nadie.' : 'El resto de la liga aún no se ha movido en el mercado.') + '</td></tr>';
+  }
+
+  /* La Grada: termómetro de la afición y sus mensajes más compartidos */
+  function pintarGrada(p) {
+    var a = p.aficion || { mensajes: [] };
+    var TERM = { indignada: '🔥 Afición indignada', 'escéptica': '🌧 Afición escéptica', expectante: '⛅ Afición expectante', entregada: '☀ Afición entregada' };
+    $('#grada-termometro').textContent = a.mensajes.length ? (TERM[a.termometro] || '') + ' · ' + a.mensajes.length + ' mensajes' : '';
+    var top = a.mensajes.slice(0, 15).sort(function (x, y) { return (y.likes || 0) - (x.likes || 0); }).slice(0, 3);
+    $('#grada').innerHTML = top.map(function (m) {
+      return '<li><blockquote>«' + esc(m.texto) + '»</blockquote><cite>@' + esc(m.usuario || m.autor) + ' · ♥ ' + esc(m.likes || 0) + '</cite></li>';
+    }).join('') || '<li>La grada está en silencio… por ahora.</li>';
   }
 
   function textoRacha(r) {
@@ -616,6 +685,16 @@
 
       var bus = e.target.closest('[data-buscar]');
       if (bus) { buscar(bus.getAttribute('data-buscar')); return; }
+
+      var fch = e.target.closest('[data-fichajes]');
+      if (fch) { filtroFichajes = fch.getAttribute('data-fichajes'); if (estado.partida) pintarFichajes(estado.partida); return; }
+
+      var ir = e.target.closest('[data-ir-seccion]');
+      if (ir) {
+        var btn = $('.seccion-btn[data-filtro="' + ir.getAttribute('data-ir-seccion') + '"]');
+        if (btn) { btn.click(); $('#contenido').scrollIntoView({ behavior: 'smooth' }); }
+        return;
+      }
 
       var borrar = e.target.closest('[data-borrar]');
       if (borrar) {

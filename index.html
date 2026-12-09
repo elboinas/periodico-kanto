@@ -61,6 +61,8 @@
         <button class="seccion-btn" data-filtro="vestuario" role="tab" aria-selected="false">Vestuario y Enfermería</button>
         <button class="seccion-btn" data-filtro="rumores" role="tab" aria-selected="false">Rumores</button>
         <button class="seccion-btn" data-filtro="supertecnicas" role="tab" aria-selected="false">Supertécnicas</button>
+        <button class="seccion-btn" data-filtro="liga" role="tab" aria-selected="false">La Liga</button>
+        <button class="seccion-btn" data-filtro="grada" role="tab" aria-selected="false">La Grada</button>
       </div>
       <label class="buscador">
         <span class="sr-only">Buscar por Pokémon de tu plantilla o rival</span>
@@ -84,6 +86,58 @@
 
       <section id="portada" class="portada" aria-label="Noticia de portada"></section>
 
+      <!-- Mesa de datos: tabla, resultados y fichajes (se rellenan solos desde partida.json) -->
+      <section id="mesa" class="mesa" aria-label="Datos de la liga">
+        <div class="mesa__tabla">
+          <h2 class="mesa__titulo">Clasificación <span id="tabla-jornada" class="mesa__ante"></span></h2>
+          <div class="tabla-scroll">
+            <table id="tabla-liga" class="tabla-liga">
+              <thead>
+                <tr>
+                  <th scope="col" title="Posición">Pos</th>
+                  <th scope="col" class="tabla-liga__equipo">Equipo</th>
+                  <th scope="col" title="Partidos jugados">PJ</th>
+                  <th scope="col" title="Partidos ganados">PG</th>
+                  <th scope="col" title="Partidos empatados">PE</th>
+                  <th scope="col" title="Partidos perdidos">PP</th>
+                  <th scope="col" title="Goles a favor">GF</th>
+                  <th scope="col" title="Goles en contra">GC</th>
+                  <th scope="col" title="Diferencia de goles">DG</th>
+                  <th scope="col" title="Puntos">PTS</th>
+                  <th scope="col" class="tabla-liga__forma">Forma</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="mesa__leyenda">Zona alta <span class="leyenda leyenda--alta"></span> · Descenso <span class="leyenda leyenda--baja"></span> · Pulsa un equipo para ver sus noticias.</p>
+        </div>
+
+        <div class="mesa__jornada">
+          <h2 class="mesa__titulo" id="resultados-titulo">Resultados</h2>
+          <ul id="resultados" class="resultados"></ul>
+          <h2 class="mesa__titulo" id="proxima-titulo">Próxima jornada</h2>
+          <ul id="proxima" class="resultados resultados--proxima"></ul>
+        </div>
+
+        <div class="mesa__fichajes">
+          <h2 class="mesa__titulo">Fichajes
+            <span class="fichajes-filtro" role="group" aria-label="Filtrar fichajes">
+              <button class="activo" data-fichajes="propios">Nuestros</button>
+              <button data-fichajes="liga">Resto de la liga</button>
+            </span>
+          </h2>
+          <div class="tabla-scroll">
+            <table class="tabla-fichajes">
+              <thead>
+                <tr><th scope="col">J.</th><th scope="col">Jugador</th><th scope="col">Pos.</th><th scope="col">Media</th><th scope="col">Club</th><th scope="col">Precio</th></tr>
+              </thead>
+              <tbody id="fichajes"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       <div class="diario">
         <section id="columnas" class="columnas" aria-label="Más noticias"></section>
 
@@ -92,14 +146,18 @@
             <h2 class="caja__titulo" id="mi-club-titulo">Mi club</h2>
             <div id="ultimo-partido" class="ultimo-partido"></div>
             <div id="racha" class="racha"></div>
-            <h3 class="caja__sub">Clasificación</h3>
-            <ol id="tabla" class="tabla"></ol>
             <h3 class="caja__sub">Enfermería</h3>
             <ul id="enfermeria" class="enfermeria"></ul>
             <h3 class="caja__sub">Plantilla</h3>
             <ul id="plantilla" class="plantilla"></ul>
             <h3 class="caja__sub">Tramas abiertas</h3>
             <ul id="tramas" class="tramas"></ul>
+          </div>
+          <div class="caja caja--grada">
+            <h2 class="caja__titulo">La Grada</h2>
+            <p class="grada__termometro" id="grada-termometro"></p>
+            <ul id="grada" class="grada"></ul>
+            <button class="enlace-discreto" data-ir-seccion="grada">Leer la columna de la afición →</button>
           </div>
           <div class="caja">
             <h2 class="caja__titulo">Tipos en forma</h2>
@@ -220,6 +278,7 @@
 
   <script src="redactor.js"></script>
   <script src="partida.js"></script>
+  <script src="cronista.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

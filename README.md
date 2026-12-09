@@ -9,19 +9,23 @@ periodico-kanto/
 ├── styles.css
 ├── app.js                      ← carga, filtros, buscador, panel "Mi club", lector, Redacción rápida
 ├── redactor.js                 ← aviso crudo → noticia (respaldo automático si la IA falla)
-├── partida.js                  ← mantiene partida.json (último partido, racha, enfermería, tramas)
-├── partida.json                ← ESTADO VIVO DE MI PARTIDA (club, temporada, jornada, tabla, plantilla…)
+├── cronista.js                 ← piezas automáticas: «La Liga» (otros equipos), «Mercado de la liga», «La Grada»
+├── partida.js                  ← mantiene partida.json (tabla, resultados, fichajes, afición, racha, tramas…)
+├── partida.json                ← ESTADO VIVO DE MI PARTIDA (club, tabla completa, fichajes, afición, plantilla…)
 ├── noticias.json               ← las noticias publicadas
-├── scripts/publicar.js         ← lo ejecuta GitHub Actions: valida la noticia de la IA y actualiza ambos JSON
+├── scripts/publicar.js         ← lo ejecuta GitHub Actions: valida la IA, añade piezas de liga/grada y actualiza ambos JSON
 ├── .github/workflows/publicar.yml
 ├── artifex/prompt-sistema.md   ← PROMPT DE SISTEMA + flujo exacto de Artifex (webhook → Claude → GitHub)
+├── artifex/payloads-ejemplo.md ← formato de datos y payloads de ejemplo (partido, fichaje, tabla, otros equipos, afición)
 └── herramientas/
-    ├── instantanea.js          ← guardado de PokéSoccer → instantánea con formato partida.json
-    ├── captura.js              ← panel del bookmarklet (Enviar aviso · Reporte de partido · Sincronizar)
+    ├── instantanea.js          ← guardado de PokéSoccer → instantánea (tabla, calendario, fichajes, posts de la afición)
+    ├── captura.js              ← panel del bookmarklet (Enviar aviso · Reporte de partido · La Grada · Sincronizar)
     └── pokesoccer-kanto.user.js ← captura automática (Tampermonkey)
 ```
 
-> **Los datos de `partida.json` son de ejemplo** (`"ejemplo": true`; la web muestra un aviso). En cuanto llegue el primer envío con instantánea real desde el bookmarklet o el userscript, se sustituyen por los de tu save y se borran las noticias de muestra.
+> `partida.json` y `noticias.json` ya traen **datos reales de mi partida** (Atlético Paniagua, temporada 1, jornada 1). Para cambiar el nombre del club que usa el periódico, edita `club.nombre_fijo` en `partida.json`.
+
+**Qué se actualiza solo en la web:** la tabla de clasificación completa (Pos, Equipo, PJ, PG, PE, PP, GF, GC, DG, PTS y forma), los resultados de la jornada de todos los equipos, el calendario de la próxima, los fichajes (nuestros y del resto de la liga) y «La Grada», con el termómetro de la afición y sus mensajes más compartidos. Los formatos y ejemplos de cada evento están en [artifex/payloads-ejemplo.md](artifex/payloads-ejemplo.md).
 
 ## 0. Cómo se ata el periódico a tu partida
 

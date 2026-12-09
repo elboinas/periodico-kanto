@@ -25,6 +25,8 @@
     mercado:       { nombre: 'Mercado y Sobres',       corto: 'Mercado' },
     vestuario:     { nombre: 'Vestuario y Enfermería', corto: 'Vestuario' },
     rumores:       { nombre: 'Rumores',                corto: 'Rumores' },
+    liga:          { nombre: 'La Liga',                corto: 'Liga' },
+    grada:         { nombre: 'La Grada',               corto: 'Grada' },
     supertecnicas: { nombre: 'Supertécnicas',          corto: 'Supertécnicas' }
   };
 

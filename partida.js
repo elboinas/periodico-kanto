@@ -31,8 +31,112 @@
       plantilla: [],
       enfermeria: [],
       economia: { dinero: null, sobres: 0 },
+      liga: { tabla: [], equipos: [], resultados: null, forma: {}, siguiente: null },
+      fichajes: [],
+      aficion: { termometro: 'expectante', mensajes: [] },
       tramas: [],
       historial: []
+    };
+  }
+
+  // Cambia el nombre que trae el juego por el del periódico en toda la instantánea
+  function renombrar(obj, de, a) {
+    var nd = norm(de);
+    return JSON.parse(JSON.stringify(obj), function (k, v) {
+      if (typeof v !== 'string') return v;
+      if (norm(v) === nd) return a;
+      if (k === 'texto' && norm(v).indexOf(nd) === 0) return a + v.slice(de.length);
+      return v;
+    });
+  }
+
+  /* ---------- Liga: tabla completa + resultados de la última jornada ---------- */
+  function fusionarLiga(p, l) {
+    var antes = (p.liga && p.liga.tabla) || [];
+    var previa = {};
+    antes.forEach(function (f) { previa[f.equipo] = f; });
+    var ahora = {};
+    (l.tabla || []).forEach(function (f) { ahora[f.equipo] = f; });
+
+    var resultados = (p.liga && p.liga.resultados) || null;
+    // Si se ha jugado una jornada nueva, el marcador de cada partido sale de la diferencia de goles en la tabla
+    if (l.jugada && (!resultados || resultados.jornada !== l.jugada.jornada)) {
+      var partidos = [];
+      l.jugada.partidos.forEach(function (par) {
+        var a0 = previa[par[0]] || { pj: 0, gf: 0, gc: 0 }, b0 = previa[par[1]] || { pj: 0, gf: 0, gc: 0 };
+        var a1 = ahora[par[0]], b1 = ahora[par[1]];
+        if (!a1 || !b1 || a1.pj !== a0.pj + 1 || b1.pj !== b0.pj + 1) return;
+        partidos.push({ local: par[0], visitante: par[1], goles_local: a1.gf - a0.gf, goles_visitante: b1.gf - b0.gf });
+      });
+      if (partidos.length) resultados = { jornada: l.jugada.jornada, partidos: partidos };
+    }
+
+    // Racha de cada equipo (últimos 5) a partir de los resultados que vamos viendo
+    var forma = (p.liga && p.liga.forma) || {};
+    if (resultados && (!p.liga || !p.liga.resultados || p.liga.resultados.jornada !== resultados.jornada)) {
+      resultados.partidos.forEach(function (m) {
+        var rl = m.goles_local > m.goles_visitante ? 'V' : m.goles_local < m.goles_visitante ? 'D' : 'E';
+        var rv = rl === 'V' ? 'D' : rl === 'D' ? 'V' : 'E';
+        forma[m.local] = [rl].concat(forma[m.local] || []).slice(0, 5);
+        forma[m.visitante] = [rv].concat(forma[m.visitante] || []).slice(0, 5);
+      });
+    }
+
+    p.liga = {
+      tabla: (l.tabla || []).map(function (f) { return Object.assign({}, f, { forma: forma[f.equipo] || [] }); }),
+      equipos: l.equipos || (p.liga && p.liga.equipos) || [],
+      resultados: resultados,
+      forma: forma,
+      siguiente: l.siguiente || null
+    };
+  }
+
+  /* ---------- Fichajes (propios y del resto de la liga) ---------- */
+  function fusionarFichajes(p, lista) {
+    var previos = p.fichajes || [];
+    var ids = {};
+    previos.forEach(function (f) { ids[f.id] = true; });
+    var nuevos = [];
+    lista.forEach(function (f) {
+      var id = 'f-' + (f.temporada || 0) + '-' + norm(f.texto).replace(/[^a-z0-9]+/g, '-').slice(0, 60);
+      if (ids[id]) return;
+      ids[id] = true;
+      var j = f.propio ? buscarJugador(p, f.especie || f.jugador) : null;
+      nuevos.push({
+        id: id, tipo: 'alta', propio: !!f.propio, club: f.propio ? p.club.nombre : f.club,
+        jugador: f.jugador, especie: f.especie, precio: f.precio, shiny: !!f.shiny,
+        posicion: j ? j.posicion : null, media: j ? j.media : null, rareza: j ? j.rareza : null,
+        temporada: f.temporada, jornada: f.jornada, texto: f.texto
+      });
+    });
+    p.fichajes = nuevos.reverse().concat(previos).slice(0, 120);
+  }
+
+  /* ---------- Mensajes de la afición ---------- */
+  function fusionarAficion(p, lista) {
+    var previos = (p.aficion && p.aficion.mensajes) || [];
+    var ids = {};
+    previos.forEach(function (m) { ids[m.id] = true; });
+    var nuevos = lista.filter(function (m) { return m && m.id && !ids[m.id]; });
+    var todos = nuevos.concat(previos).sort(function (a, b) { return Number(b.id) - Number(a.id); }).slice(0, 60);
+    var recientes = todos.slice(0, 15);
+    var media = recientes.length ? recientes.reduce(function (s, m) { return s + (m.animo || 0); }, 0) / recientes.length : 0;
+    p.aficion = {
+      termometro: media <= -0.5 ? 'indignada' : media < 0 ? 'escéptica' : media < 0.5 ? 'expectante' : 'entregada',
+      mensajes: todos
+    };
+  }
+
+  // Qué hay de nuevo entre dos estados de partida.json (para las noticias automáticas extra)
+  function novedades(antes, despues) {
+    antes = antes || {};
+    var ra = antes.liga && antes.liga.resultados, rd = despues.liga && despues.liga.resultados;
+    var idsF = {}; (antes.fichajes || []).forEach(function (f) { idsF[f.id] = true; });
+    var idsM = {}; ((antes.aficion && antes.aficion.mensajes) || []).forEach(function (m) { idsM[m.id] = true; });
+    return {
+      resultados: rd && (!ra || ra.jornada !== rd.jornada) ? rd : null,
+      fichajes: (despues.fichajes || []).filter(function (f) { return !idsF[f.id]; }),
+      mensajes: ((despues.aficion && despues.aficion.mensajes) || []).filter(function (m) { return !idsM[m.id]; })
     };
   }
 
@@ -58,15 +162,15 @@
       // club.nombre_fijo (editable a mano en partida.json) manda sobre el nombre que traiga el juego
       var nombreFijo = p.club && p.club.nombre_fijo;
       if (s.club && nombreFijo && s.club.nombre !== nombreFijo) {
-        var auto = s.club.nombre;
-        s = JSON.parse(JSON.stringify(s));
-        s.club.nombre = nombreFijo; s.club.nombre_fijo = nombreFijo; s.club.nombre_auto = false;
-        (s.clasificacion && s.clasificacion.top || []).forEach(function (f) { if (f.yo || f.equipo === auto) f.equipo = nombreFijo; });
-        (s.rivales_directos || []).forEach(function (f) { if (f.equipo === auto) f.equipo = nombreFijo; });
+        s = renombrar(s, s.club.nombre, nombreFijo);
+        s.club.nombre_fijo = nombreFijo; s.club.nombre_auto = false;
       }
       ['club', 'temporada', 'jornada', 'proximo_rival', 'clasificacion', 'rivales_directos', 'plantilla', 'economia']
         .forEach(function (k) { if (s[k] !== undefined) p[k] = s[k]; });
       if (Array.isArray(s.enfermeria)) p.enfermeria = s.enfermeria;
+      if (s.liga) fusionarLiga(p, s.liga);
+      if (Array.isArray(s.fichajes_juego)) fusionarFichajes(p, s.fichajes_juego);
+      if (Array.isArray(s.aficion)) fusionarAficion(p, s.aficion);
       p.ejemplo = false;
     }
 
@@ -166,5 +270,5 @@
     };
   }
 
-  return { vacia: vacia, actualizar: actualizar, contexto: contexto, tramasAuto: tramasAuto };
+  return { vacia: vacia, actualizar: actualizar, contexto: contexto, tramasAuto: tramasAuto, novedades: novedades };
 });
