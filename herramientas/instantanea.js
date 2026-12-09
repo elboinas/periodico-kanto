@@ -1,0 +1,138 @@
+/*!
+ * instantanea.js — El Periódico de Kanto
+ * Convierte el guardado de PokéSoccer (localStorage "pokesoccer_v5", etc.)
+ * en una INSTANTÁNEA compacta de la partida, con el formato de partida.json.
+ *
+ * Lo usan: el bookmarklet (captura.js), el userscript (@require) y la web.
+ * Solo lee. Nunca escribe en el guardado del juego.
+ */
+(function (root) {
+  'use strict';
+
+  var CLAVE = /^pokesoccer_v\d+$/;
+
+  function nombre(sp) {
+    return String(sp || '').split('-').map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('-');
+  }
+
+  // El guardado activo: la clave pokesoccer_vN modificada más recientemente (_t).
+  function leerGuardado(storage) {
+    storage = storage || root.localStorage;
+    var mejor = null;
+    for (var i = 0; i < storage.length; i++) {
+      var k = storage.key(i);
+      if (!CLAVE.test(k)) continue;
+      try {
+        var d = JSON.parse(storage.getItem(k));
+        if (d && d.league && (!mejor || (d._t || 0) > (mejor.d._t || 0))) mejor = { k: k, d: d };
+      } catch (e) { /* ignorar */ }
+    }
+    return mejor;
+  }
+
+  function miIndice(d) {
+    var t = (d.league && d.league.teams) || [];
+    for (var i = 0; i < t.length; i++) if (t[i] && t[i].me) return i;
+    return 0;
+  }
+
+  function nombreClub(d) {
+    var m = typeof d.manager === 'string' ? d.manager : '';
+    return d.club || (m ? 'Club de ' + m : 'Mi club');
+  }
+
+  function nombreEquipo(d, i) {
+    var t = d.league.teams[i] || {};
+    return t.me ? nombreClub(d) : (t.name || 'Equipo ' + (i + 1));
+  }
+
+  function clasificacion(d) {
+    var tab = (d.league && d.league.table) || [];
+    var yo = miIndice(d);
+    var filas = tab.map(function (f, i) {
+      return {
+        i: i, equipo: nombreEquipo(d, i), yo: i === yo,
+        pts: 3 * (f.g || 0) + (f.e || 0), pj: f.pj || 0, g: f.g || 0, e: f.e || 0, p: f.p || 0,
+        gf: f.gf || 0, gc: f.gc || 0
+      };
+    }).sort(function (a, b) { return b.pts - a.pts || (b.gf - b.gc) - (a.gf - a.gc) || b.gf - a.gf; });
+    filas.forEach(function (f, k) { f.pos = k + 1; });
+    return filas;
+  }
+
+  function lesion(j) {
+    for (var k in j) {
+      if (/inj|lesi|baja|hurt/i.test(k) && j[k]) return typeof j[k] === 'number' ? j[k] : true;
+    }
+    return null;
+  }
+
+  function jugador(j, titular) {
+    var l = lesion(j);
+    return {
+      nombre: j.nick || nombre(j.sp),
+      especie: nombre(j.sp),
+      posicion: j.pos || null,
+      media: j.o0 || null,
+      rareza: j.tier === 'legend' ? 'legendario' : j.tier === 'epic' ? 'épico' : j.tier === 'rare' ? 'raro' : 'común',
+      shiny: !!j.shiny,
+      titular: !!titular,
+      estado: l ? 'lesionado' : 'ok',
+      baja_jornadas: typeof l === 'number' ? l : null
+    };
+  }
+
+  /**
+   * @param {object} d  guardado de PokéSoccer (objeto ya parseado)
+   * @returns {object}  instantánea con el formato de partida.json (sin tramas ni historial)
+   */
+  function instantanea(d) {
+    if (!d || !d.league) return null;
+    var tabla = clasificacion(d);
+    var yo = tabla.filter(function (f) { return f.yo; })[0] || null;
+    var plantilla = []
+      .concat((d.xi || []).filter(Boolean).map(function (j) { return jugador(j, true); }))
+      .concat((d.bench || []).filter(Boolean).map(function (j) { return jugador(j, false); }));
+
+    // Rivales directos: los 2 de arriba y los 2 de abajo en la tabla
+    var directos = yo ? tabla.filter(function (f) { return !f.yo && Math.abs(f.pos - yo.pos) <= 2; })
+      .map(function (f) { return { equipo: f.equipo, posicion: f.pos, puntos: f.pts, diferencia: f.pts - yo.pts }; }) : [];
+
+    // Próximo rival
+    var fx = d.league.fx && d.league.fx[d.league.round || 0];
+    var proximo = null, idx = miIndice(d);
+    if (Array.isArray(fx)) fx.forEach(function (p) {
+      if (p[0] === idx) proximo = nombreEquipo(d, p[1]);
+      if (p[1] === idx) proximo = nombreEquipo(d, p[0]);
+    });
+
+    return {
+      club: {
+        nombre: nombreClub(d),
+        manager: typeof d.manager === 'string' ? d.manager : null,
+        color: d.color || null,
+        formacion: d.form || null
+      },
+      temporada: d.league.season || 1,
+      jornada: d.league.round || 0,
+      proximo_rival: proximo,
+      clasificacion: {
+        posicion: yo ? yo.pos : null,
+        puntos: yo ? yo.pts : 0,
+        pj: yo ? yo.pj : 0, g: yo ? yo.g : 0, e: yo ? yo.e : 0, p: yo ? yo.p : 0,
+        gf: yo ? yo.gf : 0, gc: yo ? yo.gc : 0,
+        equipos: tabla.length,
+        top: tabla.slice(0, 5).map(function (f) { return { pos: f.pos, equipo: f.equipo, pts: f.pts, yo: f.yo }; })
+      },
+      rivales_directos: directos,
+      plantilla: plantilla,
+      enfermeria: plantilla.filter(function (j) { return j.estado === 'lesionado'; })
+        .map(function (j) { return { nombre: j.nombre, jornadas: j.baja_jornadas }; }),
+      economia: { dinero: d.money != null ? d.money : null, sobres: d.packs || 0 }
+    };
+  }
+
+  var api = { leerGuardado: leerGuardado, instantanea: instantanea, clasificacion: clasificacion };
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.KantoInstantanea = api;
+})(typeof self !== 'undefined' ? self : this);

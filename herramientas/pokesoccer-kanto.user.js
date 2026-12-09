@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      2.0.0
+// @version      3.0.0
+// @require      https://elboinas.github.io/periodico-kanto/herramientas/instantanea.js
 // @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
 // @match        https://pokesoccer.com/*
 // @match        https://*.pokesoccer.com/*
@@ -244,7 +245,7 @@
   /*  Vigilancia del guardado                                            */
   /* ------------------------------------------------------------------ */
 
-  var crudo = {}, estado = {};
+  var crudo = {}, estado = {}, ultimo = null;
 
   function revisarGuardado() {
     for (var i = 0; i < localStorage.length; i++) {
@@ -254,10 +255,9 @@
       if (s === crudo[k]) continue;
       var d;
       try { d = JSON.parse(s); } catch (e) { continue; }
-      if (crudo[k] !== undefined) {
-        detectar(estado[k], d).forEach(function (e) { publicar(e); });
-      }
-      crudo[k] = s; estado[k] = d;
+      var habia = crudo[k] !== undefined, previo = estado[k];
+      crudo[k] = s; estado[k] = d; ultimo = d;
+      if (habia) detectar(previo, d).forEach(function (e) { publicar(e); });
     }
   }
   setInterval(revisarGuardado, INTERVALO_MS);
@@ -307,12 +307,17 @@
     };
     if (e.tipo) ev.tipo = e.tipo;
     if (e.datos) ev.datos = e.datos;
-    if (cfg.clave) ev.clave = cfg.clave;
+    // Cada evento viaja con la instantánea de la partida (club, tabla, plantilla…) → partida.json
+    var cuerpo = { evento: ev };
+    try {
+      if (ultimo && typeof KantoInstantanea !== 'undefined') cuerpo.partida = KantoInstantanea.instantanea(ultimo);
+    } catch (err) { /* sin instantánea, solo el evento */ }
+    if (cfg.clave) cuerpo.clave = cfg.clave;
     GM_xmlhttpRequest({
       method: 'POST',
       url: cfg.webhook,
       headers: { 'Content-Type': 'application/json' },
-      data: JSON.stringify(ev),
+      data: JSON.stringify(cuerpo),
       onload: function (r) { pastilla(r.status < 300 ? '📰 Enviado a Kanto' : 'Artifex respondió ' + r.status); },
       onerror: function () { pastilla('No se pudo contactar con Artifex'); }
     });
