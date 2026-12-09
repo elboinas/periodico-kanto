@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:13:09.108Z",
+  "actualizado": "2026-12-09T19:13:13.528Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -287,6 +287,11 @@
   "historial": [
     {
       "jornada": 3,
+      "tipo": "mercado",
+      "texto": "Alerta de mercado: Cloyster"
+    },
+    {
+      "jornada": 3,
       "tipo": "otro",
       "texto": "thanks"
     },
@@ -354,11 +359,6 @@
       "jornada": 2,
       "tipo": "resultado",
       "texto": "Derrota 0-5 contra Club Escarcha en la jornada 2"
-    },
-    {
-      "jornada": 3,
-      "tipo": "previa",
-      "texto": "Previa de la jornada 3 (temporada 1): Athletic Arena"
     }
   ],
   "liga": {
