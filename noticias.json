@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:13:19.989Z",
+  "actualizado": "2026-12-09T19:13:41.923Z",
   "noticias": [
+    {
+      "id": "nk-20261209-1z05kbd",
+      "fecha": "2026-12-09T19:13:35.361Z",
+      "jornada": 3,
+      "seccion": "mercado",
+      "titular": "Magmar firma y llega para revolucionar el once",
+      "subtitulo": "El cuerpo técnico celebra una incorporación que aporta el músculo de tipo Fuego al once titular.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Magmar es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Magmar!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Fuego a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Magmar se suma a un vestuario en el que ya brillan Arcanine, Venusaur y Capitán Charizard.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Magmar responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Magmar",
+      "tipo_elemental": "fuego",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Fuego",
+        "Magmar"
+      ],
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Magmar!"
+      }
+    },
     {
       "id": "nk-20261209-9k753p",
       "fecha": "2026-12-09T19:12:41.369Z",

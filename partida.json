@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:13:19.991Z",
+  "actualizado": "2026-12-09T19:13:41.925Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -264,12 +264,23 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Magmar",
+      "estado": "ok",
+      "media": 67,
+      "nombre": "Magmar",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
     "dinero": 6.41,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -286,6 +297,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 3,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Magmar!"
+    },
     {
       "jornada": 3,
       "tipo": "resultado",
@@ -355,11 +371,6 @@
       "jornada": 2,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Poliwrath!"
-    },
-    {
-      "jornada": 3,
-      "tipo": "fichaje",
-      "texto": "Poliwrath fichado. Alinéalo en Formación"
     }
   ],
   "liga": {
