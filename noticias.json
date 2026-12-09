@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:53:35.994Z",
+  "actualizado": "2026-12-09T18:53:41.263Z",
   "noticias": [
+    {
+      "id": "nk-20261209-dq6rrt",
+      "fecha": "2026-12-09T18:53:23.368Z",
+      "jornada": 2,
+      "seccion": "mercado",
+      "titular": "Poliwrath firma y llega para revolucionar el once",
+      "subtitulo": "La dirección deportiva cierra la operación en un tiempo récord.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Poliwrath es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Poliwrath!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Agua a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Poliwrath se suma a un vestuario en el que ya brillan Venusaur, Capitán Charizard y Alakazam.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Poliwrath responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Poliwrath",
+      "tipo_elemental": "agua",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Agua",
+        "Poliwrath"
+      ],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Poliwrath!"
+      }
+    },
     {
       "id": "nk-20261209-rm6c9t",
       "fecha": "2026-12-09T18:53:22.137Z",

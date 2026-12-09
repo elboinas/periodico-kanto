@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:53:35.997Z",
+  "actualizado": "2026-12-09T18:53:41.265Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -251,11 +251,22 @@
       "rareza": "épico",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Poliwrath",
+      "estado": "ok",
+      "media": 70,
+      "nombre": "Poliwrath",
+      "posicion": "POR",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 6.8815,
+    "dinero": 4.7425,
     "sobres": 1
   },
   "tramas": [
@@ -273,6 +284,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 2,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Poliwrath!"
+    },
     {
       "jornada": 3,
       "tipo": "fichaje",
@@ -939,6 +955,22 @@
     }
   },
   "fichajes": [
+    {
+      "id": "f-1-nos-poliwrath-21m",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Poliwrath",
+      "especie": "Poliwrath",
+      "precio": "€2,1M",
+      "shiny": false,
+      "posicion": "POR",
+      "media": 61,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Aletico Paniagua ficha a Poliwrath por €2,1M."
+    },
     {
       "id": "f-1-nos-arcanine-92m",
       "tipo": "alta",
