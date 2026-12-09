@@ -1,7 +1,37 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:53:48.053Z",
+  "actualizado": "2026-12-09T18:54:26.331Z",
   "noticias": [
+    {
+      "id": "nk-20261209-1vs44cn",
+      "fecha": "2026-12-09T18:54:20.883Z",
+      "jornada": 3,
+      "seccion": "rumores",
+      "titular": "Teletipo de PokéSoccer: Arcanine entra de MCO · Golduck a reservas",
+      "subtitulo": "La redacción de Kanto recoge el último aviso llegado desde el campo.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «Arcanine entra de MCO · Golduck a reservas».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": "Arcanine",
+      "tipo_elemental": "fuego",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Fuego",
+        "Arcanine"
+      ],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Arcanine entra de MCO · Golduck a reservas"
+      }
+    },
     {
       "id": "nk-20261209-c34rll",
       "fecha": "2026-12-09T18:53:41.353Z",

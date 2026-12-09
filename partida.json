@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:53:48.054Z",
+  "actualizado": "2026-12-09T18:54:26.333Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
-    "formacion": "4-3-3",
+    "formacion": "4-3-1-2",
     "manager": "elptoboinas",
     "nombre": "Aletico Paniagua",
     "nombre_auto": false,
@@ -102,7 +102,7 @@
       "baja_jornadas": null,
       "especie": "Poliwrath",
       "estado": "ok",
-      "media": 61,
+      "media": 70,
       "nombre": "Poliwrath",
       "posicion": "POR",
       "rareza": "común",
@@ -111,10 +111,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Onix",
+      "especie": "Seaking",
       "estado": "ok",
-      "media": 61,
-      "nombre": "Onix",
+      "media": 70,
+      "nombre": "Seaking",
       "posicion": "LI",
       "rareza": "común",
       "shiny": false,
@@ -221,11 +221,44 @@
     },
     {
       "baja_jornadas": null,
+      "especie": "Arcanine",
+      "estado": "ok",
+      "media": 78,
+      "nombre": "Arcanine",
+      "posicion": "MCO",
+      "rareza": "épico",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
       "especie": "Kangaskhan",
       "estado": "ok",
       "media": 62,
       "nombre": "Kangaskhan",
       "posicion": "DC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Poliwrath",
+      "estado": "ok",
+      "media": 61,
+      "nombre": "Poliwrath",
+      "posicion": "POR",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Onix",
+      "estado": "ok",
+      "media": 61,
+      "nombre": "Onix",
+      "posicion": "LI",
       "rareza": "común",
       "shiny": false,
       "titular": false
@@ -240,44 +273,11 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Arcanine",
-      "estado": "ok",
-      "media": 78,
-      "nombre": "Arcanine",
-      "posicion": "MCO",
-      "rareza": "épico",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Poliwrath",
-      "estado": "ok",
-      "media": 70,
-      "nombre": "Poliwrath",
-      "posicion": "POR",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Seaking",
-      "estado": "ok",
-      "media": 70,
-      "nombre": "Seaking",
-      "posicion": "LI",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 4.7425,
+    "dinero": 5.5475,
     "sobres": 0
   },
   "tramas": [
@@ -295,6 +295,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 3,
+      "tipo": "otro",
+      "texto": "Arcanine entra de MCO · Golduck a reservas"
+    },
     {
       "jornada": 2,
       "tipo": "fichaje",
@@ -364,11 +369,6 @@
       "jornada": 1,
       "tipo": "resultado",
       "texto": "Empate 1-1 contra Club Pradera en la jornada 1"
-    },
-    {
-      "jornada": 1,
-      "tipo": "previa",
-      "texto": "Previa de la jornada 1 (temporada 1): Club Pradera"
     }
   ],
   "liga": {
