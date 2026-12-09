@@ -50,10 +50,11 @@
     '<select data-r="tipo" style="width:100%;margin:6px 0;padding:4px;font:13px Georgia,serif">' +
       '<option value="">Tipo: detectar solo</option><option value="resultado">Resultado</option><option value="fichaje">Fichaje</option>' +
       '<option value="sobre">Sobre</option><option value="lesion">Lesión</option><option value="evolucion">Evolución</option>' +
-      '<option value="gol_supertecnica">Gol / supertécnica</option><option value="mercado">Mercado / rumor</option><option value="otro">Otro</option></select>' +
+      '<option value="gol_supertecnica">Gol / supertécnica</option><option value="mercado">Mercado / rumor</option><option value="aficion">Afición (La Grada)</option><option value="otro">Otro</option></select>' +
     '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
       boton('enviar', 'Enviar aviso', '#c8102e', '#fff') +
       boton('reporte', 'Reporte de partido', '#1b1a17', '#f4ecd8') +
+      boton('grada', 'La Grada', '#f2c230', '#1b1a17') +
       boton('sync', 'Sincronizar', 'transparent', '#1b1a17') +
     '</div>' +
     '<div data-r="msg" style="margin-top:6px;font-style:italic;font-size:13px"></div>';
@@ -144,6 +145,12 @@
       if (!r) { $('msg').textContent = 'No encuentro tu partida en este navegador.'; return; }
       $('texto').value = r.texto; $('tipo').value = r.tipo === 'otro' ? 'otro' : 'resultado';
       enviar(evento(r.texto, r.tipo, { jornada: r.jornada, datos: r.datos }));
+    }
+    if (a === 'grada') {
+      var ms = (snap && snap.aficion) || [];
+      if (!ms.length) { $('msg').textContent = 'No hay mensajes de la afición en tu partida.'; return; }
+      var top = ms.slice().sort(function (x, y) { return (y.likes || 0) - (x.likes || 0); }).slice(0, 3);
+      enviar(evento('Mensajes de la afición: ' + top.map(function (m) { return '@' + (m.usuario || m.autor) + ': «' + m.texto + '»'; }).join(' · '), 'aficion'));
     }
     if (a === 'sync') {
       if (!snap) { $('msg').textContent = 'No encuentro tu partida en este navegador.'; return; }

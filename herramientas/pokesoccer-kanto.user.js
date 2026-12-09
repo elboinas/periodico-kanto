@@ -224,6 +224,28 @@
       }
     });
 
+    // 7) Mensajes de la afición (red social del juego: d.posts) → columna "La Grada"
+    var pa7 = {};
+    (a.posts || []).forEach(function (p) { pa7[p.id] = true; });
+    var nuevosPosts = (b.posts || []).filter(function (p) { return p && !pa7[p.id]; });
+    if (nuevosPosts.length) {
+      ev.push({
+        tipo: 'aficion',
+        texto: nuevosPosts.length + ' mensaje(s) nuevo(s) de la afición: ' +
+          nuevosPosts.slice(0, 3).map(function (p) { return '@' + (p.h || p.n) + ': «' + String(p.t || '').slice(0, 140) + '»'; }).join(' · '),
+        jornada: jornada
+      });
+    }
+
+    // 8) Feed de noticias del juego (d.news): fichajes del resto de la liga
+    var na8 = {};
+    (a.news || []).forEach(function (n) { na8[JSON.stringify(n)] = true; });
+    var ajenos = (b.news || []).filter(function (n) { return n && n.kind !== 'me' && !na8[JSON.stringify(n)]; });
+    if (ajenos.length) {
+      // "sync": no es noticia propia; la Action redacta el "Mercado de la liga" a partir de la instantánea
+      ev.push({ tipo: 'sync', texto: 'Movimientos en el resto de la liga: ' + ajenos.map(function (n) { return n.text; }).join(' · ').slice(0, 600), jornada: jornada });
+    }
+
     return ev;
   }
 

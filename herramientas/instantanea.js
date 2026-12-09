@@ -132,8 +132,64 @@
       plantilla: plantilla,
       enfermeria: plantilla.filter(function (j) { return j.estado === 'lesionado'; })
         .map(function (j) { return { nombre: j.nombre, jornadas: j.baja_jornadas }; }),
-      economia: { dinero: d.money != null ? d.money : null, sobres: d.packs || 0 }
+      economia: { dinero: d.money != null ? d.money : null, sobres: d.packs || 0 },
+      liga: liga(d, tabla),
+      fichajes_juego: fichajesJuego(d),
+      aficion: aficion(d)
     };
+  }
+
+  /* ---------- La liga entera: tabla completa, equipos y emparejamientos ---------- */
+  function emparejamientos(d, r) {
+    var fx = d.league.fx && d.league.fx[r];
+    return Array.isArray(fx) ? fx.map(function (p) { return [nombreEquipo(d, p[0]), nombreEquipo(d, p[1])]; }) : [];
+  }
+
+  function liga(d, tabla) {
+    var ronda = d.league.round || 0;
+    return {
+      // Tabla completa (orden de clasificación). dg = diferencia de goles
+      tabla: tabla.map(function (f) {
+        return { pos: f.pos, equipo: f.equipo, yo: f.yo, pj: f.pj, pg: f.g, pe: f.e, pp: f.p, gf: f.gf, gc: f.gc, dg: f.gf - f.gc, pts: f.pts };
+      }),
+      equipos: d.league.teams.map(function (t, i) {
+        return t.me ? { nombre: nombreEquipo(d, i), yo: true, color: d.color || null }
+          : { nombre: t.name, media: t.ovr || null, tipos: t.theme || [], color: t.color || null, formacion: t.form || null, elite: !!t.elite };
+      }),
+      // Partidos de la última jornada disputada (para sacar los resultados comparando tablas) y de la siguiente
+      jugada: ronda > 0 ? { jornada: ronda, partidos: emparejamientos(d, ronda - 1) } : null,
+      siguiente: { jornada: ronda + 1, partidos: emparejamientos(d, ronda) }
+    };
+  }
+
+  /* ---------- Fichajes: el propio juego los anuncia en su feed de noticias (d.news) ---------- */
+  function fichajesJuego(d) {
+    return (Array.isArray(d.news) ? d.news : []).slice(-40).map(function (n) {
+      var t = String(n.text || '');
+      var m = /^(.*?)\s+ficha a\s+(.+?)(?:\s+por\s+(.+?))?\.?$/i.exec(t);
+      return {
+        texto: t,
+        propio: n.kind === 'me',
+        club: m ? m[1] : null,
+        jugador: m ? m[2] : (n.sp ? nombre(n.sp) : null),
+        especie: n.sp ? nombre(n.sp) : null,
+        precio: m && m[3] ? m[3].replace(/\.$/, '') : null,
+        shiny: !!n.sh,
+        temporada: n.s || null,
+        jornada: n.r != null ? n.r + 1 : null
+      };
+    });
+  }
+
+  /* ---------- Mensajes de la afición (d.posts: la red social del juego) ---------- */
+  function aficion(d) {
+    return (Array.isArray(d.posts) ? d.posts : []).slice(-30).map(function (p) {
+      return {
+        id: String(p.id), autor: p.n || 'Aficionado', usuario: p.h || null, texto: String(p.t || '').slice(0, 400),
+        animo: typeof p.m === 'number' ? p.m : 0, likes: p.lk || 0, compartidos: p.rt || 0,
+        temporada: p.s || null, jornada: p.r != null ? p.r + 1 : null
+      };
+    });
   }
 
   var api = { leerGuardado: leerGuardado, instantanea: instantanea, clasificacion: clasificacion };
