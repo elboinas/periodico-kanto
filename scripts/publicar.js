@@ -72,8 +72,15 @@ var noticia = null;
 var ia = validarIA(carga.noticia);
 if (carga.noticia && !ia.ok) console.log('::warning::Noticia de la IA descartada (' + ia.error + '). Uso el redactor automático.');
 
+// "Previa…" (lo manda el userscript antes de cada jornada, o un aviso que empiece así)
+if (!evento.tipo && /^\s*previa\b/i.test(evento.texto_crudo)) evento.tipo = 'previa';
+
 if (evento.tipo !== 'sync') {
   var base;
+  if (evento.tipo === 'previa') {
+    base = Cronista.previa(previa);
+    if (!base) evento.tipo = 'otro';
+  }
   if (evento.tipo === 'aficion') {
     // Mensajes de la afición → columna "La Grada"
     var msgs = nov.mensajes.length ? nov.mensajes : (previa.aficion.mensajes || []).slice(0, 5);
