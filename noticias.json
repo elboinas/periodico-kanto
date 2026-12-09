@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:18:55.019Z",
+  "actualizado": "2026-12-09T19:18:59.958Z",
   "noticias": [
+    {
+      "id": "nk-20261209-aficion-haxbru",
+      "fecha": "2026-12-09T19:18:59.957Z",
+      "jornada": 4,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@weedle_peña",
+        "@diglett_bajo_el_cesped",
+        "@zorua_misterioso"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "1 mensaje(s) nuevo(s) de la afición: @weedle_peña: «Me duele ver a Sandslash con otra camiseta.»"
+      },
+      "titular": "La afición del Aletico Paniagua espera señales",
+      "subtitulo": "5 mensajes de aficionados y más de 530 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @weedle_peña, que resumía así el sentir de buena parte de la grada: «Me duele ver a Sandslash con otra camiseta.» Más de 130 aficionados le dieron la razón.",
+        "No fue una voz aislada. @diglett_bajo_el_cesped escribía «La conexión Kangaskhan-Onix es lo mejor de la temporada.»; @zorua_misterioso escribía «Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas.»; @nidoran_f_socia escribía «Capitán Charizard · Charizard ha ido a saludar a la grada después del partido. Detalles que importan.».",
+        "La grada se mantiene a la espera. Los próximos resultados decidirán hacia dónde se inclina la balanza.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261209-mercado_liga-672pkj",
       "fecha": "2026-12-09T19:18:55.019Z",

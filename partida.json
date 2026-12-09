@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:18:55.021Z",
+  "actualizado": "2026-12-09T19:18:59.960Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -223,6 +223,17 @@
     },
     {
       "baja_jornadas": null,
+      "especie": "Golduck",
+      "estado": "ok",
+      "media": 66,
+      "nombre": "Golduck",
+      "posicion": "EI",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
       "especie": "Hypno",
       "estado": "ok",
       "media": 64,
@@ -268,7 +279,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 8.84,
+    "dinero": 8.3,
     "sobres": 0
   },
   "tramas": [
@@ -286,6 +297,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 3,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @weedle_peña: «Me duele ver a Sandslash con otra camiseta.»"
+    },
     {
       "jornada": 3,
       "tipo": "fichaje",
@@ -355,11 +371,6 @@
       "jornada": 2,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @spearow_critico: «¿Vender a Poliwrath? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
-    },
-    {
-      "jornada": 3,
-      "tipo": "otro",
-      "texto": "Arcanine entra de MCO · Golduck a reservas"
     }
   ],
   "liga": {
