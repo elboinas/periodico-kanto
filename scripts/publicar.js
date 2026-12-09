@@ -20,6 +20,7 @@ var fs = require('fs');
 var path = require('path');
 var Redactor = require('../redactor.js');
 var Partida = require('../partida.js');
+var Cronista = require('../cronista.js');
 
 var RAIZ = path.join(__dirname, '..');
 var F_NOTICIAS = path.join(RAIZ, 'noticias.json');
@@ -59,44 +60,74 @@ var partida = leer(F_PARTIDA, Partida.vacia());
 // Si llega la primera instantánea real, fuera las noticias de ejemplo
 var eraEjemplo = partida.ejemplo === true;
 
-/* 3) Noticia ------------------------------------------------------------ */
+/* 3) Qué ha cambiado en la liga con esta instantánea --------------------- */
+// "previa": partida.json con la instantánea ya aplicada, sin los efectos del evento todavía
+var previa = Partida.actualizar(JSON.parse(JSON.stringify(partida)), { partida: carga.partida });
+var nov = Partida.novedades(partida, previa);
+var ctx = Partida.contexto(previa);
+var jornadaDefecto = previa.jornada || noticias.noticias.reduce(function (m, n) { return Math.max(m, +n.jornada || 0); }, 0) || 1;
+
+/* 4) Noticia principal (la del evento) ---------------------------------- */
 var noticia = null;
+var ia = validarIA(carga.noticia);
+if (carga.noticia && !ia.ok) console.log('::warning::Noticia de la IA descartada (' + ia.error + '). Uso el redactor automático.');
+
 if (evento.tipo !== 'sync') {
-  // Contexto con la instantánea ya aplicada (sin efectos del evento todavía)
-  var previa = Partida.actualizar(JSON.parse(JSON.stringify(partida)), { partida: carga.partida });
-  var jornadaDefecto = previa.jornada || noticias.noticias.reduce(function (m, n) { return Math.max(m, +n.jornada || 0); }, 0) || 1;
-  var base = Redactor.redactar(evento, { jornadaPorDefecto: jornadaDefecto, partida: Partida.contexto(previa) });
-  noticia = base;
-
-  var ia = validarIA(carga.noticia);
-  if (ia.ok) {
-    // La IA manda en el texto; id, fecha, firma y fuente los pone el sistema
-    noticia = Object.assign({}, base, ia.noticia, {
-      id: base.id, fecha: base.fecha, fuente: base.fuente, redactado_por: 'ia'
-    });
-  } else if (carga.noticia) {
-    console.log('::warning::Noticia de la IA descartada (' + ia.error + '). Uso el redactor automático.');
+  var base;
+  if (evento.tipo === 'aficion') {
+    // Mensajes de la afición → columna "La Grada"
+    var msgs = nov.mensajes.length ? nov.mensajes : (previa.aficion.mensajes || []).slice(0, 5);
+    base = Cronista.grada(msgs, previa);
+    nov.mensajes = []; // ya cubiertos
   }
+  if (!base) base = Redactor.redactar(evento.tipo === 'aficion' ? Object.assign({}, evento, { tipo: 'otro' }) : evento,
+    { jornadaPorDefecto: jornadaDefecto, partida: ctx });
+  base.fuente = Object.assign({}, base.fuente, { via: evento.via || base.fuente.via, texto_crudo: evento.texto_crudo });
+  noticia = ia.ok
+    // La IA manda en el texto; id, fecha y fuente los pone el sistema
+    ? Object.assign({}, base, ia.noticia, { id: base.id, fecha: base.fecha, fuente: base.fuente, redactado_por: 'ia' })
+    : base;
+}
 
-  if (noticias.noticias.some(function (n) { return n.id === noticia.id; })) {
-    console.log('Aviso repetido (' + noticia.id + '): no se publica de nuevo.');
-    process.exit(0);
-  }
+/* 5) Piezas extra: resto de la liga, mercado de los rivales, La Grada ------- */
+var extras = [];
+(Array.isArray(carga.extras) ? carga.extras : []).slice(0, 3).forEach(function (x, i) {
+  var v = validarIA(x);
+  if (!v.ok) return console.log('::warning::Extra ' + i + ' de la IA descartado (' + v.error + ').');
+  var b = Redactor.redactar({ texto_crudo: v.noticia.titular, capturado: evento.capturado }, { jornadaPorDefecto: jornadaDefecto });
+  extras.push(Object.assign({}, b, v.noticia, { redactado_por: 'ia', fuente: { origen: 'pokesoccer.com', via: 'ia-extra', texto_crudo: '' } }));
+});
+var cubre = function (sec) { return extras.some(function (x) { return x.seccion === sec; }); };
+
+if (nov.resultados && !cubre('liga')) extras.push(Cronista.jornadaLiga(nov.resultados, previa));
+var rivales = nov.fichajes.filter(function (f) { return !f.propio; });
+if (rivales.length && !cubre('mercado')) extras.push(Cronista.mercadoLiga(rivales, previa));
+if (nov.mensajes.length && !cubre('grada')) extras.push(Cronista.grada(nov.mensajes, previa));
+// Fichajes propios que no llegaron como evento (p. ej. con "Sincronizar")
+if (evento.tipo !== 'fichaje') nov.fichajes.filter(function (f) { return f.propio; }).slice(0, 2).forEach(function (f) {
+  extras.push(Redactor.redactar({ texto_crudo: '¡Has fichado a ' + f.jugador + (f.precio ? ' por ' + f.precio : '') + '!', tipo: 'fichaje', capturado: evento.capturado, jornada: f.jornada },
+    { jornadaPorDefecto: jornadaDefecto, partida: ctx }));
+});
+
+/* 6) Publicar ------------------------------------------------------------ */
+var publicadas = [noticia].concat(extras).filter(Boolean).filter(function (n) {
+  if (noticias.noticias.some(function (x) { return x.id === n.id; })) { console.log('Ya publicada: ' + n.id); return false; }
+  return true;
+});
+if (publicadas.length) {
   if (eraEjemplo && carga.partida) noticias.noticias = [];
-  noticias.noticias.unshift(noticia);
-  noticias.noticias = noticias.noticias.slice(0, MAX_NOTICIAS);
+  noticias.noticias = publicadas.concat(noticias.noticias).slice(0, MAX_NOTICIAS);
   noticias.actualizado = new Date().toISOString();
 }
 
-/* 4) Partida ------------------------------------------------------------ */
 partida = Partida.actualizar(partida, {
   partida: carga.partida, evento: evento, noticia: noticia, tramas: carga.tramas
 });
 
-if (noticia) escribir(F_NOTICIAS, noticias);
+if (publicadas.length) escribir(F_NOTICIAS, noticias);
 escribir(F_PARTIDA, partida);
 
-var titular = noticia ? '[' + noticia.seccion + '] ' + noticia.titular : 'Partida sincronizada';
+var titular = publicadas.length ? publicadas.map(function (n) { return '[' + n.seccion + '] ' + n.titular; }).join(' · ') : 'Partida sincronizada';
 console.log('Publicado: ' + titular);
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'titular=' + titular.replace(/[\r\n]/g, ' ') + '\n');
 
