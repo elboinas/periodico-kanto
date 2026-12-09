@@ -158,8 +158,71 @@
     return n;
   }
 
+  /* ------------------------------------------------------------------ */
+  /*  Previa del próximo partido                                         */
+  /* ------------------------------------------------------------------ */
+  var TIPO_ES = { normal: 'normal', fuego: 'fuego', agua: 'agua', planta: 'planta', 'eléctrico': 'electrico', electrico: 'electrico',
+    hielo: 'hielo', lucha: 'lucha', veneno: 'veneno', tierra: 'tierra', volador: 'volador', 'psíquico': 'psiquico', psiquico: 'psiquico',
+    bicho: 'bicho', roca: 'roca', fantasma: 'fantasma', 'dragón': 'dragon', dragon: 'dragon', siniestro: 'siniestro', acero: 'acero', hada: 'hada' };
+
+  function previa(partida, ahora) {
+    var p = partida || {};
+    var club = (p.club && p.club.nombre) || 'nuestro club';
+    var rival = p.proximo_rival;
+    if (!rival) return null;
+    var j = p.jornada || 1;
+    var liga = p.liga || {};
+    var info = (liga.equipos || []).filter(function (e) { return e.nombre === rival; })[0] || {};
+    var tabla = liga.tabla || [];
+    var filaR = tabla.filter(function (f) { return f.equipo === rival; })[0];
+    var c = p.clasificacion || {};
+    var sanos = (p.plantilla || []).filter(function (x) { return x.estado !== 'lesionado' && x.titular; })
+      .sort(function (a, b) { return (b.media || 0) - (a.media || 0); });
+    var estrellas = sanos.slice(0, 2);
+    var mediaNuestra = sanos.length ? Math.round(sanos.reduce(function (s, x) { return s + (x.media || 0); }, 0) / sanos.length) : null;
+    var dif = info.media && mediaNuestra ? info.media - mediaNuestra : null;
+    var tipos = (info.tipos || []).join(' y ');
+    var local = ((liga.siguiente && liga.siguiente.partidos) || []).some(function (m) { return m[0] === club && m[1] === rival; });
+    var bajas = (p.enfermeria || []).map(function (x) { return x.nombre; });
+    var term = p.aficion && p.aficion.termometro;
+    var ajenos = ((liga.siguiente && liga.siguiente.partidos) || []).filter(function (m) { return m[0] !== club && m[1] !== club; });
+
+    var n = base('cronicas', 'previa', 'T' + (p.temporada || 1) + 'J' + j + rival, p, ahora);
+    n.id = 'nk-previa-t' + (p.temporada || 1) + '-j' + j;
+    n.jornada = j;
+    n.rival = rival;
+    n.urgencia = 'media';
+    n.pokemon_protagonista = estrellas[0] ? estrellas[0].nombre : null;
+    n.tipo_elemental = TIPO_ES[String((info.tipos || [])[0] || '').toLowerCase()] || 'normal';
+    n.titular = dif != null && dif >= 10
+      ? 'Previa J' + j + ': el ' + club + ' se mide a un ' + rival + ' que parte como favorito'
+      : dif != null && dif <= -5
+        ? 'Previa J' + j + ': el ' + club + ' quiere hacer valer su favoritismo ante el ' + rival
+        : 'Previa J' + j + ': ' + club + ' – ' + rival + ', duelo de máxima igualdad';
+    n.subtitulo = (local ? 'En casa' : 'A domicilio') + ' y con ' + (estrellas.length ? estrellas.map(function (x) { return x.nombre; }).join(' y ') + ' como estandartes' : 'todo por demostrar') +
+      (info.media ? ', ante un rival de media ' + info.media + (tipos ? ' y tipo ' + tipos : '') : '') + '.';
+    n.cuerpo = [
+      'Llega la jornada ' + j + ' y el ' + club + ' ' + (local ? 'abre las puertas de su estadio al ' : 'viaja para medirse al ') + rival + '. ' +
+        (c.pj ? 'Los nuestros son ' + c.posicion + 'º con ' + c.puntos + ' puntos' + (filaR ? ', y el rival, ' + filaR.pos + 'º con ' + filaR.pts : '') + '.' :
+          'Es el estreno liguero: nadie tiene un solo punto y todo está por escribir.'),
+      info.media ? 'El ' + rival + ' es un bloque de tipo ' + (tipos || 'variado') + ' que forma con un ' + (info.formacion || 'dibujo clásico') + ' y una media de ' + info.media +
+        (dif != null ? (dif > 0 ? ', ' + dif + ' puntos por encima de nuestro once titular (' + mediaNuestra + ').' : dif < 0 ? ', ' + (-dif) + ' puntos por debajo de nuestro once titular (' + mediaNuestra + ').' : ', idéntica a la de nuestro once.') : '.') : null,
+      estrellas.length ? 'La responsabilidad recae sobre ' + estrellas.map(function (x) { return x.nombre + ' (' + x.posicion + ', ' + x.media + ')'; }).join(' y ') + '. ' +
+        (bajas.length ? 'El míster no podrá contar con ' + listaY(bajas) + ', en la enfermería.' : 'La enfermería está vacía: el míster tiene a todos disponibles.') : null,
+      term ? { indignada: 'La grada llega indignada y en pie de guerra: solo una buena tarde puede empezar a cerrar heridas.',
+        'escéptica': 'La grada sigue escéptica; un buen resultado empezaría a ganársela.',
+        expectante: 'La afición espera señales. El partido puede inclinar la balanza hacia un lado u otro.',
+        entregada: 'La grada está entregada y promete llevar en volandas al equipo.' }[term] : null,
+      ajenos.length ? 'En el resto de la jornada destacan el ' + ajenos.slice(0, 2).map(function (m) { return m[0] + ' – ' + m[1]; }).join(' y el ') + '.' : null
+    ].filter(Boolean);
+    n.etiquetas = ['Previa', 'Jornada ' + j, rival].concat(estrellas.map(function (x) { return x.nombre; }));
+    n.firma = 'Redacción · Pueblo Paleta';
+    n.fuente.texto_crudo = 'Previa automática de la jornada ' + j;
+    return n;
+  }
+
   function recorte(t, max) { t = String(t || ''); return t.length > max ? t.slice(0, max - 1).replace(/\s+\S*$/, '') + '…' : t.replace(/[.!]+$/, ''); }
   function redondeo(x) { return x >= 1000 ? (Math.floor(x / 100) * 100).toLocaleString('es-ES') : String(Math.floor(x / 10) * 10 || x); }
 
-  return { grada: grada, jornadaLiga: jornadaLiga, mercadoLiga: mercadoLiga };
+  return { grada: grada, jornadaLiga: jornadaLiga, mercadoLiga: mercadoLiga, previa: previa };
 });
