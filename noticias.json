@@ -1,7 +1,37 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:18:40.926Z",
+  "actualizado": "2026-12-09T19:18:55.019Z",
   "noticias": [
+    {
+      "id": "nk-20261209-mercado_liga-672pkj",
+      "fecha": "2026-12-09T19:18:55.019Z",
+      "jornada": 4,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Golduck",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Un rival"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Aletico Paniagua vende a Golduck por €540K."
+      },
+      "titular": "El null se mueve: ficha a Golduck",
+      "subtitulo": "Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.",
+      "cuerpo": [
+        "El mercado no descansa. El Un rival incorpora a Golduck.",
+        "Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.",
+        "Seguiremos de cerca el mercado del resto de la liga en esta misma sección."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261209-mercado_liga-1u1ur27",
       "fecha": "2026-12-09T19:18:40.926Z",

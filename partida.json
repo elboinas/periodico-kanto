@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:18:46.749Z",
+  "actualizado": "2026-12-09T19:18:55.021Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -223,28 +223,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Sandslash",
-      "estado": "ok",
-      "media": 68,
-      "nombre": "Sandslash",
-      "posicion": "ED",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Golduck",
-      "estado": "ok",
-      "media": 66,
-      "nombre": "Golduck",
-      "posicion": "EI",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Hypno",
       "estado": "ok",
       "media": 64,
@@ -290,7 +268,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 7.526,
+    "dinero": 8.84,
     "sobres": 0
   },
   "tramas": [
@@ -1016,6 +994,22 @@
     }
   },
   "fichajes": [
+    {
+      "id": "f-1--golduck-",
+      "tipo": "alta",
+      "propio": false,
+      "club": null,
+      "jugador": "Golduck",
+      "especie": "Golduck",
+      "precio": null,
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 4,
+      "texto": "Aletico Paniagua vende a Golduck por €540K."
+    },
     {
       "id": "f-1--tentacruel-",
       "tipo": "alta",
