@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:12:57.445Z",
+  "actualizado": "2026-12-09T19:13:01.399Z",
   "noticias": [
+    {
+      "id": "nk-20261209-1fvtcan",
+      "fecha": "2026-12-09T19:12:35.495Z",
+      "jornada": 3,
+      "seccion": "mercado",
+      "titular": "Lotería en las oficinas: nuevas caras para la plantilla",
+      "subtitulo": "Movimiento inesperado en la sección de Mercado y Sobres.",
+      "cuerpo": [
+        "Hubo silencio, crujido de papel metalizado y, por fin, la revelación. El parte oficial lo resumía así: «Has conseguido 1 sobre(s) nuevo(s) para abrir».",
+        "Las nuevas incorporaciones amplían el fondo de armario del equipo.",
+        "La novedad se suma a un vestuario en el que ya brillan Arcanine, Venusaur y Capitán Charizard.",
+        "La secretaría técnica estudia ya cómo encajar las novedades en la rotación de la próxima jornada."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "sobre",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal"
+      ],
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
+      }
+    },
     {
       "id": "nk-20261209-9v1f74",
       "fecha": "2026-12-09T19:12:35.509Z",
