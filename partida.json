@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:13:13.528Z",
+  "actualizado": "2026-12-09T19:13:19.991Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -15,15 +15,16 @@
   "proximo_rival": "Inter Orquídea",
   "ultimo_partido": {
     "jornada": 3,
-    "rival": "Athletic Arena",
+    "rival": null,
     "marcador": "1-1",
     "resultado": "E",
     "supertecnica": null
   },
   "racha": {
     "actual": "E",
-    "n": 1,
+    "n": 2,
     "ultimos": [
+      "E",
       "E",
       "D",
       "E"
@@ -287,6 +288,11 @@
   "historial": [
     {
       "jornada": 3,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizard te envía el informe del partido (1-1)"
+    },
+    {
+      "jornada": 3,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Cloyster"
     },
@@ -354,11 +360,6 @@
       "jornada": 3,
       "tipo": "fichaje",
       "texto": "Poliwrath fichado. Alinéalo en Formación"
-    },
-    {
-      "jornada": 2,
-      "tipo": "resultado",
-      "texto": "Derrota 0-5 contra Club Escarcha en la jornada 2"
     }
   ],
   "liga": {

@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:13:13.525Z",
+  "actualizado": "2026-12-09T19:13:19.989Z",
   "noticias": [
+    {
+      "id": "nk-20261209-9k753p",
+      "fecha": "2026-12-09T19:12:41.369Z",
+      "jornada": 3,
+      "seccion": "cronicas",
+      "titular": "Tablas en un duelo de alta tensión (1-1)",
+      "subtitulo": "Un punto que sabe a poco… o a mucho, según a quién se pregunte.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 1-1 que resume a la perfección lo vivido sobre el césped. El acta oficial lo recogía así: «note · Capitán Charizard te envía el informe del partido (1-1)».",
+        "Fue un partido de alternativas en el que ninguno de los dos conjuntos logró imponerse con claridad.",
+        "El Aletico Paniagua suma 2 puntos y ocupa la 10ª plaza. Próxima parada: Inter Orquídea.",
+        "El punto obliga a afinar la puntería antes de la jornada 4."
+      ],
+      "pokemon_protagonista": "Charizard",
+      "tipo_elemental": "fuego",
+      "urgencia": "baja",
+      "tipo_evento": "resultado",
+      "marcador": "1-1",
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Fuego",
+        "Charizard"
+      ],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizard te envía el informe del partido (1-1)"
+      }
+    },
     {
       "id": "nk-20261209-qjjzkf",
       "fecha": "2026-12-09T19:12:35.522Z",
