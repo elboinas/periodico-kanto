@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:13:01.401Z",
+  "actualizado": "2026-12-09T19:13:05.042Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -287,6 +287,11 @@
   "historial": [
     {
       "jornada": 3,
+      "tipo": "otro",
+      "texto": "thanks"
+    },
+    {
+      "jornada": 3,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
     },
@@ -354,11 +359,6 @@
       "jornada": 3,
       "tipo": "previa",
       "texto": "Previa de la jornada 3 (temporada 1): Athletic Arena"
-    },
-    {
-      "jornada": 2,
-      "tipo": "aficion",
-      "texto": "3 mensaje(s) nuevo(s) de la afición: @rattata_top_aficion: «Kangaskhan y Onix: la sociedad que nos va a dar la liga.» · @sandshrew_desde_siempre: «Qué química tienen Kangaskhan y Onix.» · @rattata_top"
     }
   ],
   "liga": {
