@@ -1,0 +1,92 @@
+# El Periódico de Kanto — publicación automática
+#
+#  · repository_dispatch (event_type: aviso-pokesoccer) → lo llama Artifex con el aviso.
+#  · workflow_dispatch → prueba manual desde la pestaña Actions de GitHub.
+#  · push a main → vuelve a desplegar la web cuando cambias el código.
+#
+# Requisito: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+
+name: Publicar en El Periódico de Kanto
+
+on:
+  repository_dispatch:
+    types: [aviso-pokesoccer]
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: 'Aviso crudo de PokéSoccer (ej: ¡Has fichado a Charizard!)'
+        required: true
+      jornada:
+        description: 'Jornada (opcional)'
+        required: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  redactar:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Redactar la noticia y hacer commit
+        env:
+          # Se pasan por variables de entorno (nunca interpoladas en el script) para evitar inyecciones.
+          EVENTO: ${{ toJson(github.event.client_payload) }}
+          TEXTO: ${{ github.event.inputs.texto }}
+          JORNADA: ${{ github.event.inputs.jornada }}
+        run: |
+          git config user.name  "Redacción de Kanto"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Varios avisos casi a la vez: si el push choca, se rehace sobre la última versión.
+          for intento in 1 2 3 4 5; do
+            node scripts/publicar.js
+            git add noticias.json
+            if git diff --cached --quiet; then
+              echo "Nada nuevo que publicar."
+              exit 0
+            fi
+            git commit -m "Noticia automática desde PokéSoccer"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Conflicto al publicar (intento $intento). Reintentando…"
+            git fetch origin main
+            git reset --hard origin/main
+            sleep $(( (RANDOM % 5) + 2 ))
+          done
+          echo "::error::No se pudo publicar tras 5 intentos"
+          exit 1
+
+  desplegar:
+    needs: redactar
+    if: always() && (needs.redactar.result == 'success' || needs.redactar.result == 'skipped')
+    runs-on: ubuntu-latest
+    # Solo un despliegue a la vez; si se acumulan, el más reciente (que lo contiene todo) gana.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
