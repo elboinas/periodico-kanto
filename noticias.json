@@ -1,7 +1,37 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:54:53.500Z",
+  "actualizado": "2026-12-09T18:54:59.485Z",
   "noticias": [
+    {
+      "id": "nk-20261209-4f7aek",
+      "fecha": "2026-12-09T18:54:56.526Z",
+      "jornada": 3,
+      "seccion": "rumores",
+      "titular": "Teletipo de PokéSoccer: Golduck pierde el Tera. El orbe vuelve al inventario",
+      "subtitulo": "Una novedad que no ha pasado desapercibida en el vestuario.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «Golduck pierde el Tera. El orbe vuelve al inventario».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": "Golduck",
+      "tipo_elemental": "agua",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Agua",
+        "Golduck"
+      ],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Golduck pierde el Tera. El orbe vuelve al inventario"
+      }
+    },
     {
       "id": "nk-20261209-73wkb6",
       "fecha": "2026-12-09T18:54:51.058Z",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:54:53.502Z",
+  "actualizado": "2026-12-09T18:54:59.487Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -287,6 +287,11 @@
     {
       "jornada": 3,
       "tipo": "otro",
+      "texto": "Golduck pierde el Tera. El orbe vuelve al inventario"
+    },
+    {
+      "jornada": 3,
+      "tipo": "otro",
       "texto": "Golduck ahora también es de tipo Roca"
     },
     {
@@ -353,11 +358,6 @@
       "jornada": 1,
       "tipo": "aficion",
       "texto": "4 mensaje(s) nuevo(s) de la afición: @caterpie_dice_la_verdad: «Empatar 1-1 contra ese rival es como perder.» · @meowth_abonado: «El césped parece un campo de patatas. Así no hay quien juegue al toque"
-    },
-    {
-      "jornada": 1,
-      "tipo": "otro",
-      "texto": "good"
     }
   ],
   "liga": {
