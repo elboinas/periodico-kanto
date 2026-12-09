@@ -55,12 +55,12 @@
     var s = entrada.partida;
     if (s && typeof s === 'object') {
       if (p.ejemplo) { p.ultimo_partido = null; p.racha = base.racha; p.historial = []; p.tramas = []; }
-      // El guardado no trae nombre de club: se conserva el que ya tenga el periódico
-      var nombreFijo = p.club && p.club.nombre && !p.club.nombre_auto ? p.club.nombre : null;
-      if (s.club && s.club.nombre_auto && nombreFijo) {
+      // club.nombre_fijo (editable a mano en partida.json) manda sobre el nombre que traiga el juego
+      var nombreFijo = p.club && p.club.nombre_fijo;
+      if (s.club && nombreFijo && s.club.nombre !== nombreFijo) {
         var auto = s.club.nombre;
         s = JSON.parse(JSON.stringify(s));
-        s.club.nombre = nombreFijo; s.club.nombre_auto = false;
+        s.club.nombre = nombreFijo; s.club.nombre_fijo = nombreFijo; s.club.nombre_auto = false;
         (s.clasificacion && s.clasificacion.top || []).forEach(function (f) { if (f.yo || f.equipo === auto) f.equipo = nombreFijo; });
         (s.rivales_directos || []).forEach(function (f) { if (f.equipo === auto) f.equipo = nombreFijo; });
       }

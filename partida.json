@@ -1,68 +1,38 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T09:31:00Z",
-  "ejemplo": true,
+  "actualizado": "2026-12-09T17:00:00Z",
+  "ejemplo": false,
   "club": {
-    "nombre": "Atlético Paniagia",
+    "nombre": "Atlético Paniagua",
+    "nombre_fijo": "Atlético Paniagua",
     "manager": "elptoboinas",
-    "color": "#d7263d",
+    "color": null,
     "formacion": "4-3-3"
   },
   "temporada": 1,
-  "jornada": 8,
-  "proximo_rival": "Real Unión Islas Naranja",
-  "ultimo_partido": {
-    "jornada": 7,
-    "rival": "Team Rocket FC",
-    "marcador": "4-0",
-    "resultado": "V",
-    "supertecnica": "Tormenta de Fuego"
-  },
-  "racha": { "actual": "V", "n": 5, "ultimos": ["V", "V", "V", "V", "V"] },
-  "clasificacion": {
-    "posicion": 1,
-    "puntos": 17,
-    "pj": 7,
-    "g": 5,
-    "e": 2,
-    "p": 0,
-    "gf": 16,
-    "gc": 5,
-    "equipos": 16,
-    "top": [
-      { "pos": 1, "equipo": "Atlético Paniagia", "pts": 17, "yo": true },
-      { "pos": 2, "equipo": "Real Unión Islas Naranja", "pts": 16, "yo": false },
-      { "pos": 3, "equipo": "Gimnasio Celeste", "pts": 13, "yo": false },
-      { "pos": 4, "equipo": "Liga Añil", "pts": 12, "yo": false },
-      { "pos": 5, "equipo": "Team Rocket FC", "pts": 9, "yo": false }
-    ]
-  },
-  "rivales_directos": [
-    { "equipo": "Real Unión Islas Naranja", "posicion": 2, "puntos": 16, "diferencia": -1 },
-    { "equipo": "Gimnasio Celeste", "posicion": 3, "puntos": 13, "diferencia": -4 }
-  ],
+  "jornada": 1,
+  "proximo_rival": "Club Pradera",
+  "ultimo_partido": null,
+  "racha": { "actual": null, "n": 0, "ultimos": [] },
+  "clasificacion": { "posicion": null, "puntos": 0, "pj": 0, "g": 0, "e": 0, "p": 0, "gf": 0, "gc": 0, "equipos": 16, "top": [] },
+  "rivales_directos": [],
   "plantilla": [
-    { "nombre": "Snorlax", "especie": "Snorlax", "posicion": "POR", "media": 78, "rareza": "raro", "shiny": false, "titular": true, "estado": "lesionado", "baja_jornadas": 2 },
-    { "nombre": "Wartortle", "especie": "Wartortle", "posicion": "DEF", "media": 70, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
-    { "nombre": "Lucario", "especie": "Lucario", "posicion": "DEF", "media": 81, "rareza": "raro", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
-    { "nombre": "Garchomp", "especie": "Garchomp", "posicion": "MED", "media": 85, "rareza": "épico", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
-    { "nombre": "Charizard", "especie": "Charizard", "posicion": "DEL", "media": 88, "rareza": "épico", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
-    { "nombre": "Pikachu", "especie": "Pikachu", "posicion": "DEL", "media": 79, "rareza": "raro", "shiny": true, "titular": true, "estado": "ok", "baja_jornadas": null },
-    { "nombre": "Mewtwo", "especie": "Mewtwo", "posicion": "MED", "media": 95, "rareza": "legendario", "shiny": false, "titular": false, "estado": "ok", "baja_jornadas": null }
+    { "nombre": "Poliwrath", "especie": "Poliwrath", "posicion": "POR", "media": 61, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Onix", "especie": "Onix", "posicion": "LI", "media": 61, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Arbok", "especie": "Arbok", "posicion": "LD", "media": 65, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Exeggutor", "especie": "Exeggutor", "posicion": "MCD", "media": 60, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Eevee", "especie": "Eevee", "posicion": "MC", "media": 60, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Ninetales", "especie": "Ninetales", "posicion": "MC", "media": 67, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Hypno", "especie": "Hypno", "posicion": "MC", "media": 64, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Golduck", "especie": "Golduck", "posicion": "EI", "media": 66, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Kangaskhan", "especie": "Kangaskhan", "posicion": "DC", "media": 62, "rareza": "común", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Charizard", "especie": "Charizard", "posicion": "DC", "media": 75, "rareza": "inicial", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null },
+    { "nombre": "Alakazam", "especie": "Alakazam", "posicion": "DC", "media": 75, "rareza": "épico", "shiny": false, "titular": true, "estado": "ok", "baja_jornadas": null }
   ],
-  "enfermeria": [
-    { "nombre": "Snorlax", "jornadas": 2 }
-  ],
-  "economia": { "dinero": 2500, "sobres": 1 },
+  "enfermeria": [],
+  "economia": { "dinero": 22.24, "sobres": 0 },
   "tramas": [
-    { "id": "racha-victorias", "texto": "Racha de 5 victorias seguidas", "estado": "abierta", "origen": "auto" },
-    { "id": "lesion-snorlax", "texto": "Snorlax en la enfermería (2 jornadas)", "estado": "abierta", "origen": "auto" },
-    { "id": "busca-portero", "texto": "Sin Snorlax, el club busca portero de urgencia", "estado": "abierta", "origen": "ia" },
-    { "id": "duelo-naranja", "texto": "Duelo por el liderato ante Real Unión Islas Naranja", "estado": "abierta", "origen": "ia" }
+    { "id": "debut-liga", "texto": "Debut liguero ante Club Pradera", "estado": "abierta", "origen": "ia" }
   ],
-  "historial": [
-    { "jornada": 8, "tipo": "racha", "texto": "Racha de 5 victorias seguidas: ¡líderes de la liga!" },
-    { "jornada": 7, "tipo": "resultado", "texto": "¡Victoria 4-0 contra Team Rocket FC con «Tormenta de Fuego»!" },
-    { "jornada": 7, "tipo": "fichaje", "texto": "¡Has fichado a Charizard!" }
-  ]
+  "historial": []
 }
