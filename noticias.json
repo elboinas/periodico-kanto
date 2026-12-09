@@ -1,7 +1,37 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:54:38.301Z",
+  "actualizado": "2026-12-09T18:54:53.500Z",
   "noticias": [
+    {
+      "id": "nk-20261209-73wkb6",
+      "fecha": "2026-12-09T18:54:51.058Z",
+      "jornada": 3,
+      "seccion": "rumores",
+      "titular": "Última hora desde el estadio: Golduck ahora también es de tipo Roca",
+      "subtitulo": "La redacción de Kanto recoge el último aviso llegado desde el campo.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «Golduck ahora también es de tipo Roca».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": "Golduck",
+      "tipo_elemental": "agua",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Agua",
+        "Golduck"
+      ],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Golduck ahora también es de tipo Roca"
+      }
+    },
     {
       "id": "nk-20261209-aficion-1a5yyi3",
       "fecha": "2026-12-09T18:54:38.300Z",

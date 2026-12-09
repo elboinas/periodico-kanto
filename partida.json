@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:54:47.958Z",
+  "actualizado": "2026-12-09T18:54:53.502Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -285,6 +285,11 @@
   ],
   "historial": [
     {
+      "jornada": 3,
+      "tipo": "otro",
+      "texto": "Golduck ahora también es de tipo Roca"
+    },
+    {
       "jornada": 2,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @spearow_critico: «¿Vender a Poliwrath? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
@@ -353,11 +358,6 @@
       "jornada": 1,
       "tipo": "otro",
       "texto": "good"
-    },
-    {
-      "jornada": 1,
-      "tipo": "sobre",
-      "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
     }
   ],
   "liga": {
