@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:13:50.703Z",
+  "actualizado": "2026-12-09T19:14:01.486Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -286,6 +286,17 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Sandslash",
+      "estado": "ok",
+      "media": 68,
+      "nombre": "Sandslash",
+      "posicion": "ED",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
@@ -308,6 +319,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 3,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Sandslash!"
+    },
     {
       "jornada": 3,
       "tipo": "fichaje",
@@ -377,11 +393,6 @@
       "jornada": 3,
       "tipo": "otro",
       "texto": "Arcanine entra de MCO · Golduck a reservas"
-    },
-    {
-      "jornada": 2,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Seaking!"
     }
   ],
   "liga": {

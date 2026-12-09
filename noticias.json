@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:13:50.701Z",
+  "actualizado": "2026-12-09T19:14:01.484Z",
   "noticias": [
+    {
+      "id": "nk-20261209-1x8uz0c",
+      "fecha": "2026-12-09T19:13:41.398Z",
+      "jornada": 3,
+      "seccion": "mercado",
+      "titular": "¡Bombazo! Sandslash ya es nuevo jugador del club",
+      "subtitulo": "La afición ya sueña con ver a Sandslash sobre el césped en la próxima jornada.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Sandslash es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Sandslash!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Tierra a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Sandslash se suma a un vestuario en el que ya brillan Arcanine, Venusaur y Capitán Charizard.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Sandslash responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Sandslash",
+      "tipo_elemental": "tierra",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Tierra",
+        "Sandslash"
+      ],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Sandslash!"
+      }
+    },
     {
       "id": "nk-20261209-t4bg1g",
       "fecha": "2026-12-09T19:13:39.360Z",
