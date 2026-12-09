@@ -1,7 +1,135 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:54:59.485Z",
+  "actualizado": "2026-12-09T19:12:43.086Z",
   "noticias": [
+    {
+      "id": "nk-20261209-9yg551",
+      "fecha": "2026-12-09T19:12:35.501Z",
+      "jornada": 3,
+      "seccion": "rumores",
+      "titular": "Lo que se cuece en el club: arc · love",
+      "subtitulo": "La redacción de Kanto recoge el último aviso llegado desde el campo.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «arc · love».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "arc · love"
+      }
+    },
+    {
+      "id": "nk-20261209-jornada_liga-kwhigb",
+      "fecha": "2026-12-09T19:12:43.085Z",
+      "jornada": 3,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 3",
+        "Real Unión Islas Naranja"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Club Escarcha 1-2 Inter Orquídea | Club Pradera 1-1 Casinos Azulona CF | Real Unión Islas Naranja 6-0 Atlético Ciudad Verde | Unión Celeste 5-1 Fucsia CF | Ciudad Plateada CF 0-1 Deportivo Lavanda | Azafrán FC 2-0 Isla Canela Balonpié | SS Carmín 3-0 Juventudes Paleta CF"
+      },
+      "titular": "Jornada 3: el Real Unión Islas Naranja arrolla al Atlético Ciudad Verde (6-0)",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 9 puntos; el Fucsia CF cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 3: Club Escarcha 1-2 Inter Orquídea; Club Pradera 1-1 Casinos Azulona CF; Real Unión Islas Naranja 6-0 Atlético Ciudad Verde; Unión Celeste 5-1 Fucsia CF; Ciudad Plateada CF 0-1 Deportivo Lavanda; Azafrán FC 2-0 Isla Canela Balonpié; SS Carmín 3-0 Juventudes Paleta CF.",
+        "El golpe de la jornada lo dio el Real Unión Islas Naranja, que no dejó opción al Atlético Ciudad Verde. Hubo 1 empate en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Real Unión Islas Naranja suma 9 puntos (3V 0E 0D, +12 de diferencia de goles). Abajo, el Fucsia CF es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261209-mercado_liga-1luwzn2",
+      "fecha": "2026-12-09T19:12:43.086Z",
+      "jornada": 4,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Primeape",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Un rival",
+        "Isla Canela Balonpié",
+        "Fucsia CF",
+        "Inter Orquídea"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "El mercado se renueva con 10 jugadores nuevos. | Isla Canela Balonpié ficha a Primeape (Lucha, media 63) por €520K. Mr. Mime sale del club. | Fucsia CF ficha a Tentacruel (Agua/Veneno, media 75) por €4,6M. Poliwrath sale del club. | Inter Orquídea ficha a Blastoise (Agua, media 82) por €16,6M. Nidoqueen sale del club. | Nadie pujó por Wigglytuff: queda desierta. | Unión Celeste se lleva a Raticate en la puja por €2,2M. | ¡Hay un Pokémon shiny en la nueva ronda de pujas!"
+      },
+      "titular": "Mercado de la liga: 7 fichajes en 4 clubes",
+      "subtitulo": "Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.",
+      "cuerpo": [
+        "El mercado no descansa. El Un rival incorpora a null, Wigglytuff, Raticate y Machamp. El Isla Canela Balonpié incorpora a Primeape (Lucha, media 63) (€520K. Mr. Mime sale del club). El Fucsia CF incorpora a Tentacruel (Agua/Veneno, media 75) (€4,6M. Poliwrath sale del club). El Inter Orquídea incorpora a Blastoise (Agua, media 82) (€16,6M. Nidoqueen sale del club).",
+        "Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.",
+        "Seguiremos de cerca el mercado del resto de la liga en esta misma sección."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
+    {
+      "id": "nk-20261209-aficion-anqpqk",
+      "fecha": "2026-12-09T19:12:43.086Z",
+      "jornada": 4,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@paras_de_grada",
+        "@diglett_bajo_el_cesped",
+        "@venonat_ojos_al_balon"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "@diglett_bajo_el_cesped: La conexión Kangaskhan-Onix es lo mejor de la temporada. | @caterpie_dice_la_verdad: Empate 1-1. Lo mejor que sabe hacer este equipo: aburrir. | @zorua_misterioso: Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas. | @nidoran_f_socia: Capitán Charizard · Charizard ha ido a saludar a la grada después del partido. Detalles que importan. | @mankey_furioso: Ni un acomodador. He tardado media hora en encontrar mi asiento."
+      },
+      "titular": "La afición del Aletico Paniagua espera señales",
+      "subtitulo": "8 mensajes de aficionados y más de 820 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @paras_de_grada, que resumía así el sentir de buena parte de la grada: «1-1… Hoy el balón no quería entrar #aleticopaniagua» Más de 140 aficionados le dieron la razón.",
+        "No fue una voz aislada. @diglett_bajo_el_cesped escribía «La conexión Kangaskhan-Onix es lo mejor de la temporada.»; @venonat_ojos_al_balon escribía «Ese gol de Capitán Charizard · Charizard lo voy a ver 100 veces.»; @zorua_misterioso escribía «Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas.».",
+        "La grada se mantiene a la espera. Los próximos resultados decidirán hacia dónde se inclina la balanza.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261209-4f7aek",
       "fecha": "2026-12-09T18:54:56.526Z",
