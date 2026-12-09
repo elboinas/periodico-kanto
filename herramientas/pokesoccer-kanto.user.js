@@ -1,7 +1,7 @@
-﻿// ==UserScript==
+// ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      3.1.0
+// @version      3.2.0
 // @require      https://elboinas.github.io/periodico-kanto/herramientas/instantanea.js
 // @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
 // @match        https://pokesoccer.com/*
@@ -35,7 +35,7 @@
  * de algo que no se refleja en el guardado).
  *
  * Configuración: menú de Tampermonkey → "Kanto: configurar webhook".
- * Modo "confirmar" (por defecto): te pregunta antes de publicar cada noticia.
+ * Modo "automático" (por defecto): publica solo, sin preguntar. Se puede cambiar a "confirmar" en el menú.
  */
 (function () {
   'use strict';
@@ -48,7 +48,7 @@
     repo: GM_getValue('repo', 'elboinas/periodico-kanto'),
     webhook: GM_getValue('webhook', ''),
     clave: GM_getValue('clave', ''),
-    modo: GM_getValue('modo', 'confirmar') // 'confirmar' | 'automatico'
+    modo: GM_getValue('modo', 'automatico') // 'confirmar' | 'automatico'
   };
 
   GM_registerMenuCommand('Kanto: pegar token de GitHub', function () {
