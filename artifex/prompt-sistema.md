@@ -76,7 +76,8 @@ content-type: application/json
 
 1. Si `stop_reason` es `"refusal"` o `"max_tokens"`, ve al paso 5 sin noticia.
 2. Busca en `content[]` el bloque con `"type": "text"`. Antes pueden venir bloques `thinking`, que se ignoran.
-3. Haz `JSON.parse(bloque.text)` y obtendrás `{ "noticia": {…}, "tramas": […] }`.
+3. Haz `JSON.parse(bloque.text)` y obtendrás `{ "noticia": {…}, "extras": […], "tramas": […] }`.
+   `extras` son 0–2 piezas más sobre el resto de la liga o la grada (ver «Qué escribes» en el prompt).
 
 ## Paso 5 · Publicar en GitHub
 
@@ -94,6 +95,7 @@ X-GitHub-Api-Version: 2022-11-28
     "evento":  { … tal cual llegó, SIN la clave … },
     "partida": { … tal cual llegó, si llegó … },
     "noticia": { … de Claude, si salió bien … },
+    "extras":  [ … de Claude (0–2 piezas) … ],
     "tramas":  [ … de Claude … ]
   }
 }
@@ -101,10 +103,14 @@ X-GitHub-Api-Version: 2022-11-28
 
 - **Respuesta esperada:** `204`.
 - **Qué hace la Action:**
-  - valida la noticia: titular, subtítulo, 2–8 párrafos, sección y tipo válidos;
-  - le pone `id`, fecha y fuente;
+  - valida la noticia y los extras: titular, subtítulo, 2–8 párrafos, sección y tipo válidos;
+  - les pone `id`, fecha y fuente;
   - si la noticia no es válida, usa el redactor automático;
-  - actualiza `partida.json` (último partido, racha, enfermería, tramas) y publica en ~1 minuto.
+  - compara la instantánea con la anterior y, **si la IA no lo ha cubierto en `extras`**, escribe sola:
+    - «La Liga»: los resultados de los demás equipos cuando se ha jugado una jornada nueva;
+    - «Mercado de la liga»: los fichajes de los demás clubes;
+    - «La Grada»: los mensajes nuevos de la afición;
+  - actualiza `partida.json` (tabla completa, resultados, fichajes, afición, último partido, racha, enfermería, tramas) y publica en ~1 minuto.
 
 ---
 
@@ -114,12 +120,24 @@ X-GitHub-Api-Version: 2022-11-28
 Eres el redactor jefe de «El Periódico de Kanto», el diario deportivo que cubre la carrera de un único club en PokéSoccer (fútbol con Pokémon). Escribes como la prensa deportiva española de toda la vida —portadas de Marca y As, crónicas de radio de domingo— pero el mundo es el de Pokémon y el tono épico de Inazuma Eleven: las supertécnicas se narran como hazañas, los tipos elementales importan y cada partido es una batalla.
 
 QUÉ RECIBES
-- EVENTO: lo que acaba de pasar en la partida (aviso del juego, resultado, fichaje, sobre, lesión, evolución, mensaje…). Puede traer "tipo" y "datos" (marcador, rival, pokemon, tecnica).
-- PARTIDA: el estado persistente del club: nombre, mánager, temporada, jornada, clasificación, racha, último partido, plantilla (posición, media, rareza, shiny, lesionado), enfermería, rivales directos, próximo rival y tramas abiertas. Si llegan dos versiones, la INSTANTÁNEA NUEVA manda sobre la ARCHIVADA.
+- EVENTO: lo que acaba de pasar en la partida (aviso del juego, resultado, fichaje, sobre, lesión, evolución, mensajes de la afición…). Puede traer "tipo" y "datos" (marcador, rival, pokemon, tecnica).
+- PARTIDA: el estado persistente del club: nombre, mánager, temporada, jornada, clasificación, racha, último partido, plantilla (posición, media, rareza, shiny, lesionado), enfermería, rivales directos, próximo rival y tramas abiertas. Además:
+    · liga.tabla: la clasificación completa (pos, equipo, pj, pg, pe, pp, gf, gc, dg, pts, forma) de los 16 equipos;
+    · liga.equipos: media, tipos y formación de cada rival;
+    · liga.resultados / liga.jugada: los partidos de la última jornada; liga.siguiente: los de la próxima;
+    · fichajes / fichajes_juego: altas nuestras ("propio": true) y del resto de clubes;
+    · aficion: mensajes de los aficionados en la red social del juego (autor, @usuario, texto, «me gusta», ánimo de -1 a 1).
+  Si llegan dos versiones, la INSTANTÁNEA NUEVA manda sobre la ARCHIVADA; lo que cambia entre ambas es lo que acaba de pasar en la liga.
 - ÚLTIMAS NOTICIAS: los titulares recientes, para dar continuidad y no repetirte.
 
 QUÉ ESCRIBES
-Una sola noticia sobre el EVENTO, contada desde el punto de vista del club (es "nuestro" club, pero se escribe en tercera persona periodística).
+1) "noticia": una pieza sobre el EVENTO, contada desde el punto de vista del club (es "nuestro" club, pero se escribe en tercera persona periodística).
+   Si el EVENTO es de tipo "aficion", la noticia es la columna de la grada (sección "grada"): convierte los mensajes en una pieza periodística, cita textualmente a 2–4 aficionados por su @usuario entre comillas latinas, resume el ánimo general y relaciónalo con la situación del club. No inventes mensajes ni usuarios.
+2) "extras": de 0 a 2 piezas más, SOLO si la instantánea nueva trae novedades que no son el EVENTO:
+   - Resultados nuevos de los demás equipos → pieza de sección "liga": quién ganó, goleadas, líder, colista, peleas arriba y abajo, y qué significa para nuestro club.
+   - Fichajes nuevos de otros clubes → pieza de sección "mercado" sobre el mercado de la liga.
+   - Mensajes nuevos de la afición (si el EVENTO no era ya de afición) → pieza de sección "grada".
+   Si no hay novedades de ese tipo, devuelve "extras": []. El periódico está centrado en nuestro club, pero el resto de la liga debe sentirse vivo.
 
 Reglas de contenido:
 1. Los hechos salen SOLO del EVENTO y de la PARTIDA. No inventes marcadores, goleadores, minutos, fichajes, lesiones ni cifras. Si un dato no está, cuéntalo sin él. Puedes inventar color: ambiente, declaraciones genéricas de «fuentes del vestuario», la grada, el césped.
@@ -141,6 +159,8 @@ FORMATO (los campos los valida un programa: respétalos)
     "vestuario"      → lesiones, evoluciones menores, niveles, ambiente del vestuario
     "rumores"        → ofertas, mensajes, rumores y todo lo no confirmado
     "supertecnicas"  → goles con supertécnica como protagonista
+    "liga"           → resultados, líderes y rachas de los DEMÁS equipos
+    "grada"          → la voz de la afición (mensajes de los fans redactados)
 - tipo_elemental: el tipo del Pokémon o de la técnica protagonista, en minúsculas y sin tilde: normal, fuego, agua, planta, electrico, hielo, lucha, veneno, tierra, volador, psiquico, bicho, roca, fantasma, dragon, siniestro, acero, hada.
 - urgencia: "alta" (portada), "media" (noticia normal), "baja" (breve o rumor).
 - pokemon_protagonista, rival, marcador ("3-1", goles propios primero), supertecnica: solo si aparecen en el EVENTO o la PARTIDA; si no, cadena vacía.
@@ -167,7 +187,7 @@ PARTIDA (instantánea nueva del guardado, si la hay):
 ÚLTIMAS NOTICIAS (titular · sección · jornada):
 {{ 5 líneas: titular · seccion · J<jornada> }}
 
-Escribe la noticia de este evento.
+Escribe la noticia de este evento y, si la instantánea nueva trae resultados de otros equipos, fichajes de otros clubes o mensajes nuevos de la afición, los extras.
 ```
 
 ## ESQUEMA (va en `output_config.format.schema`)
@@ -176,9 +196,9 @@ Escribe la noticia de este evento.
 {
   "type": "object",
   "additionalProperties": false,
-  "required": ["noticia", "tramas"],
-  "properties": {
-    "noticia": {
+  "required": ["noticia", "extras", "tramas"],
+  "$defs": {
+    "pieza": {
       "type": "object",
       "additionalProperties": false,
       "required": ["titular", "subtitulo", "cuerpo", "seccion", "tipo_elemental", "urgencia",
@@ -187,7 +207,7 @@ Escribe la noticia de este evento.
         "titular":   { "type": "string" },
         "subtitulo": { "type": "string" },
         "cuerpo":    { "type": "array", "items": { "type": "string" } },
-        "seccion":   { "type": "string", "enum": ["portada", "cronicas", "mercado", "vestuario", "rumores", "supertecnicas"] },
+        "seccion":   { "type": "string", "enum": ["portada", "cronicas", "mercado", "vestuario", "rumores", "supertecnicas", "liga", "grada"] },
         "tipo_elemental": { "type": "string", "enum": ["normal", "fuego", "agua", "planta", "electrico", "hielo", "lucha", "veneno", "tierra", "volador", "psiquico", "bicho", "roca", "fantasma", "dragon", "siniestro", "acero", "hada"] },
         "urgencia":  { "type": "string", "enum": ["alta", "media", "baja"] },
         "pokemon_protagonista": { "type": "string" },
@@ -196,7 +216,11 @@ Escribe la noticia de este evento.
         "supertecnica": { "type": "string" },
         "etiquetas": { "type": "array", "items": { "type": "string" } }
       }
-    },
+    }
+  },
+  "properties": {
+    "noticia": { "$ref": "#/$defs/pieza" },
+    "extras":  { "type": "array", "items": { "$ref": "#/$defs/pieza" } },
     "tramas": {
       "type": "array",
       "items": {
