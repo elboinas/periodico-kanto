@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:18:40.928Z",
+  "actualizado": "2026-12-09T19:18:46.749Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -223,6 +223,17 @@
     },
     {
       "baja_jornadas": null,
+      "especie": "Sandslash",
+      "estado": "ok",
+      "media": 68,
+      "nombre": "Sandslash",
+      "posicion": "ED",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
       "especie": "Golduck",
       "estado": "ok",
       "media": 66,
@@ -279,7 +290,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 8.3,
+    "dinero": 7.526,
     "sobres": 0
   },
   "tramas": [
