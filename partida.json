@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T19:12:43.089Z",
+  "actualizado": "2026-12-09T19:12:49.022Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -14,16 +14,17 @@
   "jornada": 4,
   "proximo_rival": "Inter Orquídea",
   "ultimo_partido": {
-    "jornada": 2,
-    "rival": "Club Escarcha",
-    "marcador": "0-5",
-    "resultado": "D",
+    "jornada": 3,
+    "rival": "Athletic Arena",
+    "marcador": "1-1",
+    "resultado": "E",
     "supertecnica": null
   },
   "racha": {
-    "actual": "D",
+    "actual": "E",
     "n": 1,
     "ultimos": [
+      "E",
       "D",
       "E"
     ]
@@ -286,6 +287,11 @@
   "historial": [
     {
       "jornada": 3,
+      "tipo": "resultado",
+      "texto": "Empate 1-1 contra Athletic Arena en la jornada 3"
+    },
+    {
+      "jornada": 3,
       "tipo": "otro",
       "texto": "arc · love"
     },
@@ -353,11 +359,6 @@
       "jornada": 2,
       "tipo": "fichaje",
       "texto": "Venusaur fichado. Alinéalo en Formación"
-    },
-    {
-      "jornada": 1,
-      "tipo": "otro",
-      "texto": "note · Golduck, mejor jugador del partido"
     }
   ],
   "liga": {

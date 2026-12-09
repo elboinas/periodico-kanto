@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:12:43.086Z",
+  "actualizado": "2026-12-09T19:12:49.020Z",
   "noticias": [
+    {
+      "id": "nk-20261209-gtos9y",
+      "fecha": "2026-12-09T19:12:35.470Z",
+      "jornada": 3,
+      "seccion": "cronicas",
+      "titular": "Tablas en un duelo de alta tensión (1-1)",
+      "subtitulo": "Un punto que sabe a poco… o a mucho, según a quién se pregunte.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 1-1 que resume a la perfección lo vivido sobre el césped ante Athletic Arena. El acta oficial lo recogía así: «Empate 1-1 contra Athletic Arena en la jornada 3».",
+        "Fue un partido de alternativas en el que ninguno de los dos conjuntos logró imponerse con claridad.",
+        "El Aletico Paniagua suma 2 puntos y ocupa la 10ª plaza. Próxima parada: Inter Orquídea.",
+        "El punto obliga a afinar la puntería antes de la jornada 4."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "tierra",
+      "urgencia": "baja",
+      "tipo_evento": "resultado",
+      "marcador": "1-1",
+      "supertecnica": null,
+      "rival": "Athletic Arena",
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Tierra",
+        "Athletic Arena"
+      ],
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Empate 1-1 contra Athletic Arena en la jornada 3"
+      }
+    },
     {
       "id": "nk-20261209-9yg551",
       "fecha": "2026-12-09T19:12:35.501Z",
