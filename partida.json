@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:37:46.733Z",
+  "actualizado": "2026-12-09T18:37:54.453Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -228,11 +228,22 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Venusaur",
+      "estado": "ok",
+      "media": 77,
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 23.487,
+    "dinero": 15.828,
     "sobres": 0
   },
   "tramas": [
@@ -250,6 +261,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 1,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Venusaur!"
+    },
     {
       "jornada": 2,
       "tipo": "fichaje",
@@ -854,6 +870,22 @@
     }
   },
   "fichajes": [
+    {
+      "id": "f-1-nos-venusaur-77m",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Venusaur",
+      "especie": "Venusaur",
+      "precio": "€7,7M",
+      "shiny": false,
+      "posicion": "DFC",
+      "media": 77,
+      "rareza": "inicial",
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Aletico Paniagua ficha a Venusaur por €7,7M."
+    },
     {
       "id": "f-1-realunionislasnaranja-poliwrathagualuchamedia99-367mtentacruelsaledelclub",
       "tipo": "alta",
