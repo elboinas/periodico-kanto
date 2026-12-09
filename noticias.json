@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T18:53:19.149Z",
+  "actualizado": "2026-12-09T18:53:29.016Z",
   "noticias": [
+    {
+      "id": "nk-20261209-sggjr1",
+      "fecha": "2026-12-09T18:53:01.353Z",
+      "jornada": 2,
+      "seccion": "cronicas",
+      "titular": "Noche para olvidar: derrota por 0-5",
+      "subtitulo": "Toca levantarse: la próxima jornada no espera a nadie.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 0-5 que resume a la perfección lo vivido sobre el césped ante Club Escarcha. El acta oficial lo recogía así: «Derrota 0-5 contra Club Escarcha en la jornada 2».",
+        "Al equipo le faltó chispa en los metros finales y el rival supo aprovechar cada una de sus ocasiones.",
+        "El Aletico Paniagua suma 1 puntos y ocupa la 12ª plaza. Próxima parada: Athletic Arena.",
+        "Toca pasar página y preparar a conciencia la jornada 3."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "hielo",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "0-5",
+      "supertecnica": null,
+      "rival": "Club Escarcha",
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Hielo",
+        "Club Escarcha"
+      ],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Derrota 0-5 contra Club Escarcha en la jornada 2"
+      }
+    },
     {
       "id": "nk-previa-t1-j3",
       "fecha": "2026-12-09T18:53:19.148Z",

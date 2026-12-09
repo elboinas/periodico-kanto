@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T18:53:23.104Z",
+  "actualizado": "2026-12-09T18:53:29.019Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -14,16 +14,17 @@
   "jornada": 3,
   "proximo_rival": "Athletic Arena",
   "ultimo_partido": {
-    "jornada": 1,
-    "rival": "Club Pradera",
-    "marcador": "1-1",
-    "resultado": "E",
+    "jornada": 2,
+    "rival": "Club Escarcha",
+    "marcador": "0-5",
+    "resultado": "D",
     "supertecnica": null
   },
   "racha": {
-    "actual": "E",
+    "actual": "D",
     "n": 1,
     "ultimos": [
+      "D",
       "E"
     ]
   },
@@ -261,6 +262,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 2,
+      "tipo": "resultado",
+      "texto": "Derrota 0-5 contra Club Escarcha en la jornada 2"
+    },
     {
       "jornada": 3,
       "tipo": "previa",
