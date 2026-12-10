@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:26:07.918Z",
+  "actualizado": "2026-12-10T17:45:30.586Z",
   "noticias": [
+    {
+      "id": "nk-20261210-jornada_liga-mn16zj",
+      "fecha": "2026-12-10T17:45:30.586Z",
+      "jornada": 8,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 8",
+        "Juventudes Paleta CF"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Isla Canela Balonpié 1-2 Fucsia CF | Juventudes Paleta CF 3-0 Atlético Ciudad Verde | SS Carmín 1-0 Casinos Azulona CF | Azafrán FC 1-1 Inter Orquídea | Ciudad Plateada CF 2-1 Athletic Arena | Unión Celeste 1-0 Club Escarcha | Real Unión Islas Naranja 2-1 Club Pradera"
+      },
+      "titular": "Jornada 8: el Juventudes Paleta CF arrolla al Atlético Ciudad Verde (3-0)",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 22 puntos; el Isla Canela Balonpié cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 8: Isla Canela Balonpié 1-2 Fucsia CF; Juventudes Paleta CF 3-0 Atlético Ciudad Verde; SS Carmín 1-0 Casinos Azulona CF; Azafrán FC 1-1 Inter Orquídea; Ciudad Plateada CF 2-1 Athletic Arena; Unión Celeste 1-0 Club Escarcha; Real Unión Islas Naranja 2-1 Club Pradera.",
+        "El golpe de la jornada lo dio el Juventudes Paleta CF, que no dejó opción al Atlético Ciudad Verde. Hubo 1 empate en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Real Unión Islas Naranja suma 22 puntos (7V 1E 0D, +19 de diferencia de goles). Abajo, el Isla Canela Balonpié es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
     {
       "id": "nk-20261210-1tgucjh",
       "fecha": "2026-12-10T17:25:55.775Z",
