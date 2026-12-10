@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T13:06:53.661Z",
+  "actualizado": "2026-12-10T13:07:26.583Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1wn7bsj",
+      "fecha": "2026-12-10T13:07:21.746Z",
+      "jornada": 4,
+      "seccion": "cronicas",
+      "titular": "Noche para olvidar: derrota por 0-5",
+      "subtitulo": "El míster pide calma: «Esto es muy largo».",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 0-5 que resume a la perfección lo vivido sobre el césped. El acta oficial lo recogía así: «note · Capitán Charizard te envía el informe del partido (0-5)».",
+        "Al equipo le faltó chispa en los metros finales y el rival supo aprovechar cada una de sus ocasiones.",
+        "El Aletico Paniagua suma 5 puntos y ocupa la 10ª plaza. Próxima parada: Casinos Azulona CF.",
+        "Toca pasar página y preparar a conciencia la jornada 5."
+      ],
+      "pokemon_protagonista": "Charizard",
+      "tipo_elemental": "fuego",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "0-5",
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Fuego",
+        "Charizard"
+      ],
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizard te envía el informe del partido (0-5)"
+      }
+    },
     {
       "id": "nk-20261210-vs7cvs",
       "fecha": "2026-12-10T13:06:45.742Z",

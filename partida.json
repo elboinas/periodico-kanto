@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:06:53.663Z",
+  "actualizado": "2026-12-10T13:07:26.586Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -16,19 +16,19 @@
   "ultimo_partido": {
     "jornada": 4,
     "rival": null,
-    "marcador": "1-0",
-    "resultado": "V",
+    "marcador": "0-5",
+    "resultado": "D",
     "supertecnica": null
   },
   "racha": {
-    "actual": "V",
+    "actual": "D",
     "n": 1,
     "ultimos": [
+      "D",
       "V",
       "E",
       "E",
-      "D",
-      "E"
+      "D"
     ]
   },
   "clasificacion": {
@@ -311,6 +311,11 @@
   "historial": [
     {
       "jornada": 4,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizard te envía el informe del partido (0-5)"
+    },
+    {
+      "jornada": 4,
       "tipo": "gol_supertecnica",
       "texto": "note · Alakazam te escribe tras su gol"
     },
@@ -378,11 +383,6 @@
       "jornada": 3,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Magmar!"
-    },
-    {
-      "jornada": 3,
-      "tipo": "resultado",
-      "texto": "note · Capitán Charizard te envía el informe del partido (1-1)"
     }
   ],
   "liga": {
