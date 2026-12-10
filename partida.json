@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:23:59.155Z",
+  "actualizado": "2026-12-10T17:26:00.514Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -10,7 +10,7 @@
     "nombre": "Aletico Paniagua",
     "nombre_auto": false,
     "nombre_fijo": "Aletico Paniagua",
-    "nombre_juego": "aletico paniagua"
+    "nombre_juego": "atletico paniagua"
   },
   "temporada": 1,
   "jornada": 8,
@@ -292,17 +292,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Golem",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Golem",
-      "posicion": "LD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Ninetales",
       "estado": "ok",
       "media": 67,
@@ -326,7 +315,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 11.022,
+    "dinero": 11.322,
     "sobres": 0
   },
   "tramas": [
@@ -344,6 +333,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 7,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @jiggly_canta_goles: «¿Vender a Golem? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
+    },
     {
       "jornada": 7,
       "tipo": "evolucion",
@@ -413,11 +407,6 @@
       "jornada": 6,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Venusaur"
-    },
-    {
-      "jornada": 6,
-      "tipo": "mercado",
-      "texto": "Alerta de mercado: Gyarados"
     }
   ],
   "liga": {
