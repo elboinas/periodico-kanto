@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:22:15.043Z",
+  "actualizado": "2026-12-10T17:22:19.734Z",
   "noticias": [
+    {
+      "id": "nk-20261210-hkzfgv",
+      "fecha": "2026-12-10T17:21:47.752Z",
+      "jornada": 7,
+      "seccion": "rumores",
+      "titular": "Lo que se cuece en el club: note · Capitán Charizar, mejor jugador del partido",
+      "subtitulo": "Una novedad que no ha pasado desapercibida en el vestuario.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «note · Capitán Charizar, mejor jugador del partido».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizar, mejor jugador del partido"
+      }
+    },
     {
       "id": "nk-20261210-tixrcr",
       "fecha": "2026-12-10T17:21:47.749Z",

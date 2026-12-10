@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:22:15.047Z",
+  "actualizado": "2026-12-10T17:22:19.737Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -335,6 +335,11 @@
   "historial": [
     {
       "jornada": 7,
+      "tipo": "otro",
+      "texto": "note · Capitán Charizar, mejor jugador del partido"
+    },
+    {
+      "jornada": 7,
       "tipo": "resultado",
       "texto": "note · Capitán Charizar te envía el informe del partido (2-2)"
     },
@@ -402,11 +407,6 @@
       "jornada": 5,
       "tipo": "resultado",
       "texto": "Victoria 3-2 contra Casinos Azulona CF en la jornada 5"
-    },
-    {
-      "jornada": 5,
-      "tipo": "otro",
-      "texto": "note · Capitán Charizard, mejor jugador del partido"
     }
   ],
   "liga": {
