@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:05:24.467Z",
+  "actualizado": "2026-12-10T18:05:28.010Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1bfc5lb",
+      "fecha": "2026-12-10T18:04:39.742Z",
+      "jornada": 9,
+      "seccion": "cronicas",
+      "titular": "El 2-0, en números",
+      "subtitulo": "Todo lo que hay que saber, de un vistazo.",
+      "cuerpo": [
+        "▸ Resultado: 2-0.",
+        "▸ Jornada: 9.",
+        "▸ Clasificación: 6º con 15 puntos.",
+        "▸ Próximo rival: Juventudes Paleta CF.",
+        "Con estos tres puntos, el equipo afronta la jornada 10 con la moral por las nubes."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "2-0",
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Normal"
+      ],
+      "formato": "datos",
+      "antetitulo": "En datos",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizar te envía el informe del partido (2-0)"
+      }
+    },
     {
       "id": "nk-20261210-1r8cljz",
       "fecha": "2026-12-10T18:04:57.739Z",

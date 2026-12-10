@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:05:24.469Z",
+  "actualizado": "2026-12-10T18:05:28.012Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -18,18 +18,18 @@
   "ultimo_partido": {
     "jornada": 9,
     "rival": null,
-    "marcador": "4-0",
+    "marcador": "2-0",
     "resultado": "V",
     "supertecnica": null
   },
   "racha": {
     "actual": "V",
-    "n": 2,
+    "n": 3,
     "ultimos": [
       "V",
       "V",
-      "E",
       "V",
+      "E",
       "V"
     ]
   },
@@ -330,9 +330,20 @@
       "texto": "La afición, en pie de guerra con el club",
       "estado": "abierta",
       "origen": "ia"
+    },
+    {
+      "id": "racha-victorias",
+      "texto": "Racha de 3 victorias seguidas",
+      "estado": "abierta",
+      "origen": "auto"
     }
   ],
   "historial": [
+    {
+      "jornada": 9,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizar te envía el informe del partido (2-0)"
+    },
     {
       "jornada": 9,
       "tipo": "resultado",
@@ -402,11 +413,6 @@
       "jornada": 8,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Umbreon_celeste!"
-    },
-    {
-      "jornada": 8,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «La salida de Raticate deja un hueco grande en la plantilla.»"
     }
   ],
   "liga": {
