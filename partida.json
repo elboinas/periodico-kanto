@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:50:24.297Z",
+  "actualizado": "2026-12-10T17:50:41.396Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -149,17 +149,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Raticate",
-      "estado": "ok",
-      "media": 67,
-      "nombre": "Raticate",
-      "posicion": "LD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": true
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Gardevoir_folana",
       "estado": "ok",
       "media": 80,
@@ -215,12 +204,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Squirtle_gavi",
+      "especie": "Alakazam",
       "estado": "ok",
-      "media": 76,
-      "nombre": "Squirtle_gavi",
+      "media": 75,
+      "nombre": "Alakazam",
       "posicion": "DC",
-      "rareza": "común",
+      "rareza": "épico",
       "shiny": false,
       "titular": true
     },
@@ -237,22 +226,22 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Magmar",
+      "especie": "Squirtle_gavi",
       "estado": "ok",
-      "media": 67,
-      "nombre": "Magmar",
-      "posicion": "MC",
+      "media": 76,
+      "nombre": "Squirtle_gavi",
+      "posicion": "DC",
       "rareza": "común",
       "shiny": false,
       "titular": false
     },
     {
       "baja_jornadas": null,
-      "especie": "Arbok",
+      "especie": "Magmar",
       "estado": "ok",
-      "media": 65,
-      "nombre": "Arbok",
-      "posicion": "LD",
+      "media": 67,
+      "nombre": "Magmar",
+      "posicion": "MC",
       "rareza": "común",
       "shiny": false,
       "titular": false
@@ -303,19 +292,19 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Alakazam",
+      "especie": "Absol_lucasetos",
       "estado": "ok",
-      "media": 75,
-      "nombre": "Alakazam",
+      "media": 69,
+      "nombre": "Absol_lucasetos",
       "posicion": "DC",
-      "rareza": "épico",
+      "rareza": "común",
       "shiny": false,
       "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 20.9175,
+    "dinero": 22.4895,
     "sobres": 0
   },
   "tramas": [
@@ -333,6 +322,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «La salida de Raticate deja un hueco grande en la plantilla.»"
+    },
     {
       "jornada": 8,
       "tipo": "aficion",
@@ -402,11 +396,6 @@
       "jornada": 8,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
-    },
-    {
-      "jornada": 8,
-      "tipo": "mercado",
-      "texto": "Golem vendido: +€300K"
     }
   ],
   "liga": {
@@ -1105,44 +1094,6 @@
     }
   },
   "fichajes": [
-    {
-      "id": "f-1-realunionislasnaranja-poliwrathagualuchamedia99-367mtentacruelsaledelclub",
-      "tipo": "alta",
-      "propio": false,
-      "club": "Real Unión Islas Naranja",
-      "jugador": "Poliwrath (Agua/Lucha, media 99)",
-      "especie": "Poliwrath",
-      "precio": "€367M. Tentacruel sale del club",
-      "shiny": false,
-      "posicion": null,
-      "media": null,
-      "rareza": null,
-      "tipos": null,
-      "sale": null,
-      "puja": false,
-      "temporada": 1,
-      "jornada": 2,
-      "texto": "Real Unión Islas Naranja ficha a Poliwrath (Agua/Lucha, media 99) por €367M. Tentacruel sale del club."
-    },
-    {
-      "id": "f-1-azafranfc-sandslashtierramedia77-67mdodriosaledelclub",
-      "tipo": "alta",
-      "propio": false,
-      "club": "Azafrán FC",
-      "jugador": "Sandslash (Tierra, media 77)",
-      "especie": "Sandslash",
-      "precio": "€6,7M. Dodrio sale del club",
-      "shiny": false,
-      "posicion": null,
-      "media": null,
-      "rareza": null,
-      "tipos": null,
-      "sale": null,
-      "puja": false,
-      "temporada": 1,
-      "jornada": 2,
-      "texto": "Azafrán FC ficha a Sandslash (Tierra, media 77) por €6,7M. Dodrio sale del club."
-    },
     {
       "id": "f-1-islacanelabalonpie-mrmimepsiquicohadamedia63-520kchanseysaledelclub",
       "tipo": "alta",
