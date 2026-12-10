@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:46:14.455Z",
+  "actualizado": "2026-12-10T17:46:22.185Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -322,28 +322,6 @@
       "rareza": "inicial",
       "shiny": false,
       "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Tangela",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Tangela",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Magneton",
-      "estado": "ok",
-      "media": 66,
-      "nombre": "Magneton",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
     }
   ],
   "enfermeria": [],
@@ -366,6 +344,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Blastoise!"
+    },
     {
       "jornada": 8,
       "tipo": "fichaje",
@@ -435,11 +418,6 @@
       "jornada": 7,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Charizard!"
-    },
-    {
-      "jornada": 8,
-      "tipo": "previa",
-      "texto": "Previa de la jornada 8 (temporada 1): Deportivo Lavanda"
     }
   ],
   "liga": {
