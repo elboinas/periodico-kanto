@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:22:25.204Z",
+  "actualizado": "2026-12-10T17:22:29.241Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -311,12 +311,34 @@
       "rareza": "común",
       "shiny": true,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Venusaur",
+      "estado": "ok",
+      "media": 80,
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Charizard",
+      "estado": "ok",
+      "media": 75,
+      "nombre": "Charizard",
+      "posicion": "DC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
     "dinero": 8.25,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -333,6 +355,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 7,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Charizard!"
+    },
     {
       "jornada": 8,
       "tipo": "previa",
@@ -402,11 +429,6 @@
       "jornada": 5,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Charizard!"
-    },
-    {
-      "jornada": 5,
-      "tipo": "sobre",
-      "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
     }
   ],
   "liga": {
