@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:05:05.631Z",
+  "actualizado": "2026-12-10T17:05:09.589Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -325,6 +325,11 @@
     {
       "jornada": 6,
       "tipo": "mercado",
+      "texto": "Alerta de mercado: Fearow"
+    },
+    {
+      "jornada": 6,
+      "tipo": "mercado",
       "texto": "Alerta de mercado: Venusaur"
     },
     {
@@ -391,11 +396,6 @@
       "jornada": 4,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Vileplume… ¿ahora qué hago con ella?»"
-    },
-    {
-      "jornada": 4,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @diglett_bajo_el_cesped: «Vendido Dugtrio. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
     }
   ],
   "liga": {

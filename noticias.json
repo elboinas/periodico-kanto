@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:05:01.041Z",
+  "actualizado": "2026-12-10T17:05:09.586Z",
   "noticias": [
+    {
+      "id": "nk-20261210-jrab1u",
+      "fecha": "2026-12-10T17:04:45.807Z",
+      "jornada": 6,
+      "seccion": "rumores",
+      "titular": "Mercado: Fearow",
+      "subtitulo": "Breve desde la redacción.",
+      "cuerpo": [
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Ampliaremos."
+      ],
+      "pokemon_protagonista": "Fearow",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal",
+        "Fearow"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Alerta de mercado: Fearow"
+      }
+    },
     {
       "id": "nk-20261210-w0ny6u",
       "fecha": "2026-12-10T17:04:45.792Z",
