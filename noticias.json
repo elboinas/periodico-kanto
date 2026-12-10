@@ -1,7 +1,44 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:05:12.252Z",
+  "actualizado": "2026-12-10T18:05:15.799Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j10",
+      "fecha": "2026-12-10T18:05:15.798Z",
+      "jornada": 10,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "pokemon_protagonista": "FRIGOADRI",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Juventudes Paleta CF",
+      "etiquetas": [
+        "Previa",
+        "Jornada 10",
+        "Juventudes Paleta CF",
+        "FRIGOADRI",
+        "Venusaur"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 10 (temporada 1): Juventudes Paleta CF"
+      },
+      "titular": "Previa J10: el Aletico Paniagua se mide a un Juventudes Paleta CF que parte como favorito",
+      "subtitulo": "A domicilio y con FRIGOADRI y Venusaur como estandartes, ante un rival de media 85 y tipo Normal.",
+      "cuerpo": [
+        "Llega la jornada 10 y el Aletico Paniagua viaja para medirse al Juventudes Paleta CF. Los nuestros son 6º con 15 puntos, y el rival, 4º con 19.",
+        "El Juventudes Paleta CF es un bloque de tipo Normal que forma con un 3-5-2 y una media de 85, 10 puntos por encima de nuestro once titular (75).",
+        "La responsabilidad recae sobre FRIGOADRI (DFC, 90) y Venusaur (DFC, 80). La enfermería está vacía: el míster tiene a todos disponibles.",
+        "La afición espera señales. El partido puede inclinar la balanza hacia un lado u otro.",
+        "En el resto de la jornada destacan el SS Carmín – Isla Canela Balonpié y el Azafrán FC – Deportivo Lavanda."
+      ],
+      "formato": "cronica",
+      "antetitulo": "Previa",
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261210-49fhvv",
       "fecha": "2026-12-10T18:04:37.779Z",
