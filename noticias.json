@@ -1,7 +1,105 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:51:29.293Z",
+  "actualizado": "2026-12-10T18:04:45.693Z",
   "noticias": [
+    {
+      "id": "nk-20261210-qfx7rd",
+      "fecha": "2026-12-10T18:04:37.749Z",
+      "jornada": 9,
+      "seccion": "mercado",
+      "titular": "Se abre el sobre y nuevas caras para la plantilla",
+      "subtitulo": "La opinión de nuestro columnista desde el palco de prensa.",
+      "cuerpo": [
+        "Confieso que los sobres me generan la misma ansiedad que un penalti en el minuto 90.",
+        "Las nuevas incorporaciones amplían el fondo de armario del equipo.",
+        "La novedad se suma a un vestuario en el que ya brillan FRIGOADRI, Venusaur y SERENA.",
+        "Esta columna estará vigilante."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "sobre",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Columna · Desde el córner",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
+      }
+    },
+    {
+      "id": "nk-20261210-jornada_liga-198pbs7",
+      "fecha": "2026-12-10T18:04:45.692Z",
+      "jornada": 9,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 9",
+        "Azafrán FC"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Deportivo Lavanda 0-1 Juventudes Paleta CF | Fucsia CF 1-3 SS Carmín | Atlético Ciudad Verde 1-4 Azafrán FC | Casinos Azulona CF 2-1 Ciudad Plateada CF | Inter Orquídea 2-3 Unión Celeste | Athletic Arena 0-3 Real Unión Islas Naranja | Club Escarcha 2-2 Club Pradera"
+      },
+      "titular": "Jornada 9: el Azafrán FC arrolla al Atlético Ciudad Verde (4-1)",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 25 puntos; el Isla Canela Balonpié cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 9: Deportivo Lavanda 0-1 Juventudes Paleta CF; Fucsia CF 1-3 SS Carmín; Atlético Ciudad Verde 1-4 Azafrán FC; Casinos Azulona CF 2-1 Ciudad Plateada CF; Inter Orquídea 2-3 Unión Celeste; Athletic Arena 0-3 Real Unión Islas Naranja; Club Escarcha 2-2 Club Pradera.",
+        "El golpe de la jornada lo dio el Azafrán FC, que no dejó opción al Atlético Ciudad Verde. Hubo 1 empate en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Real Unión Islas Naranja suma 25 puntos (8V 1E 0D, +22 de diferencia de goles). Abajo, el Isla Canela Balonpié es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261210-mercado_liga-1fg069y",
+      "fecha": "2026-12-10T18:04:45.693Z",
+      "jornada": 10,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Hitmonchan",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Fucsia CF",
+        "Atlético Ciudad Verde"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Fucsia CF ficha a Hitmonchan (Lucha, media 74) por €3,9M. Tentacruel sale del club. | Atlético Ciudad Verde ficha a Rapidash (Fuego, media 67) por €1,1M. Beedrill sale del club."
+      },
+      "formato": "datos",
+      "antetitulo": "En datos",
+      "titular": "Los rivales se arman: el Fucsia CF y el Atlético Ciudad Verde fichan",
+      "subtitulo": "La operación más cara: Hitmonchan (Lucha, media 74) al Fucsia CF por €3,9M. Tentacruel sale del club.",
+      "cuerpo": [
+        "▸ Fucsia CF: Hitmonchan (Lucha, media 74) — €3,9M. Tentacruel sale del club.",
+        "▸ Atlético Ciudad Verde: Rapidash (Fuego, media 67) — €1,1M. Beedrill sale del club.",
+        "Cada refuerzo rival es un partido más difícil en el calendario."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261210-hp1ga8",
       "fecha": "2026-12-10T17:50:55.750Z",
