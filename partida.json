@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:04:50.917Z",
+  "actualizado": "2026-12-10T17:04:56.511Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -324,6 +324,11 @@
   "historial": [
     {
       "jornada": 6,
+      "tipo": "mercado",
+      "texto": "Alerta de mercado: Gyarados"
+    },
+    {
+      "jornada": 6,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
     },
@@ -391,11 +396,6 @@
       "jornada": 4,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Raichu!"
-    },
-    {
-      "jornada": 4,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Vileplume!"
     }
   ],
   "liga": {
