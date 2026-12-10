@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:22:05.635Z",
+  "actualizado": "2026-12-10T17:22:10.027Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -335,6 +335,11 @@
   "historial": [
     {
       "jornada": 7,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Ditto (variocolor)!"
+    },
+    {
+      "jornada": 7,
       "tipo": "aficion",
       "texto": "5 mensaje(s) nuevo(s) de la afición: @venonat_ojos_al_balon: «Shippeo fuertemente a Alakazam y Exeggutor 💕» · @vulpix_6colas: «Mi abuela todavía habla del 3-2 a Casinos Azulona CF en la frutería.» · "
     },
@@ -402,11 +407,6 @@
       "jornada": 5,
       "tipo": "aficion",
       "texto": "6 mensaje(s) nuevo(s) de la afición: @oddish_curva_sur: «8º. Ni fu ni fa, pero vamos por buen camino.» · @zorua_misterioso: «Odiar es fácil. Volver a llenar un estadio que estaba en ruinas, no tanto.»"
-    },
-    {
-      "jornada": 5,
-      "tipo": "mercado",
-      "texto": "arc · clause · Los clausulazos"
     }
   ],
   "liga": {
