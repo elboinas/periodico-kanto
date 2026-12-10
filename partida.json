@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:49:35.434Z",
+  "actualizado": "2026-12-10T17:49:39.750Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -314,10 +314,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Gardevoir_folana",
+      "especie": "Magneton",
       "estado": "ok",
-      "media": 80,
-      "nombre": "Folana",
+      "media": 66,
+      "nombre": "Magneton",
       "posicion": "MC",
       "rareza": "común",
       "shiny": false,
@@ -326,7 +326,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 20.2335,
+    "dinero": 19.5915,
     "sobres": 0
   },
   "tramas": [
