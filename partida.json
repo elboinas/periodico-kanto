@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:05:20.333Z",
+  "actualizado": "2026-12-10T13:05:26.929Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -286,6 +286,17 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Dugtrio",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Dugtrio",
+      "posicion": "DC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
@@ -308,6 +319,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Dugtrio!"
+    },
     {
       "jornada": 4,
       "tipo": "fichaje",
@@ -377,11 +393,6 @@
       "jornada": 3,
       "tipo": "resultado",
       "texto": "Empate 1-1 contra Athletic Arena en la jornada 3"
-    },
-    {
-      "jornada": 3,
-      "tipo": "otro",
-      "texto": "arc · love"
     }
   ],
   "liga": {
