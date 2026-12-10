@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:22:51.066Z",
+  "actualizado": "2026-12-10T17:23:29.676Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1tuf4i0",
+      "fecha": "2026-12-10T17:23:25.733Z",
+      "jornada": 7,
+      "seccion": "portada",
+      "titular": "¡Evolución histórica! Blastoise ya es Ditto",
+      "subtitulo": "El club presenta a un jugador renovado, más fuerte y con hambre de títulos.",
+      "cuerpo": [
+        "Hubo luz, hubo brillo y hubo un antes y un después. El aviso oficial lo confirmaba: «Blastoise ha evolucionado a Ditto».",
+        "La evolución de Blastoise en Ditto supone un salto cualitativo para el equipo, que aportará el carácter del tipo Normal a la plantilla.",
+        "Ditto se suma a un vestuario en el que ya brillan Venusaur, Arcanine y Blastoise.",
+        "En la ciudad deportiva ya se trabaja para sacar el máximo partido a la nueva versión del jugador."
+      ],
+      "pokemon_protagonista": "Ditto",
+      "tipo_elemental": "normal",
+      "urgencia": "alta",
+      "tipo_evento": "evolucion",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Normal",
+        "Ditto"
+      ],
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Blastoise ha evolucionado a Ditto"
+      }
+    },
     {
       "id": "nk-20261210-15hw3mx",
       "fecha": "2026-12-10T17:22:39.736Z",

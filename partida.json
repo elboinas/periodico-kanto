@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:22:51.069Z",
+  "actualizado": "2026-12-10T17:23:29.678Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -127,10 +127,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Blastoise",
+      "especie": "Ditto",
       "estado": "ok",
       "media": 77,
-      "nombre": "Blastoise",
+      "nombre": "Ditto",
       "posicion": "DFC",
       "rareza": "inicial",
       "shiny": false,
@@ -149,10 +149,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Arbok",
+      "especie": "Raticate",
       "estado": "ok",
-      "media": 65,
-      "nombre": "Arbok",
+      "media": 67,
+      "nombre": "Raticate",
       "posicion": "LD",
       "rareza": "común",
       "shiny": false,
@@ -182,12 +182,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Blastoise",
+      "especie": "Ditto",
       "estado": "ok",
       "media": 66,
-      "nombre": "Blastoise",
-      "posicion": "DFC",
-      "rareza": "inicial",
+      "nombre": "Ditto",
+      "posicion": "LIB",
+      "rareza": "común",
       "shiny": true,
       "titular": true
     },
@@ -325,10 +325,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Raticate",
+      "especie": "Arbok",
       "estado": "ok",
-      "media": 67,
-      "nombre": "Raticate",
+      "media": 65,
+      "nombre": "Arbok",
       "posicion": "LD",
       "rareza": "común",
       "shiny": false,
@@ -355,6 +355,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 7,
+      "tipo": "evolucion",
+      "texto": "Blastoise ha evolucionado a Ditto"
+    },
     {
       "jornada": 7,
       "tipo": "evolucion",
@@ -424,11 +429,6 @@
       "jornada": 6,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
-    },
-    {
-      "jornada": 5,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Si se ha vendido a Charizard será por algo. Confío en el míster.»"
     }
   ],
   "liga": {
