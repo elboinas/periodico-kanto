@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:05:19.956Z",
+  "actualizado": "2026-12-10T18:05:24.469Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -16,7 +16,7 @@
   "jornada": 10,
   "proximo_rival": "Juventudes Paleta CF",
   "ultimo_partido": {
-    "jornada": 8,
+    "jornada": 9,
     "rival": null,
     "marcador": "4-0",
     "resultado": "V",
@@ -24,13 +24,13 @@
   },
   "racha": {
     "actual": "V",
-    "n": 1,
+    "n": 2,
     "ultimos": [
+      "V",
       "V",
       "E",
       "V",
-      "V",
-      "E"
+      "V"
     ]
   },
   "clasificacion": {
@@ -335,6 +335,11 @@
   "historial": [
     {
       "jornada": 9,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizar te envía el informe del partido (4-0)"
+    },
+    {
+      "jornada": 9,
       "tipo": "aficion",
       "texto": "6 mensaje(s) nuevo(s) de la afición: @zorua_misterioso: «Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas.» · @caterpie_dice_la_verdad: «El rival jugaba con los ojos cerrados."
     },
@@ -402,11 +407,6 @@
       "jornada": 8,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «La salida de Raticate deja un hueco grande en la plantilla.»"
-    },
-    {
-      "jornada": 8,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Onix… ¿ahora qué hago con ella?»"
     }
   ],
   "liga": {

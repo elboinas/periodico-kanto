@@ -1,7 +1,40 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:05:15.799Z",
+  "actualizado": "2026-12-10T18:05:24.467Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1r8cljz",
+      "fecha": "2026-12-10T18:04:57.739Z",
+      "jornada": 9,
+      "seccion": "portada",
+      "titular": "Rodillo imparable: 4-0",
+      "subtitulo": "Lo que piensa la tribuna de prensa, sin anestesia.",
+      "cuerpo": [
+        "Llevo años en esta tribuna y pocas veces he escrito una columna tan fácil.",
+        "El equipo mostró oficio, orden y colmillo en los momentos decisivos.",
+        "El Aletico Paniagua suma 15 puntos y ocupa la 6ª plaza. Próxima parada: Juventudes Paleta CF.",
+        "Guarden este partido. Dentro de unos meses querrán recordarlo."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "alta",
+      "tipo_evento": "resultado",
+      "marcador": "4-0",
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Normal"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Opinión · Tribuna de prensa",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizar te envía el informe del partido (4-0)"
+      }
+    },
     {
       "id": "nk-previa-t1-j10",
       "fecha": "2026-12-10T18:05:15.798Z",
