@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:05:43.838Z",
+  "actualizado": "2026-12-10T18:09:11.332Z",
   "noticias": [
+    {
+      "id": "nk-20261210-3eppqy",
+      "fecha": "2026-12-10T18:09:05.759Z",
+      "jornada": 9,
+      "seccion": "mercado",
+      "titular": "Quién es Venomoth y qué aporta al equipo",
+      "subtitulo": "La afición ya sueña con ver a Venomoth sobre el césped en la próxima jornada.",
+      "cuerpo": [
+        "▸ Nombre: Venomoth.",
+        "▸ Tipo: Bicho.",
+        "Qué aporta. Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Bicho a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Venomoth se suma a un vestuario en el que ya brillan FRIGOADRI, Venusaur y SERENA."
+      ],
+      "pokemon_protagonista": "Venomoth",
+      "tipo_elemental": "bicho",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Bicho",
+        "Venomoth"
+      ],
+      "formato": "perfil",
+      "antetitulo": "Perfil",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Venomoth!"
+      }
+    },
     {
       "id": "nk-20261210-171s5wh",
       "fecha": "2026-12-10T18:04:37.764Z",

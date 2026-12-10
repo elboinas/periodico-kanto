@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:05:43.847Z",
+  "actualizado": "2026-12-10T18:09:11.334Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -311,12 +311,23 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Venomoth",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Venomoth",
+      "posicion": "MCO",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
     "dinero": 24.55,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -339,6 +350,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 9,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Venomoth!"
+    },
     {
       "jornada": 9,
       "tipo": "mercado",
@@ -408,11 +424,6 @@
       "jornada": 8,
       "tipo": "evolucion",
       "texto": "Venusaur ha evolucionado a Ditto"
-    },
-    {
-      "jornada": 8,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «No entiendo la venta de Ninetales. Explicaciones, elptoboinas.»"
     }
   ],
   "liga": {
