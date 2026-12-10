@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:06:05.523Z",
+  "actualizado": "2026-12-10T13:06:34.879Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -14,16 +14,17 @@
   "jornada": 5,
   "proximo_rival": "Casinos Azulona CF",
   "ultimo_partido": {
-    "jornada": 3,
+    "jornada": 4,
     "rival": null,
-    "marcador": "1-1",
-    "resultado": "E",
+    "marcador": "1-0",
+    "resultado": "V",
     "supertecnica": null
   },
   "racha": {
-    "actual": "E",
-    "n": 2,
+    "actual": "V",
+    "n": 1,
     "ultimos": [
+      "V",
       "E",
       "E",
       "D",
@@ -168,10 +169,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Exeggutor",
+      "especie": "Weezing",
       "estado": "ok",
-      "media": 60,
-      "nombre": "Exeggutor",
+      "media": 65,
+      "nombre": "Weezing",
       "posicion": "MCD",
       "rareza": "común",
       "shiny": false,
@@ -267,10 +268,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Weezing",
+      "especie": "Exeggutor",
       "estado": "ok",
-      "media": 65,
-      "nombre": "Weezing",
+      "media": 60,
+      "nombre": "Exeggutor",
       "posicion": "MCD",
       "rareza": "común",
       "shiny": false,
@@ -308,6 +309,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 4,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizard te envía el informe del partido (1-0)"
+    },
     {
       "jornada": 4,
       "tipo": "aficion",
@@ -377,11 +383,6 @@
       "jornada": 3,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Cloyster"
-    },
-    {
-      "jornada": 3,
-      "tipo": "otro",
-      "texto": "thanks"
     }
   ],
   "liga": {

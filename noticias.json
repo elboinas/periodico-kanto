@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T13:05:51.527Z",
+  "actualizado": "2026-12-10T13:06:34.877Z",
   "noticias": [
+    {
+      "id": "nk-20261210-hgj5yj",
+      "fecha": "2026-12-10T13:06:29.745Z",
+      "jornada": 4,
+      "seccion": "cronicas",
+      "titular": "Tres puntos de oro: 1-0",
+      "subtitulo": "El equipo suma de tres y la afición se marcha cantando a casa.",
+      "cuerpo": [
+        "El pitido final dejó el marcador en un 1-0 que resume a la perfección lo vivido sobre el césped. El acta oficial lo recogía así: «note · Capitán Charizard te envía el informe del partido (1-0)».",
+        "Charizard fue el nombre propio de la tarde, omnipresente en ambas áreas.",
+        "El Aletico Paniagua suma 5 puntos y ocupa la 10ª plaza. Próxima parada: Casinos Azulona CF.",
+        "Con estos tres puntos, el equipo afronta la jornada 5 con la moral por las nubes."
+      ],
+      "pokemon_protagonista": "Charizard",
+      "tipo_elemental": "fuego",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "1-0",
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Fuego",
+        "Charizard"
+      ],
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizard te envía el informe del partido (1-0)"
+      }
+    },
     {
       "id": "nk-20261210-aficion-jmjxqo",
       "fecha": "2026-12-10T13:05:51.527Z",
