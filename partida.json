@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:05:34.127Z",
+  "actualizado": "2026-12-10T13:05:39.500Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -344,6 +344,11 @@
     {
       "jornada": 4,
       "tipo": "fichaje",
+      "texto": "¡Has fichado a Raichu!"
+    },
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
       "texto": "¡Has fichado a Vileplume!"
     },
     {
@@ -410,11 +415,6 @@
       "jornada": 3,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Beedrill"
-    },
-    {
-      "jornada": 3,
-      "tipo": "otro",
-      "texto": "arc · zorua"
     }
   ],
   "liga": {
