@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T13:06:34.877Z",
+  "actualizado": "2026-12-10T13:06:53.661Z",
   "noticias": [
+    {
+      "id": "nk-20261210-vs7cvs",
+      "fecha": "2026-12-10T13:06:45.742Z",
+      "jornada": 4,
+      "seccion": "supertecnicas",
+      "titular": "Alakazam desata «la supertécnica» y el estadio se viene abajo",
+      "subtitulo": "El portero rival todavía la está buscando.",
+      "cuerpo": [
+        "Hay jugadas que justifican el precio de la entrada. La de hoy fue una de ellas: «note · Alakazam te escribe tras su gol».",
+        "La ejecución de la supertécnica fue impecable. Desde la tribuna de prensa se escuchó un único grito.",
+        "La jugada ya opta al premio a la Supertécnica de la Jornada que elige esta redacción."
+      ],
+      "pokemon_protagonista": "Alakazam",
+      "tipo_elemental": "psiquico",
+      "urgencia": "media",
+      "tipo_evento": "gol_supertecnica",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Supertécnicas",
+        "Psíquico",
+        "Alakazam"
+      ],
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Alakazam te escribe tras su gol"
+      }
+    },
     {
       "id": "nk-20261210-hgj5yj",
       "fecha": "2026-12-10T13:06:29.745Z",
