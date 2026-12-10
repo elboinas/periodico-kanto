@@ -1,7 +1,40 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:04:54.863Z",
+  "actualizado": "2026-12-10T18:05:02.062Z",
   "noticias": [
+    {
+      "id": "nk-20261210-8e3jau",
+      "fecha": "2026-12-10T18:04:37.769Z",
+      "jornada": 9,
+      "seccion": "rumores",
+      "titular": "Alerta de mercado: Parasect",
+      "subtitulo": "Los ojeadores toman nota y la dirección deportiva estudia sus opciones.",
+      "cuerpo": [
+        "El mercado de PokéSoccer nunca duerme. El último aviso decía así: «Alerta de mercado: Parasect».",
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando de cualquier movimiento en esta sección."
+      ],
+      "pokemon_protagonista": "Parasect",
+      "tipo_elemental": "bicho",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Bicho",
+        "Parasect"
+      ],
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Alerta de mercado: Parasect"
+      }
+    },
     {
       "id": "nk-20261210-75vx6q",
       "fecha": "2026-12-10T18:04:37.761Z",
