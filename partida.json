@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:50:52.594Z",
+  "actualizado": "2026-12-10T17:51:00.035Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -138,13 +138,13 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Venusaur",
+      "especie": "Umbreon_celeste",
       "estado": "ok",
-      "media": 66,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
-      "shiny": true,
+      "media": 80,
+      "nombre": "SERENA",
+      "posicion": "LD",
+      "rareza": "común",
+      "shiny": false,
       "titular": true
     },
     {
@@ -171,13 +171,13 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ninetales",
+      "especie": "Venusaur",
       "estado": "ok",
-      "media": 67,
-      "nombre": "Ninetales",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
+      "media": 66,
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": true,
       "titular": true
     },
     {
@@ -300,22 +300,11 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Umbreon_celeste",
-      "estado": "ok",
-      "media": 80,
-      "nombre": "SERENA",
-      "posicion": "LD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 22.4895,
+    "dinero": 23.4195,
     "sobres": 0
   },
   "tramas": [
@@ -333,6 +322,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «No entiendo la venta de Ninetales. Explicaciones, elptoboinas.»"
+    },
     {
       "jornada": 8,
       "tipo": "fichaje",
@@ -402,11 +396,6 @@
       "jornada": 9,
       "tipo": "previa",
       "texto": "Previa de la jornada 9 (temporada 1): Isla Canela Balonpié"
-    },
-    {
-      "jornada": 8,
-      "tipo": "aficion",
-      "texto": "5 mensaje(s) nuevo(s) de la afición: @zorua_misterioso: «Caterpie, si tanto odias al club, ¿por qué ves todos los partidos? 👀» · @caterpie_dice_la_verdad: «El rival jugaba con los ojos cerrados. 4-0,"
     }
   ],
   "liga": {
@@ -1106,25 +1095,6 @@
   },
   "fichajes": [
     {
-      "id": "f-1-islacanelabalonpie-mrmimepsiquicohadamedia63-520kchanseysaledelclub",
-      "tipo": "alta",
-      "propio": false,
-      "club": "Isla Canela Balonpié",
-      "jugador": "Mr. Mime (Psíquico/Hada, media 63)",
-      "especie": "Mrmime",
-      "precio": "€520K. Chansey sale del club",
-      "shiny": false,
-      "posicion": null,
-      "media": null,
-      "rareza": null,
-      "tipos": null,
-      "sale": null,
-      "puja": false,
-      "temporada": 1,
-      "jornada": 2,
-      "texto": "Isla Canela Balonpié ficha a Mr. Mime (Psíquico/Hada, media 63) por €520K. Chansey sale del club."
-    },
-    {
       "id": "f-1-deportivolavanda-alakazampsiquicomedia67-11mcharizardsaledelclub",
       "tipo": "alta",
       "propio": false,
@@ -1370,6 +1340,25 @@
       "temporada": 1,
       "jornada": 5,
       "texto": "Club Pradera ficha a Marowak (Tierra, media 74) por €3,9M. Farfetch'd sale del club."
+    },
+    {
+      "id": "f-1-deportivolavanda-gengarfantasmavenenomedia67-11malakazamsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Deportivo Lavanda",
+      "jugador": "Gengar (Fantasma/Veneno, media 67)",
+      "especie": "Gengar",
+      "precio": "€1,1M. Alakazam sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 6,
+      "texto": "Deportivo Lavanda ficha a Gengar (Fantasma/Veneno, media 67) por €1,1M. Alakazam sale del club."
     },
     {
       "id": "f-1-islacanelabalonpie-mrmime-520k",

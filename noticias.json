@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:50:52.591Z",
+  "actualizado": "2026-12-10T17:51:00.032Z",
   "noticias": [
+    {
+      "id": "nk-20261210-mercado_liga-57w3lv",
+      "fecha": "2026-12-10T17:51:00.027Z",
+      "jornada": 9,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Gengar",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Deportivo Lavanda"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Deportivo Lavanda ficha a Gengar (Fantasma/Veneno, media 67) por €1,1M. Alakazam sale del club."
+      },
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "titular": "Gengar (Fantasma/Veneno, media 67) cambia de aires: firma por el Deportivo Lavanda",
+      "subtitulo": "Un rival menos dormido en el mercado.",
+      "cuerpo": [
+        "El Deportivo Lavanda ha cerrado la llegada de Gengar (Fantasma/Veneno, media 67), en una operación de €1,1M. Alakazam sale del club.",
+        "Seguiremos informando."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261210-xvdu1e",
       "fecha": "2026-12-10T17:50:41.800Z",
