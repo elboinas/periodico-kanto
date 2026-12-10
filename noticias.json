@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:30:19.574Z",
+  "actualizado": "2026-12-10T18:30:27.428Z",
   "noticias": [
+    {
+      "id": "nk-20261210-stmabi",
+      "fecha": "2026-12-10T18:30:15.739Z",
+      "jornada": 10,
+      "seccion": "mercado",
+      "titular": "Golpe de mercado: Arbok aterriza en el vestuario",
+      "subtitulo": "La opinión de nuestro columnista desde el palco de prensa.",
+      "cuerpo": [
+        "Cada verano llegan nombres. Pocos llegan con el aura de Arbok.",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Veneno a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Arbok se suma a un vestuario en el que ya brillan FRIGOADRI, SERENA y Folana.",
+        "Esta columna estará vigilante."
+      ],
+      "pokemon_protagonista": "Arbok",
+      "tipo_elemental": "veneno",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Veneno",
+        "Arbok"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Columna · Desde el córner",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Arbok!"
+      }
+    },
     {
       "id": "nk-20261210-1itkeph",
       "fecha": "2026-12-10T18:30:13.786Z",
