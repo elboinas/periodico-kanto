@@ -1,7 +1,40 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:51:19.794Z",
+  "actualizado": "2026-12-10T17:51:29.293Z",
   "noticias": [
+    {
+      "id": "nk-20261210-hp1ga8",
+      "fecha": "2026-12-10T17:50:55.750Z",
+      "jornada": 8,
+      "seccion": "portada",
+      "titular": "Última hora: Aggron_frigoadri ficha por el club",
+      "subtitulo": "La noticia, al instante.",
+      "cuerpo": [
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado. La pretemporada exprés empieza esta misma semana.",
+        "Aggron_frigoadri se suma a un vestuario en el que ya brillan Venusaur, SERENA y Folana.",
+        "Habrá más detalles en la próxima edición."
+      ],
+      "pokemon_protagonista": "Aggron_frigoadri",
+      "tipo_elemental": "normal",
+      "urgencia": "alta",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Normal",
+        "Aggron_frigoadri"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Aggron_frigoadri (variocolor)!"
+      }
+    },
     {
       "id": "nk-20261210-1h6wht8",
       "fecha": "2026-12-10T17:51:03.751Z",

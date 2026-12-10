@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:51:19.796Z",
+  "actualizado": "2026-12-10T17:51:29.296Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -138,17 +138,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Aggron_frigoadri",
-      "estado": "ok",
-      "media": 90,
-      "nombre": "FRIGOADRI",
-      "posicion": "DFC",
-      "rareza": "común",
-      "shiny": true,
-      "titular": true
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Umbreon_celeste",
       "estado": "ok",
       "media": 80,
@@ -182,12 +171,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Gardevoir_folana",
+      "especie": "Venusaur",
       "estado": "ok",
       "media": 66,
-      "nombre": "Gardevoir_folana",
-      "posicion": "MC",
-      "rareza": "común",
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
       "shiny": true,
       "titular": true
     },
@@ -311,6 +300,17 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Aggron_frigoadri",
+      "estado": "ok",
+      "media": 90,
+      "nombre": "FRIGOADRI",
+      "posicion": "DFC",
+      "rareza": "común",
+      "shiny": true,
+      "titular": false
     }
   ],
   "enfermeria": [],
@@ -333,6 +333,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Aggron_frigoadri (variocolor)!"
+    },
     {
       "jornada": 8,
       "tipo": "evolucion",
@@ -402,11 +407,6 @@
       "jornada": 8,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Magneton!"
-    },
-    {
-      "jornada": 8,
-      "tipo": "resultado",
-      "texto": "note · Capitán Charizar te envía el informe del partido (4-0)"
     }
   ],
   "liga": {
