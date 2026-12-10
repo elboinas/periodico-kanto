@@ -37,8 +37,8 @@ Si el paso 3 falla (sin saldo, error, `refusal`…), **salta directamente al 5 s
 ## Paso 2 · Contexto
 
 ```
-GET https://elboinas.github.io/periodico-kanto/partida.json
-GET https://elboinas.github.io/periodico-kanto/noticias.json   → quédate con las 5 primeras de "noticias"
+GET https://TU-USUARIO.github.io/TU-REPO/partida.json
+GET https://TU-USUARIO.github.io/TU-REPO/noticias.json   → quédate con las 5 primeras de "noticias"
 ```
 
 Si el webhook trae `partida`, esa instantánea es más reciente que la de Pages: pásale a Claude las dos.
@@ -82,7 +82,7 @@ content-type: application/json
 ## Paso 5 · Publicar en GitHub
 
 ```
-POST https://api.github.com/repos/elboinas/periodico-kanto/dispatches
+POST https://api.github.com/repos/TU-USUARIO/TU-REPO/dispatches
 Authorization: Bearer <TOKEN_FINE_GRAINED>     ← secreto de Artifex (Contents: read & write)
 Accept: application/vnd.github+json
 X-GitHub-Api-Version: 2022-11-28

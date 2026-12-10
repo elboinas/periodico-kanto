@@ -15,7 +15,7 @@ Va todo unificado en `partida.json`, sin un `tabla.json`, un `fichajes.json` ni 
 
 ```jsonc
 {
-  "club": { "nombre": "Atlético Paniagua", "nombre_fijo": "Atlético Paniagua", "manager": "elptoboinas", "formacion": "4-3-3" },
+  "club": { "nombre": "Aletico Paniagua", "nombre_fijo": "Aletico Paniagua", "manager": "elptoboinas", "formacion": "4-3-3" },
   "temporada": 1, "jornada": 2, "proximo_rival": "Real Unión Islas Naranja",
 
   "liga": {
@@ -23,20 +23,20 @@ Va todo unificado en `partida.json`, sin un `tabla.json`, un `fichajes.json` ni 
     "tabla": [
       { "pos": 1, "equipo": "Real Unión Islas Naranja", "yo": false, "pj": 1, "pg": 1, "pe": 0, "pp": 0,
         "gf": 4, "gc": 0, "dg": 4, "pts": 3, "forma": ["V"] },
-      { "pos": 4, "equipo": "Atlético Paniagua", "yo": true, "pj": 1, "pg": 1, "pe": 0, "pp": 0,
+      { "pos": 4, "equipo": "Aletico Paniagua", "yo": true, "pj": 1, "pg": 1, "pe": 0, "pp": 0,
         "gf": 2, "gc": 1, "dg": 1, "pts": 3, "forma": ["V"] }
       // … los 16 equipos
     ],
     "equipos":    [ { "nombre": "Unión Celeste", "media": 99, "tipos": ["Agua"], "color": "#1e3a8a", "formacion": "4-3-3", "elite": true } ],
     "resultados": { "jornada": 1, "partidos": [
-      { "local": "Atlético Paniagua", "visitante": "Club Pradera", "goles_local": 2, "goles_visitante": 1 },
+      { "local": "Aletico Paniagua", "visitante": "Club Pradera", "goles_local": 2, "goles_visitante": 1 },
       { "local": "Real Unión Islas Naranja", "visitante": "Club Escarcha", "goles_local": 4, "goles_visitante": 0 }
     ] },
-    "siguiente":  { "jornada": 2, "partidos": [ ["Real Unión Islas Naranja", "Atlético Paniagua"] ] }
+    "siguiente":  { "jornada": 2, "partidos": [ ["Real Unión Islas Naranja", "Aletico Paniagua"] ] }
   },
 
   "fichajes": [
-    { "id": "f-1-…", "tipo": "alta", "propio": true,  "club": "Atlético Paniagua", "jugador": "Primeape",
+    { "id": "f-1-…", "tipo": "alta", "propio": true,  "club": "Aletico Paniagua", "jugador": "Primeape",
       "posicion": "DFC", "media": 68, "rareza": "común", "precio": "€1,5M", "temporada": 1, "jornada": 1 },
     { "id": "f-1-…", "tipo": "alta", "propio": false, "club": "Club Escarcha", "jugador": "Weezing",
       "precio": "€2,1M", "temporada": 1, "jornada": 2 }
@@ -72,9 +72,9 @@ Todos tienen la misma forma: `{ "clave", "evento", "partida" }`. Aquí `partida`
 ### a) Partido
 ```json
 { "clave": "kanto-2026",
-  "evento": { "tipo": "resultado", "texto_crudo": "Victoria 2-1 contra Club Pradera en la jornada 1. El Atlético Paniagua queda 4º con 3 puntos",
+  "evento": { "tipo": "resultado", "texto_crudo": "Victoria 2-1 contra Club Pradera en la jornada 1. El Aletico Paniagua queda 4º con 3 puntos",
               "jornada": 1, "datos": { "marcador": "2-1", "rival": "Club Pradera" }, "via": "bookmarklet", "capturado": "2026-12-10T18:02:00Z" },
-  "partida": { "jornada": 2, "liga": { "tabla": ["…"], "jugada": { "jornada": 1, "partidos": [["Atlético Paniagua","Club Pradera"], "…"] } }, "…": "…" } }
+  "partida": { "jornada": 2, "liga": { "tabla": ["…"], "jugada": { "jornada": 1, "partidos": [["Aletico Paniagua","Club Pradera"], "…"] } }, "…": "…" } }
 ```
 Publica la **crónica** de nuestro partido. Como `liga.jugada` es nueva, publica también **«La Liga»** con los resultados de los otros 7 partidos, y la tabla de la web se actualiza.
 
@@ -129,5 +129,5 @@ En GitHub: **Actions → Publicar aviso de PokéSoccer → Run workflow**, con u
 
 ```powershell
 $cuerpo = Get-Content .\evento.json -Raw
-Invoke-RestMethod -Method Post -Uri https://api.github.com/repos/elboinas/periodico-kanto/dispatches -Headers @{ Authorization = "Bearer $env:GITHUB_TOKEN"; Accept = "application/vnd.github+json" } -Body $cuerpo
+Invoke-RestMethod -Method Post -Uri https://api.github.com/repos/TU-USUARIO/TU-REPO/dispatches -Headers @{ Authorization = "Bearer $env:GITHUB_TOKEN"; Accept = "application/vnd.github+json" } -Body $cuerpo
 ```
