@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T16:48:25.654Z",
+  "actualizado": "2026-12-10T16:53:14.181Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -292,17 +292,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Primeape",
-      "estado": "ok",
-      "media": 68,
-      "nombre": "Primeape",
-      "posicion": "DFC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Golem",
       "estado": "ok",
       "media": 60,
@@ -315,7 +304,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 10.286,
+    "dinero": 11.06,
     "sobres": 0
   },
   "tramas": [
