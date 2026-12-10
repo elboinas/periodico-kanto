@@ -57,6 +57,15 @@ if (Array.isArray(noticias)) noticias = { periodico: 'El Periódico de Kanto', a
 if (!Array.isArray(noticias.noticias)) noticias.noticias = [];
 var partida = leer(F_PARTIDA, Partida.vacia());
 
+// Copia nueva de la plantilla: partida.json todavía es la de otra persona → se empieza de cero
+var REPO = process.env.GITHUB_REPOSITORY || '';
+if (REPO && partida.repo && String(partida.repo).toLowerCase() !== REPO.toLowerCase()) {
+  console.log('Copia nueva de la plantilla (' + partida.repo + ' → ' + REPO + '): empiezo un periódico vacío.');
+  partida = Partida.vacia();
+  noticias = { periodico: 'El Periódico de Kanto', actualizado: null, noticias: [] };
+}
+if (REPO) partida.repo = REPO;
+
 // Si llega la primera instantánea real, fuera las noticias de ejemplo
 var eraEjemplo = partida.ejemplo === true;
 
@@ -65,6 +74,8 @@ var eraEjemplo = partida.ejemplo === true;
 var previa = Partida.actualizar(JSON.parse(JSON.stringify(partida)), { partida: carga.partida });
 var nov = Partida.novedades(partida, previa);
 var ctx = Partida.contexto(previa);
+// Géneros de las últimas piezas, para no repetir formato (crónica, opinión, claves…)
+var recientes = noticias.noticias.slice(0, 4).map(function (n) { return n.formato || 'cronica'; });
 var jornadaDefecto = previa.jornada || noticias.noticias.reduce(function (m, n) { return Math.max(m, +n.jornada || 0); }, 0) || 1;
 
 /* 4) Noticia principal (la del evento) ---------------------------------- */
@@ -88,7 +99,7 @@ if (evento.tipo !== 'sync') {
     nov.mensajes = []; // ya cubiertos
   }
   if (!base) base = Redactor.redactar(evento.tipo === 'aficion' ? Object.assign({}, evento, { tipo: 'otro' }) : evento,
-    { jornadaPorDefecto: jornadaDefecto, partida: ctx });
+    { jornadaPorDefecto: jornadaDefecto, partida: ctx, recientes: recientes });
   base.fuente = Object.assign({}, base.fuente, { via: evento.via || base.fuente.via, texto_crudo: evento.texto_crudo });
   noticia = ia.ok
     // La IA manda en el texto; id, fecha y fuente los pone el sistema
@@ -111,9 +122,9 @@ var rivales = nov.fichajes.filter(function (f) { return !f.propio; });
 if (rivales.length && !cubre('mercado')) extras.push(Cronista.mercadoLiga(rivales, previa));
 if (nov.mensajes.length && !cubre('grada')) extras.push(Cronista.grada(nov.mensajes, previa));
 // Fichajes propios que no llegaron como evento (p. ej. con "Sincronizar")
-if (evento.tipo !== 'fichaje') nov.fichajes.filter(function (f) { return f.propio; }).slice(0, 2).forEach(function (f) {
+if (evento.tipo !== 'fichaje') nov.fichajes.filter(function (f) { return f.propio && f.tipo !== 'baja'; }).slice(0, 2).forEach(function (f) {
   extras.push(Redactor.redactar({ texto_crudo: '¡Has fichado a ' + f.jugador + (f.precio ? ' por ' + f.precio : '') + '!', tipo: 'fichaje', capturado: evento.capturado, jornada: f.jornada },
-    { jornadaPorDefecto: jornadaDefecto, partida: ctx }));
+    { jornadaPorDefecto: jornadaDefecto, partida: ctx, recientes: recientes }));
 });
 
 /* 6) Publicar ------------------------------------------------------------ */
