@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:05:02.062Z",
+  "actualizado": "2026-12-10T18:05:07.595Z",
   "noticias": [
+    {
+      "id": "nk-20261210-ubd04z",
+      "fecha": "2026-12-10T18:04:37.771Z",
+      "jornada": 9,
+      "seccion": "rumores",
+      "titular": "Mercado: Magneton",
+      "subtitulo": "La noticia, al instante.",
+      "cuerpo": [
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Habrá más detalles en la próxima edición."
+      ],
+      "pokemon_protagonista": "Magneton",
+      "tipo_elemental": "electrico",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Eléctrico",
+        "Magneton"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Alerta de mercado: Magneton"
+      }
+    },
     {
       "id": "nk-20261210-8e3jau",
       "fecha": "2026-12-10T18:04:37.769Z",
