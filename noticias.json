@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:46:05.230Z",
+  "actualizado": "2026-12-10T17:46:14.452Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1y51t5r",
+      "fecha": "2026-12-10T17:45:53.859Z",
+      "jornada": 8,
+      "seccion": "mercado",
+      "titular": "Hay fichaje: Tangela se viste de corto con los nuestros",
+      "subtitulo": "Columna de El Palco: análisis sin filtros.",
+      "cuerpo": [
+        "Cada verano llegan nombres. Pocos llegan con el aura de Tangela.",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Planta a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Tangela se suma a un vestuario en el que ya brillan Venusaur, Arcanine y Blastoise.",
+        "Ojalá me equivoque; sospecho que no."
+      ],
+      "pokemon_protagonista": "Tangela",
+      "tipo_elemental": "planta",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Planta",
+        "Tangela"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Columna · Desde el córner",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Tangela!"
+      }
+    },
     {
       "id": "nk-20261210-pxyj7s",
       "fecha": "2026-12-10T17:45:53.862Z",

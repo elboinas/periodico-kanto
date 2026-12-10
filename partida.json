@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:46:05.233Z",
+  "actualizado": "2026-12-10T17:46:14.455Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -369,6 +369,11 @@
     {
       "jornada": 8,
       "tipo": "fichaje",
+      "texto": "¡Has fichado a Tangela!"
+    },
+    {
+      "jornada": 8,
+      "tipo": "fichaje",
       "texto": "¡Has fichado a Magneton!"
     },
     {
@@ -435,11 +440,6 @@
       "jornada": 8,
       "tipo": "previa",
       "texto": "Previa de la jornada 8 (temporada 1): Deportivo Lavanda"
-    },
-    {
-      "jornada": 7,
-      "tipo": "otro",
-      "texto": "note · Capitán Charizar, mejor jugador del partido"
     }
   ],
   "liga": {
