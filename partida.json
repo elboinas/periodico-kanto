@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T16:47:44.984Z",
+  "actualizado": "2026-12-10T16:47:53.461Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -314,17 +314,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Charizard",
-      "estado": "ok",
-      "media": 73,
-      "nombre": "Charizard",
-      "posicion": "DC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Golem",
       "estado": "ok",
       "media": 60,
@@ -337,7 +326,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 5.03,
+    "dinero": 6.956,
     "sobres": 0
   },
   "tramas": [
