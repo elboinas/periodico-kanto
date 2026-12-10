@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:05:45.699Z",
+  "actualizado": "2026-12-10T13:05:51.530Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -256,17 +256,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Eevee",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Eevee",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Magneton",
       "estado": "ok",
       "media": 64,
@@ -289,17 +278,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Dugtrio",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Dugtrio",
-      "posicion": "DC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Raichu",
       "estado": "ok",
       "media": 65,
@@ -312,7 +290,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 11.726,
+    "dinero": 12.326,
     "sobres": 0
   },
   "tramas": [
@@ -330,6 +308,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 4,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @diglett_bajo_el_cesped: «Vendido Dugtrio. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
+    },
     {
       "jornada": 4,
       "tipo": "fichaje",
@@ -399,11 +382,6 @@
       "jornada": 3,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
-    },
-    {
-      "jornada": 3,
-      "tipo": "mercado",
-      "texto": "Alerta de mercado: Beedrill"
     }
   ],
   "liga": {

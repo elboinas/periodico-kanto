@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T13:05:39.498Z",
+  "actualizado": "2026-12-10T13:05:51.527Z",
   "noticias": [
+    {
+      "id": "nk-20261210-aficion-jmjxqo",
+      "fecha": "2026-12-10T13:05:51.527Z",
+      "jornada": 5,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@spearow_critico",
+        "@pika_pika_gol",
+        "@weedle_peña"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "1 mensaje(s) nuevo(s) de la afición: @diglett_bajo_el_cesped: «Vendido Dugtrio. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
+      },
+      "titular": "Voz del estadio: la grada da un voto de confianza",
+      "subtitulo": "5 mensajes de aficionados y más de 660 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @spearow_critico, que resumía así el sentir de buena parte de la grada: «Camiseta de Alakazam comprada. No hay más que hablar.» Más de 160 aficionados le dieron la razón.",
+        "No fue una voz aislada. @pika_pika_gol escribía «¡QUÉ PARTIDO! 1-0. El míster elptoboinas sabe lo que hace.»; @weedle_peña escribía «Me duele ver a Sandslash con otra camiseta.»; @diglett_bajo_el_cesped escribía «La conexión Kangaskhan-Onix es lo mejor de la temporada.».",
+        "La grada se mantiene a la espera. Los próximos resultados decidirán hacia dónde se inclina la balanza.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261210-1t4zlr5",
       "fecha": "2026-12-10T13:05:19.730Z",
