@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:49:17.676Z",
+  "actualizado": "2026-12-10T17:49:23.126Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -311,22 +311,11 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Magneton",
-      "estado": "ok",
-      "media": 66,
-      "nombre": "Magneton",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 19.5915,
+    "dinero": 20.2335,
     "sobres": 0
   },
   "tramas": [
