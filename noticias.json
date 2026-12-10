@@ -1,7 +1,43 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:45:35.543Z",
+  "actualizado": "2026-12-10T17:45:46.978Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j9",
+      "fecha": "2026-12-10T17:45:46.978Z",
+      "jornada": 9,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "fuego",
+      "urgencia": "media",
+      "pokemon_protagonista": "Venusaur",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Isla Canela Balonpié",
+      "etiquetas": [
+        "Previa",
+        "Jornada 9",
+        "Isla Canela Balonpié",
+        "Venusaur",
+        "Arcanine"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 9 (temporada 1): Isla Canela Balonpié"
+      },
+      "titular": "¿Qué pasará ante el Isla Canela Balonpié? La redacción apuesta por un 1-1",
+      "subtitulo": "Partido de moneda al aire.",
+      "cuerpo": [
+        "Cada semana, la redacción se juega su prestigio con un pronóstico. Esta vez apostamos por un 1-1.",
+        "El Isla Canela Balonpié es un bloque de tipo Fuego que forma con un 4-3-1-2 y una media de 70, 2 puntos por debajo de nuestro once titular (72).",
+        "Si hay que señalar a alguien, ojo a Venusaur: cuando aparece, el equipo es otro.",
+        "El lunes, en estas mismas páginas, comprobaremos si acertamos."
+      ],
+      "formato": "pronostico",
+      "antetitulo": "El pronóstico",
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261210-yzs8sg",
       "fecha": "2026-12-10T17:45:23.772Z",
