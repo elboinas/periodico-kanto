@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:04:50.649Z",
+  "actualizado": "2026-12-10T18:04:54.865Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -336,6 +336,11 @@
     {
       "jornada": 9,
       "tipo": "mercado",
+      "texto": "Alerta de mercado: Beedrill"
+    },
+    {
+      "jornada": 9,
+      "tipo": "mercado",
       "texto": "Alerta de mercado: Poliwrath"
     },
     {
@@ -402,11 +407,6 @@
       "jornada": 8,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @venonat_ojos_al_balon: «Si se ha vendido a Tangela será por algo. Confío en el míster.»"
-    },
-    {
-      "jornada": 8,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Blastoise!"
     }
   ],
   "liga": {
