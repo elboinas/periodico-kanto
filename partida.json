@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:45:46.980Z",
+  "actualizado": "2026-12-10T17:45:53.472Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -334,6 +334,11 @@
   ],
   "historial": [
     {
+      "jornada": 8,
+      "tipo": "otro",
+      "texto": "note · Capitán Charizar, mejor jugador del partido"
+    },
+    {
       "jornada": 9,
       "tipo": "previa",
       "texto": "Previa de la jornada 9 (temporada 1): Isla Canela Balonpié"
@@ -402,11 +407,6 @@
       "jornada": 7,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Ditto (variocolor)!"
-    },
-    {
-      "jornada": 7,
-      "tipo": "aficion",
-      "texto": "5 mensaje(s) nuevo(s) de la afición: @venonat_ojos_al_balon: «Shippeo fuertemente a Alakazam y Exeggutor 💕» · @vulpix_6colas: «Mi abuela todavía habla del 3-2 a Casinos Azulona CF en la frutería.» · "
     }
   ],
   "liga": {

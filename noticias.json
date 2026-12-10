@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:45:46.978Z",
+  "actualizado": "2026-12-10T17:45:53.469Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1mx35sb",
+      "fecha": "2026-12-10T17:45:35.748Z",
+      "jornada": 8,
+      "seccion": "rumores",
+      "titular": "Breve: note · Capitán Charizar, mejor jugador del partido",
+      "subtitulo": "La noticia, al instante.",
+      "cuerpo": [
+        "Seguiremos ampliando la información en próximas ediciones.",
+        "Ampliaremos."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizar, mejor jugador del partido"
+      }
+    },
     {
       "id": "nk-previa-t1-j9",
       "fecha": "2026-12-10T17:45:46.978Z",
