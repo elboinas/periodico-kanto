@@ -1,1967 +1,2078 @@
 {
-    "version": 1,
+  "version": 1,
   "repo": "elboinas/periodico-kanto",
-    "actualizado":  "2026-12-10T13:07:32.427Z",
-    "ejemplo":  false,
-    "club":  {
-                 "color":  "#d92626",
-                 "formacion":  "4-3-1-2",
-                 "manager":  "elptoboinas",
-                 "nombre":  "Aletico Paniagua",
-                 "nombre_auto":  false,
-                 "nombre_fijo":  "Aletico Paniagua"
-             },
-    "temporada":  1,
-    "jornada":  5,
-    "proximo_rival":  "Casinos Azulona CF",
-    "ultimo_partido":  {
-                           "jornada":  4,
-                           "rival":  "Inter Orquídea",
-                           "marcador":  "1-0",
-                           "resultado":  "V",
-                           "supertecnica":  null
-                       },
-    "racha":  {
-                  "actual":  "V",
-                  "n":  1,
-                  "ultimos":  [
-                                  "V",
-                                  "E",
-                                  "D",
-                                  "E"
-                              ]
-              },
-    "clasificacion":  {
-                          "e":  2,
-                          "equipos":  16,
-                          "g":  1,
-                          "gc":  7,
-                          "gf":  3,
-                          "p":  1,
-                          "pj":  4,
-                          "posicion":  10,
-                          "puntos":  5,
-                          "top":  [
-                                      {
-                                          "equipo":  "Real Unión Islas Naranja",
-                                          "pos":  1,
-                                          "pts":  12,
-                                          "yo":  false
-                                      },
-                                      {
-                                          "equipo":  "Unión Celeste",
-                                          "pos":  2,
-                                          "pts":  12,
-                                          "yo":  false
-                                      },
-                                      {
-                                          "equipo":  "SS Carmín",
-                                          "pos":  3,
-                                          "pts":  10,
-                                          "yo":  false
-                                      },
-                                      {
-                                          "equipo":  "Juventudes Paleta CF",
-                                          "pos":  4,
-                                          "pts":  9,
-                                          "yo":  false
-                                      },
-                                      {
-                                          "equipo":  "Azafrán FC",
-                                          "pos":  5,
-                                          "pts":  9,
-                                          "yo":  false
-                                      }
-                                  ]
-                      },
-    "rivales_directos":  [
-                             {
-                                 "diferencia":  0,
-                                 "equipo":  "Club Pradera",
-                                 "posicion":  8,
-                                 "puntos":  5
-                             },
-                             {
-                                 "diferencia":  0,
-                                 "equipo":  "Atlético Ciudad Verde",
-                                 "posicion":  9,
-                                 "puntos":  5
-                             },
-                             {
-                                 "diferencia":  -2,
-                                 "equipo":  "Club Escarcha",
-                                 "posicion":  11,
-                                 "puntos":  3
-                             },
-                             {
-                                 "diferencia":  -2,
-                                 "equipo":  "Fucsia CF",
-                                 "posicion":  12,
-                                 "puntos":  3
-                             }
-                         ],
-    "plantilla":  [
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Poliwrath",
-                          "estado":  "ok",
-                          "media":  70,
-                          "nombre":  "Poliwrath",
-                          "posicion":  "POR",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Seaking",
-                          "estado":  "ok",
-                          "media":  70,
-                          "nombre":  "Seaking",
-                          "posicion":  "LI",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Primeape",
-                          "estado":  "ok",
-                          "media":  68,
-                          "nombre":  "Primeape",
-                          "posicion":  "DFC",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Venusaur",
-                          "estado":  "ok",
-                          "media":  77,
-                          "nombre":  "Venusaur",
-                          "posicion":  "DFC",
-                          "rareza":  "inicial",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Arbok",
-                          "estado":  "ok",
-                          "media":  65,
-                          "nombre":  "Arbok",
-                          "posicion":  "LD",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Magmar",
-                          "estado":  "ok",
-                          "media":  67,
-                          "nombre":  "Magmar",
-                          "posicion":  "MC",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Weezing",
-                          "estado":  "ok",
-                          "media":  65,
-                          "nombre":  "Weezing",
-                          "posicion":  "MCD",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Ninetales",
-                          "estado":  "ok",
-                          "media":  67,
-                          "nombre":  "Ninetales",
-                          "posicion":  "MC",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Arcanine",
-                          "estado":  "ok",
-                          "media":  78,
-                          "nombre":  "Arcanine",
-                          "posicion":  "MCO",
-                          "rareza":  "épico",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Charizard",
-                          "estado":  "ok",
-                          "media":  75,
-                          "nombre":  "Capitán Charizard",
-                          "posicion":  "DC",
-                          "rareza":  "inicial",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Alakazam",
-                          "estado":  "ok",
-                          "media":  75,
-                          "nombre":  "Alakazam",
-                          "posicion":  "DC",
-                          "rareza":  "épico",
-                          "shiny":  false,
-                          "titular":  true
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Hypno",
-                          "estado":  "ok",
-                          "media":  64,
-                          "nombre":  "Hypno",
-                          "posicion":  "MC",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  false
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Kangaskhan",
-                          "estado":  "ok",
-                          "media":  62,
-                          "nombre":  "Kangaskhan",
-                          "posicion":  "DC",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  false
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Onix",
-                          "estado":  "ok",
-                          "media":  61,
-                          "nombre":  "Onix",
-                          "posicion":  "LI",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  false
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Magneton",
-                          "estado":  "ok",
-                          "media":  64,
-                          "nombre":  "Magneton",
-                          "posicion":  "MC",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  false
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Exeggutor",
-                          "estado":  "ok",
-                          "media":  60,
-                          "nombre":  "Exeggutor",
-                          "posicion":  "MCD",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  false
-                      },
-                      {
-                          "baja_jornadas":  null,
-                          "especie":  "Raichu",
-                          "estado":  "ok",
-                          "media":  65,
-                          "nombre":  "Raichu",
-                          "posicion":  "MC",
-                          "rareza":  "común",
-                          "shiny":  false,
-                          "titular":  false
-                      }
-                  ],
-    "enfermeria":  [
-
-                   ],
-    "economia":  {
-                     "dinero":  12.326,
-                     "sobres":  0
-                 },
-    "tramas":  [
-                   {
-                       "id":  "debut-liga",
-                       "texto":  "Debut liguero ante Club Pradera",
-                       "estado":  "abierta",
-                       "origen":  "ia"
-                   },
-                   {
-                       "id":  "grada-indignada",
-                       "texto":  "La afición, en pie de guerra con el club",
-                       "estado":  "abierta",
-                       "origen":  "ia"
-                   }
-               ],
-    "historial":  [
-                      {
-                          "jornada":  4,
-                          "tipo":  "resultado",
-                          "texto":  "note · Capitán Charizard te envía el informe del partido (1-0)"
-                      },
-                      {
-                          "jornada":  4,
-                          "tipo":  "aficion",
-                          "texto":  "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Vileplume… ¿ahora qué hago con ella?»"
-                      },
-                      {
-                          "jornada":  4,
-                          "tipo":  "aficion",
-                          "texto":  "1 mensaje(s) nuevo(s) de la afición: @diglett_bajo_el_cesped: «Vendido Dugtrio. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
-                      },
-                      {
-                          "jornada":  4,
-                          "tipo":  "fichaje",
-                          "texto":  "¡Has fichado a Raichu!"
-                      },
-                      {
-                          "jornada":  4,
-                          "tipo":  "fichaje",
-                          "texto":  "¡Has fichado a Vileplume!"
-                      },
-                      {
-                          "jornada":  4,
-                          "tipo":  "fichaje",
-                          "texto":  "¡Has fichado a Dugtrio!"
-                      },
-                      {
-                          "jornada":  4,
-                          "tipo":  "fichaje",
-                          "texto":  "¡Has fichado a Weezing!"
-                      },
-                      {
-                          "jornada":  5,
-                          "tipo":  "previa",
-                          "texto":  "Previa de la jornada 5 (temporada 1): Casinos Azulona CF"
-                      },
-                      {
-                          "jornada":  4,
-                          "tipo":  "mercado",
-                          "texto":  "Golduck vendido: +€540K"
-                      },
-                      {
-                          "jornada":  3,
-                          "tipo":  "aficion",
-                          "texto":  "1 mensaje(s) nuevo(s) de la afición: @weedle_peña: «Me duele ver a Sandslash con otra camiseta.»"
-                      },
-                      {
-                          "jornada":  3,
-                          "tipo":  "fichaje",
-                          "texto":  "¡Has fichado a Sandslash!"
-                      },
-                      {
-                          "jornada":  3,
-                          "tipo":  "fichaje",
-                          "texto":  "¡Has fichado a Tentacruel!"
-                      }
-                  ],
-    "liga":  {
-                 "tabla":  [
-                               {
-                                   "dg":  16,
-                                   "equipo":  "Real Unión Islas Naranja",
-                                   "gc":  0,
-                                   "gf":  16,
-                                   "pe":  0,
-                                   "pg":  4,
-                                   "pj":  4,
-                                   "pos":  1,
-                                   "pp":  0,
-                                   "pts":  12,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "V",
-                                                 "V",
-                                                 "V",
-                                                 "V"
-                                             ]
-                               },
-                               {
-                                   "dg":  14,
-                                   "equipo":  "Unión Celeste",
-                                   "gc":  3,
-                                   "gf":  17,
-                                   "pe":  0,
-                                   "pg":  4,
-                                   "pj":  4,
-                                   "pos":  2,
-                                   "pp":  0,
-                                   "pts":  12,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "V",
-                                                 "V",
-                                                 "V",
-                                                 "V"
-                                             ]
-                               },
-                               {
-                                   "dg":  7,
-                                   "equipo":  "SS Carmín",
-                                   "gc":  4,
-                                   "gf":  11,
-                                   "pe":  1,
-                                   "pg":  3,
-                                   "pj":  4,
-                                   "pos":  3,
-                                   "pp":  0,
-                                   "pts":  10,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "V",
-                                                 "V",
-                                                 "V",
-                                                 "E"
-                                             ]
-                               },
-                               {
-                                   "dg":  6,
-                                   "equipo":  "Juventudes Paleta CF",
-                                   "gc":  4,
-                                   "gf":  10,
-                                   "pe":  0,
-                                   "pg":  3,
-                                   "pj":  4,
-                                   "pos":  4,
-                                   "pp":  1,
-                                   "pts":  9,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "V",
-                                                 "D",
-                                                 "V",
-                                                 "V"
-                                             ]
-                               },
-                               {
-                                   "dg":  5,
-                                   "equipo":  "Azafrán FC",
-                                   "gc":  5,
-                                   "gf":  10,
-                                   "pe":  0,
-                                   "pg":  3,
-                                   "pj":  4,
-                                   "pos":  5,
-                                   "pp":  1,
-                                   "pts":  9,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "D",
-                                                 "V",
-                                                 "V",
-                                                 "V"
-                                             ]
-                               },
-                               {
-                                   "dg":  -3,
-                                   "equipo":  "Deportivo Lavanda",
-                                   "gc":  7,
-                                   "gf":  4,
-                                   "pe":  0,
-                                   "pg":  2,
-                                   "pj":  4,
-                                   "pos":  6,
-                                   "pp":  2,
-                                   "pts":  6,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "D",
-                                                 "V",
-                                                 "D",
-                                                 "V"
-                                             ]
-                               },
-                               {
-                                   "dg":  -3,
-                                   "equipo":  "Inter Orquídea",
-                                   "gc":  7,
-                                   "gf":  4,
-                                   "pe":  0,
-                                   "pg":  2,
-                                   "pj":  4,
-                                   "pos":  7,
-                                   "pp":  2,
-                                   "pts":  6,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "D",
-                                                 "V",
-                                                 "D",
-                                                 "V"
-                                             ]
-                               },
-                               {
-                                   "dg":  1,
-                                   "equipo":  "Club Pradera",
-                                   "gc":  4,
-                                   "gf":  5,
-                                   "pe":  2,
-                                   "pg":  1,
-                                   "pj":  4,
-                                   "pos":  8,
-                                   "pp":  1,
-                                   "pts":  5,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "D",
-                                                 "E",
-                                                 "V",
-                                                 "E"
-                                             ]
-                               },
-                               {
-                                   "dg":  -4,
-                                   "equipo":  "Atlético Ciudad Verde",
-                                   "gc":  8,
-                                   "gf":  4,
-                                   "pe":  2,
-                                   "pg":  1,
-                                   "pj":  4,
-                                   "pos":  9,
-                                   "pp":  1,
-                                   "pts":  5,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "V",
-                                                 "D",
-                                                 "E",
-                                                 "E"
-                                             ]
-                               },
-                               {
-                                   "dg":  -4,
-                                   "equipo":  "Aletico Paniagua",
-                                   "gc":  7,
-                                   "gf":  3,
-                                   "pe":  2,
-                                   "pg":  1,
-                                   "pj":  4,
-                                   "pos":  10,
-                                   "pp":  1,
-                                   "pts":  5,
-                                   "yo":  true,
-                                   "forma":  [
-                                                 "V",
-                                                 "E",
-                                                 "D",
-                                                 "E"
-                                             ]
-                               },
-                               {
-                                   "dg":  0,
-                                   "equipo":  "Club Escarcha",
-                                   "gc":  6,
-                                   "gf":  6,
-                                   "pe":  0,
-                                   "pg":  1,
-                                   "pj":  4,
-                                   "pos":  11,
-                                   "pp":  3,
-                                   "pts":  3,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "D",
-                                                 "D",
-                                                 "V",
-                                                 "D"
-                                             ]
-                               },
-                               {
-                                   "dg":  -10,
-                                   "equipo":  "Fucsia CF",
-                                   "gc":  15,
-                                   "gf":  5,
-                                   "pe":  0,
-                                   "pg":  1,
-                                   "pj":  4,
-                                   "pos":  12,
-                                   "pp":  3,
-                                   "pts":  3,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "V",
-                                                 "D",
-                                                 "D",
-                                                 "D"
-                                             ]
-                               },
-                               {
-                                   "dg":  -5,
-                                   "equipo":  "Casinos Azulona CF",
-                                   "gc":  7,
-                                   "gf":  2,
-                                   "pe":  2,
-                                   "pg":  0,
-                                   "pj":  4,
-                                   "pos":  13,
-                                   "pp":  2,
-                                   "pts":  2,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "E",
-                                                 "E",
-                                                 "D",
-                                                 "D"
-                                             ]
-                               },
-                               {
-                                   "dg":  -6,
-                                   "equipo":  "Athletic Arena",
-                                   "gc":  9,
-                                   "gf":  3,
-                                   "pe":  2,
-                                   "pg":  0,
-                                   "pj":  4,
-                                   "pos":  14,
-                                   "pp":  2,
-                                   "pts":  2,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "E",
-                                                 "E",
-                                                 "D",
-                                                 "D"
-                                             ]
-                               },
-                               {
-                                   "dg":  -4,
-                                   "equipo":  "Ciudad Plateada CF",
-                                   "gc":  6,
-                                   "gf":  2,
-                                   "pe":  1,
-                                   "pg":  0,
-                                   "pj":  4,
-                                   "pos":  15,
-                                   "pp":  3,
-                                   "pts":  1,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "D",
-                                                 "D",
-                                                 "E",
-                                                 "D"
-                                             ]
-                               },
-                               {
-                                   "dg":  -10,
-                                   "equipo":  "Isla Canela Balonpié",
-                                   "gc":  11,
-                                   "gf":  1,
-                                   "pe":  0,
-                                   "pg":  0,
-                                   "pj":  4,
-                                   "pos":  16,
-                                   "pp":  4,
-                                   "pts":  0,
-                                   "yo":  false,
-                                   "forma":  [
-                                                 "D",
-                                                 "D",
-                                                 "D",
-                                                 "D"
-                                             ]
-                               }
-                           ],
-                 "equipos":  [
-                                 {
-                                     "color":  "#d92626",
-                                     "nombre":  "Aletico Paniagua",
-                                     "yo":  true
-                                 },
-                                 {
-                                     "color":  "#f97316",
-                                     "elite":  true,
-                                     "formacion":  "4-3-3",
-                                     "media":  102,
-                                     "nombre":  "Real Unión Islas Naranja",
-                                     "tipos":  [
-                                                   "Volador"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#1e3a8a",
-                                     "elite":  true,
-                                     "formacion":  "4-3-3",
-                                     "media":  99,
-                                     "nombre":  "Unión Celeste",
-                                     "tipos":  [
-                                                   "Agua"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#6b7280",
-                                     "elite":  true,
-                                     "formacion":  "4-2-3-1",
-                                     "media":  88,
-                                     "nombre":  "Ciudad Plateada CF",
-                                     "tipos":  [
-                                                   "Roca",
-                                                   "Tierra"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#a21caf",
-                                     "elite":  true,
-                                     "formacion":  "4-3-3",
-                                     "media":  86,
-                                     "nombre":  "Azafrán FC",
-                                     "tipos":  [
-                                                   "Psíquico",
-                                                   "Fantasma"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#7c3aed",
-                                     "elite":  true,
-                                     "formacion":  "3-5-2",
-                                     "media":  90,
-                                     "nombre":  "SS Carmín",
-                                     "tipos":  [
-                                                   "Eléctrico",
-                                                   "Normal"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#166534",
-                                     "elite":  true,
-                                     "formacion":  "3-5-2",
-                                     "media":  85,
-                                     "nombre":  "Juventudes Paleta CF",
-                                     "tipos":  [
-                                                   "Normal"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#b91c1c",
-                                     "elite":  true,
-                                     "formacion":  "4-3-1-2",
-                                     "media":  70,
-                                     "nombre":  "Isla Canela Balonpié",
-                                     "tipos":  [
-                                                   "Fuego"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#d97706",
-                                     "elite":  false,
-                                     "formacion":  "4-5-1",
-                                     "media":  77,
-                                     "nombre":  "Deportivo Lavanda",
-                                     "tipos":  [
-                                                   "Bicho"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#2563eb",
-                                     "elite":  false,
-                                     "formacion":  "4-1-2-1-2",
-                                     "media":  81,
-                                     "nombre":  "Fucsia CF",
-                                     "tipos":  [
-                                                   "Dragón",
-                                                   "Volador"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#059669",
-                                     "elite":  false,
-                                     "formacion":  "5-4-1",
-                                     "media":  75,
-                                     "nombre":  "Atlético Ciudad Verde",
-                                     "tipos":  [
-                                                   "Psíquico",
-                                                   "Eléctrico"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#d97706",
-                                     "elite":  false,
-                                     "formacion":  "4-3-3",
-                                     "media":  76,
-                                     "nombre":  "Casinos Azulona CF",
-                                     "tipos":  [
-                                                   "Planta",
-                                                   "Hada"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#7c3aed",
-                                     "elite":  false,
-                                     "formacion":  "4-3-3",
-                                     "media":  84,
-                                     "nombre":  "Inter Orquídea",
-                                     "tipos":  [
-                                                   "Agua",
-                                                   "Hielo"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#c0392b",
-                                     "elite":  false,
-                                     "formacion":  "3-5-2",
-                                     "media":  82,
-                                     "nombre":  "Athletic Arena",
-                                     "tipos":  [
-                                                   "Normal",
-                                                   "Psíquico"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#2563eb",
-                                     "elite":  false,
-                                     "formacion":  "4-5-1",
-                                     "media":  85,
-                                     "nombre":  "Club Escarcha",
-                                     "tipos":  [
-                                                   "Veneno",
-                                                   "Bicho"
-                                               ]
-                                 },
-                                 {
-                                     "color":  "#059669",
-                                     "elite":  false,
-                                     "formacion":  "5-4-1",
-                                     "media":  79,
-                                     "nombre":  "Club Pradera",
-                                     "tipos":  [
-                                                   "Tierra",
-                                                   "Roca"
-                                               ]
-                                 }
-                             ],
-                 "resultados":  {
-                                    "jornada":  4,
-                                    "partidos":  [
-                                                     {
-                                                         "local":  "Inter Orquídea",
-                                                         "visitante":  "Aletico Paniagua",
-                                                         "goles_local":  0,
-                                                         "goles_visitante":  1
-                                                     },
-                                                     {
-                                                         "local":  "Casinos Azulona CF",
-                                                         "visitante":  "Athletic Arena",
-                                                         "goles_local":  1,
-                                                         "goles_visitante":  1
-                                                     },
-                                                     {
-                                                         "local":  "Atlético Ciudad Verde",
-                                                         "visitante":  "Club Escarcha",
-                                                         "goles_local":  2,
-                                                         "goles_visitante":  0
-                                                     },
-                                                     {
-                                                         "local":  "Fucsia CF",
-                                                         "visitante":  "Club Pradera",
-                                                         "goles_local":  2,
-                                                         "goles_visitante":  1
-                                                     },
-                                                     {
-                                                         "local":  "Deportivo Lavanda",
-                                                         "visitante":  "Real Unión Islas Naranja",
-                                                         "goles_local":  0,
-                                                         "goles_visitante":  4
-                                                     },
-                                                     {
-                                                         "local":  "Isla Canela Balonpié",
-                                                         "visitante":  "Unión Celeste",
-                                                         "goles_local":  1,
-                                                         "goles_visitante":  4
-                                                     },
-                                                     {
-                                                         "local":  "Juventudes Paleta CF",
-                                                         "visitante":  "Ciudad Plateada CF",
-                                                         "goles_local":  3,
-                                                         "goles_visitante":  1
-                                                     },
-                                                     {
-                                                         "local":  "SS Carmín",
-                                                         "visitante":  "Azafrán FC",
-                                                         "goles_local":  3,
-                                                         "goles_visitante":  2
-                                                     }
-                                                 ]
-                                },
-                 "forma":  {
-                               "Aletico Paniagua":  [
-                                                        "V",
-                                                        "E",
-                                                        "D",
-                                                        "E"
-                                                    ],
-                               "Club Pradera":  [
-                                                    "D",
-                                                    "E",
-                                                    "V",
-                                                    "E"
-                                                ],
-                               "Real Unión Islas Naranja":  [
-                                                                "V",
-                                                                "V",
-                                                                "V",
-                                                                "V"
-                                                            ],
-                               "Club Escarcha":  [
-                                                     "D",
-                                                     "D",
-                                                     "V",
-                                                     "D"
-                                                 ],
-                               "Unión Celeste":  [
-                                                     "V",
-                                                     "V",
-                                                     "V",
-                                                     "V"
-                                                 ],
-                               "Athletic Arena":  [
-                                                      "E",
-                                                      "E",
-                                                      "D",
-                                                      "D"
-                                                  ],
-                               "Ciudad Plateada CF":  [
-                                                          "D",
-                                                          "D",
-                                                          "E",
-                                                          "D"
-                                                      ],
-                               "Inter Orquídea":  [
-                                                      "D",
-                                                      "V",
-                                                      "D",
-                                                      "V"
-                                                  ],
-                               "Azafrán FC":  [
-                                                  "D",
-                                                  "V",
-                                                  "V",
-                                                  "V"
-                                              ],
-                               "Casinos Azulona CF":  [
-                                                          "E",
-                                                          "E",
-                                                          "D",
-                                                          "D"
-                                                      ],
-                               "SS Carmín":  [
-                                                 "V",
-                                                 "V",
-                                                 "V",
-                                                 "E"
-                                             ],
-                               "Atlético Ciudad Verde":  [
-                                                             "V",
-                                                             "D",
-                                                             "E",
-                                                             "E"
-                                                         ],
-                               "Juventudes Paleta CF":  [
-                                                            "V",
-                                                            "D",
-                                                            "V",
-                                                            "V"
-                                                        ],
-                               "Fucsia CF":  [
-                                                 "V",
-                                                 "D",
-                                                 "D",
-                                                 "D"
-                                             ],
-                               "Isla Canela Balonpié":  [
-                                                            "D",
-                                                            "D",
-                                                            "D",
-                                                            "D"
-                                                        ],
-                               "Deportivo Lavanda":  [
-                                                         "D",
-                                                         "V",
-                                                         "D",
-                                                         "V"
-                                                     ]
-                           },
-                 "siguiente":  {
-                                   "jornada":  5,
-                                   "partidos":  [
-                                                    [
-                                                        "Aletico Paniagua",
-                                                        "Casinos Azulona CF"
-                                                    ],
-                                                    [
-                                                        "Inter Orquídea",
-                                                        "Atlético Ciudad Verde"
-                                                    ],
-                                                    [
-                                                        "Athletic Arena",
-                                                        "Fucsia CF"
-                                                    ],
-                                                    [
-                                                        "Club Escarcha",
-                                                        "Deportivo Lavanda"
-                                                    ],
-                                                    [
-                                                        "Club Pradera",
-                                                        "Isla Canela Balonpié"
-                                                    ],
-                                                    [
-                                                        "Real Unión Islas Naranja",
-                                                        "Juventudes Paleta CF"
-                                                    ],
-                                                    [
-                                                        "Unión Celeste",
-                                                        "SS Carmín"
-                                                    ],
-                                                    [
-                                                        "Ciudad Plateada CF",
-                                                        "Azafrán FC"
-                                                    ]
-                                                ]
-                               }
-             },
-    "fichajes":  [
-                     {
-                         "id":  "f-1-azafranfc-sandslashtierramedia74-39msandslashsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Azafrán FC",
-                         "jugador":  "Sandslash (Tierra, media 74)",
-                         "especie":  "Sandslash",
-                         "precio":  "€3,9M. Sandslash sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  5,
-                         "texto":  "Azafrán FC ficha a Sandslash (Tierra, media 74) por €3,9M. Sandslash sale del club."
-                     },
-                     {
-                         "id":  "f-1-islacanelabalonpie-chanseynormalmedia63-520kprimeapesaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Isla Canela Balonpié",
-                         "jugador":  "Chansey (Normal, media 63)",
-                         "especie":  "Chansey",
-                         "precio":  "€520K. Primeape sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  5,
-                         "texto":  "Isla Canela Balonpié ficha a Chansey (Normal, media 63) por €520K. Primeape sale del club."
-                     },
-                     {
-                         "id":  "f-1-casinosazulonacf-hitmonleeluchamedia69-16mgolemsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Casinos Azulona CF",
-                         "jugador":  "Hitmonlee (Lucha, media 69)",
-                         "especie":  "Hitmonlee",
-                         "precio":  "€1,6M. Golem sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  5,
-                         "texto":  "Casinos Azulona CF ficha a Hitmonlee (Lucha, media 69) por €1,6M. Golem sale del club."
-                     },
-                     {
-                         "id":  "f-1-clubpradera-marowaktierramedia74-39mfarfetchdsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Club Pradera",
-                         "jugador":  "Marowak (Tierra, media 74)",
-                         "especie":  "Marowak",
-                         "precio":  "€3,9M. Farfetch\u0027d sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  5,
-                         "texto":  "Club Pradera ficha a Marowak (Tierra, media 74) por €3,9M. Farfetch\u0027d sale del club."
-                     },
-                     {
-                         "id":  "f-1--butterfree-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Butterfree",
-                         "especie":  "Butterfree",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  5,
-                         "texto":  "Casinos Azulona CF se lleva a Butterfree en la puja por €500K."
-                     },
-                     {
-                         "id":  "f-1--golduck-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Golduck",
-                         "especie":  "Golduck",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Aletico Paniagua vende a Golduck por €540K."
-                     },
-                     {
-                         "id":  "f-1--tentacruel-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Tentacruel",
-                         "especie":  "Tentacruel",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Aletico Paniagua vende a Tentacruel por €1,1M."
-                     },
-                     {
-                         "id":  "f-1--sandslash-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Sandslash",
-                         "especie":  "Sandslash",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Aletico Paniagua vende a Sandslash por €774K."
-                     },
-                     {
-                         "id":  "f-1---",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  null,
-                         "especie":  null,
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "El mercado se renueva con 10 jugadores nuevos."
-                     },
-                     {
-                         "id":  "f-1-islacanelabalonpie-primeapeluchamedia63-520kmrmimesaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Isla Canela Balonpié",
-                         "jugador":  "Primeape (Lucha, media 63)",
-                         "especie":  "Primeape",
-                         "precio":  "€520K. Mr. Mime sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Isla Canela Balonpié ficha a Primeape (Lucha, media 63) por €520K. Mr. Mime sale del club."
-                     },
-                     {
-                         "id":  "f-1-fucsiacf-tentacruelaguavenenomedia75-46mpoliwrathsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Fucsia CF",
-                         "jugador":  "Tentacruel (Agua/Veneno, media 75)",
-                         "especie":  "Tentacruel",
-                         "precio":  "€4,6M. Poliwrath sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Fucsia CF ficha a Tentacruel (Agua/Veneno, media 75) por €4,6M. Poliwrath sale del club."
-                     },
-                     {
-                         "id":  "f-1-interorquidea-blastoiseaguamedia82-166mnidoqueensaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Inter Orquídea",
-                         "jugador":  "Blastoise (Agua, media 82)",
-                         "especie":  "Blastoise",
-                         "precio":  "€16,6M. Nidoqueen sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Inter Orquídea ficha a Blastoise (Agua, media 82) por €16,6M. Nidoqueen sale del club."
-                     },
-                     {
-                         "id":  "f-1--wigglytuff-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Wigglytuff",
-                         "especie":  "Wigglytuff",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Nadie pujó por Wigglytuff: queda desierta."
-                     },
-                     {
-                         "id":  "f-1--raticate-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Raticate",
-                         "especie":  "Raticate",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "Unión Celeste se lleva a Raticate en la puja por €2,2M."
-                     },
-                     {
-                         "id":  "f-1--machamp-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Machamp",
-                         "especie":  "Machamp",
-                         "precio":  null,
-                         "shiny":  true,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  4,
-                         "texto":  "¡Hay un Pokémon shiny en la nueva ronda de pujas!"
-                     },
-                     {
-                         "id":  "f-1--poliwrath-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Poliwrath",
-                         "especie":  "Poliwrath",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Aletico Paniagua vende a Poliwrath por €300K."
-                     },
-                     {
-                         "id":  "f-1-nos-poliwrath-21m",
-                         "tipo":  "alta",
-                         "propio":  true,
-                         "club":  "Aletico Paniagua",
-                         "jugador":  "Poliwrath",
-                         "especie":  "Poliwrath",
-                         "precio":  "€2,1M",
-                         "shiny":  false,
-                         "posicion":  "POR",
-                         "media":  61,
-                         "rareza":  "común",
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Aletico Paniagua ficha a Poliwrath por €2,1M."
-                     },
-                     {
-                         "id":  "f-1-nos-arcanine-92m",
-                         "tipo":  "alta",
-                         "propio":  true,
-                         "club":  "Aletico Paniagua",
-                         "jugador":  "Arcanine",
-                         "especie":  "Arcanine",
-                         "precio":  "€9,2M",
-                         "shiny":  false,
-                         "posicion":  "MCO",
-                         "media":  78,
-                         "rareza":  "épico",
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Aletico Paniagua ficha a Arcanine por €9,2M."
-                     },
-                     {
-                         "id":  "f-1-ciudadplateadacf-pinsirbichomedia79-96mpinsirsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Ciudad Plateada CF",
-                         "jugador":  "Pinsir (Bicho, media 79)",
-                         "especie":  "Pinsir",
-                         "precio":  "€9,6M. Pinsir sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Ciudad Plateada CF ficha a Pinsir (Bicho, media 79) por €9,6M. Pinsir sale del club."
-                     },
-                     {
-                         "id":  "f-1-fucsiacf-poliwrathagualuchamedia75-46mkinglersaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Fucsia CF",
-                         "jugador":  "Poliwrath (Agua/Lucha, media 75)",
-                         "especie":  "Poliwrath",
-                         "precio":  "€4,6M. Kingler sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Fucsia CF ficha a Poliwrath (Agua/Lucha, media 75) por €4,6M. Kingler sale del club."
-                     },
-                     {
-                         "id":  "f-1-atleticociudadverde-beedrillbichovenenomedia67-11monixsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Atlético Ciudad Verde",
-                         "jugador":  "Beedrill (Bicho/Veneno, media 67)",
-                         "especie":  "Beedrill",
-                         "precio":  "€1,1M. Onix sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Atlético Ciudad Verde ficha a Beedrill (Bicho/Veneno, media 67) por €1,1M. Onix sale del club."
-                     },
-                     {
-                         "id":  "f-1-casinosazulonacf-golemrocatierramedia69-16mseadrasaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Casinos Azulona CF",
-                         "jugador":  "Golem (Roca/Tierra, media 69)",
-                         "especie":  "Golem",
-                         "precio":  "€1,6M. Seadra sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
-                     },
-                     {
-                         "id":  "f-1--lickitung-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Lickitung",
-                         "especie":  "Lickitung",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Club Escarcha se lleva a Lickitung en la puja por €540K."
-                     },
-                     {
-                         "id":  "f-1--marowak-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Marowak",
-                         "especie":  "Marowak",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Azafrán FC se lleva a Marowak en la puja por €1,4M."
-                     },
-                     {
-                         "id":  "f-1--nidoqueen-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Nidoqueen",
-                         "especie":  "Nidoqueen",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  3,
-                         "texto":  "Juventudes Paleta CF se lleva a Nidoqueen en la puja por €1,9M."
-                     },
-                     {
-                         "id":  "f-1-nos-venusaur-77m",
-                         "tipo":  "alta",
-                         "propio":  true,
-                         "club":  "Aletico Paniagua",
-                         "jugador":  "Venusaur",
-                         "especie":  "Venusaur",
-                         "precio":  "€7,7M",
-                         "shiny":  false,
-                         "posicion":  "DFC",
-                         "media":  77,
-                         "rareza":  "inicial",
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Aletico Paniagua ficha a Venusaur por €7,7M."
-                     },
-                     {
-                         "id":  "f-1-realunionislasnaranja-poliwrathagualuchamedia99-367mtentacruelsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Real Unión Islas Naranja",
-                         "jugador":  "Poliwrath (Agua/Lucha, media 99)",
-                         "especie":  "Poliwrath",
-                         "precio":  "€367M. Tentacruel sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Real Unión Islas Naranja ficha a Poliwrath (Agua/Lucha, media 99) por €367M. Tentacruel sale del club."
-                     },
-                     {
-                         "id":  "f-1-azafranfc-sandslashtierramedia77-67mdodriosaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Azafrán FC",
-                         "jugador":  "Sandslash (Tierra, media 77)",
-                         "especie":  "Sandslash",
-                         "precio":  "€6,7M. Dodrio sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Azafrán FC ficha a Sandslash (Tierra, media 77) por €6,7M. Dodrio sale del club."
-                     },
-                     {
-                         "id":  "f-1-islacanelabalonpie-mrmimepsiquicohadamedia63-520kchanseysaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Isla Canela Balonpié",
-                         "jugador":  "Mr. Mime (Psíquico/Hada, media 63)",
-                         "especie":  "Mrmime",
-                         "precio":  "€520K. Chansey sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Isla Canela Balonpié ficha a Mr. Mime (Psíquico/Hada, media 63) por €520K. Chansey sale del club."
-                     },
-                     {
-                         "id":  "f-1-deportivolavanda-alakazampsiquicomedia67-11mcharizardsaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Deportivo Lavanda",
-                         "jugador":  "Alakazam (Psíquico, media 67)",
-                         "especie":  "Alakazam",
-                         "precio":  "€1,1M. Charizard sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Deportivo Lavanda ficha a Alakazam (Psíquico, media 67) por €1,1M. Charizard sale del club."
-                     },
-                     {
-                         "id":  "f-1-clubescarcha-weepinbellplantavenenomedia76-55mdragonitesaledelclub",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  "Club Escarcha",
-                         "jugador":  "Weepinbell (Planta/Veneno, media 76)",
-                         "especie":  "Weepinbell",
-                         "precio":  "€5,5M. Dragonite sale del club",
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Club Escarcha ficha a Weepinbell (Planta/Veneno, media 76) por €5,5M. Dragonite sale del club."
-                     },
-                     {
-                         "id":  "f-1--hypno-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Hypno",
-                         "especie":  "Hypno",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Fucsia CF se lleva a Hypno en la puja por €1,6M."
-                     },
-                     {
-                         "id":  "f-1--cloyster-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Cloyster",
-                         "especie":  "Cloyster",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Isla Canela Balonpié se lleva a Cloyster en la puja por €830K."
-                     },
-                     {
-                         "id":  "f-1--ninetales-",
-                         "tipo":  "alta",
-                         "propio":  false,
-                         "club":  null,
-                         "jugador":  "Ninetales",
-                         "especie":  "Ninetales",
-                         "precio":  null,
-                         "shiny":  false,
-                         "posicion":  null,
-                         "media":  null,
-                         "rareza":  null,
-                         "temporada":  1,
-                         "jornada":  2,
-                         "texto":  "Real Unión Islas Naranja se lleva a Ninetales en la puja por €1,2M."
-                     },
-                     {
-                         "id":  "f-1-nos-arbok-862k",
-                         "tipo":  "alta",
-                         "propio":  true,
-                         "club":  "Aletico Paniagua",
-                         "jugador":  "Arbok",
-                         "especie":  "Arbok",
-                         "precio":  "€862K",
-                         "shiny":  false,
-                         "posicion":  "LD",
-                         "media":  65,
-                         "rareza":  "común",
-                         "temporada":  1,
-                         "jornada":  1,
-                         "texto":  "Aletico Paniagua ficha a Arbok por €862K."
-                     },
-                     {
-                         "id":  "f-1-nos-onix-414k",
-                         "tipo":  "alta",
-                         "propio":  true,
-                         "club":  "Aletico Paniagua",
-                         "jugador":  "Onix",
-                         "especie":  "Onix",
-                         "precio":  "€414K",
-                         "shiny":  false,
-                         "posicion":  "LI",
-                         "media":  61,
-                         "rareza":  "común",
-                         "temporada":  1,
-                         "jornada":  1,
-                         "texto":  "Aletico Paniagua ficha a Onix por €414K."
-                     },
-                     {
-                         "id":  "f-1-nos-primeape-15m",
-                         "tipo":  "alta",
-                         "propio":  true,
-                         "club":  "Aletico Paniagua",
-                         "jugador":  "Primeape",
-                         "especie":  "Primeape",
-                         "precio":  "€1,5M",
-                         "shiny":  false,
-                         "posicion":  "DFC",
-                         "media":  68,
-                         "rareza":  "común",
-                         "temporada":  1,
-                         "jornada":  1,
-                         "texto":  "Aletico Paniagua ficha a Primeape por €1,5M."
-                     }
-                 ],
-    "aficion":  {
-                    "termometro":  "expectante",
-                    "mensajes":  [
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Spearow",
-                                         "compartidos":  34,
-                                         "id":  "1796844573513.2603",
-                                         "jornada":  5,
-                                         "likes":  165,
-                                         "temporada":  1,
-                                         "texto":  "Camiseta de Alakazam comprada. No hay más que hablar.",
-                                         "usuario":  "spearow_critico"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Pikachu",
-                                         "compartidos":  26,
-                                         "id":  "1796844573512.5042",
-                                         "jornada":  5,
-                                         "likes":  161,
-                                         "temporada":  1,
-                                         "texto":  "¡QUÉ PARTIDO! 1-0. El míster elptoboinas sabe lo que hace.",
-                                         "usuario":  "pika_pika_gol"
-                                     },
-                                     {
-                                         "animo":  -1,
-                                         "autor":  "Weedle",
-                                         "compartidos":  13,
-                                         "id":  "1796843917241.7727",
-                                         "jornada":  4,
-                                         "likes":  137,
-                                         "temporada":  1,
-                                         "texto":  "Me duele ver a Sandslash con otra camiseta.",
-                                         "usuario":  "weedle_peña"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Diglett",
-                                         "compartidos":  22,
-                                         "id":  "1796843555181.8367",
-                                         "jornada":  4,
-                                         "likes":  116,
-                                         "temporada":  1,
-                                         "texto":  "La conexión Kangaskhan-Onix es lo mejor de la temporada.",
-                                         "usuario":  "diglett_bajo_el_cesped"
-                                     },
-                                     {
-                                         "animo":  -1,
-                                         "autor":  "Caterpie",
-                                         "compartidos":  27,
-                                         "id":  "1796843555180.9841",
-                                         "jornada":  4,
-                                         "likes":  89,
-                                         "temporada":  1,
-                                         "texto":  "Empate 1-1. Lo mejor que sabe hacer este equipo: aburrir.",
-                                         "usuario":  "caterpie_dice_la_verdad"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Zorua",
-                                         "compartidos":  39,
-                                         "id":  "1796843555180.082",
-                                         "jornada":  4,
-                                         "likes":  100,
-                                         "temporada":  1,
-                                         "texto":  "Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas.",
-                                         "usuario":  "zorua_misterioso"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Nidoran♀",
-                                         "compartidos":  11,
-                                         "id":  "1796843555179.5752",
-                                         "jornada":  4,
-                                         "likes":  91,
-                                         "temporada":  1,
-                                         "texto":  "Capitán Charizard · Charizard ha ido a saludar a la grada después del partido. Detalles que importan.",
-                                         "usuario":  "nidoran_f_socia"
-                                     },
-                                     {
-                                         "animo":  -1,
-                                         "autor":  "Mankey",
-                                         "compartidos":  30,
-                                         "id":  "1796843555179.4868",
-                                         "jornada":  4,
-                                         "likes":  96,
-                                         "temporada":  1,
-                                         "texto":  "Ni un acomodador. He tardado media hora en encontrar mi asiento.",
-                                         "usuario":  "mankey_furioso"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Venonat",
-                                         "compartidos":  16,
-                                         "id":  "1796843555178.6064",
-                                         "jornada":  4,
-                                         "likes":  108,
-                                         "temporada":  1,
-                                         "texto":  "Ese gol de Capitán Charizard · Charizard lo voy a ver 100 veces.",
-                                         "usuario":  "venonat_ojos_al_balon"
-                                     },
-                                     {
-                                         "animo":  0,
-                                         "autor":  "Paras",
-                                         "compartidos":  24,
-                                         "id":  "1796843555178.2688",
-                                         "jornada":  4,
-                                         "likes":  143,
-                                         "temporada":  1,
-                                         "texto":  "1-1… Hoy el balón no quería entrar #aleticopaniagua",
-                                         "usuario":  "paras_de_grada"
-                                     },
-                                     {
-                                         "animo":  0,
-                                         "autor":  "Weedle",
-                                         "compartidos":  15,
-                                         "id":  "1796843555172.8396",
-                                         "jornada":  4,
-                                         "likes":  82,
-                                         "temporada":  1,
-                                         "texto":  "Se rumorea que en el vestuario hay un romance… 👀",
-                                         "usuario":  "weedle_peña"
-                                     },
-                                     {
-                                         "animo":  -1,
-                                         "autor":  "Spearow",
-                                         "compartidos":  25,
-                                         "id":  "1796842471777.3997",
-                                         "jornada":  3,
-                                         "likes":  99,
-                                         "temporada":  1,
-                                         "texto":  "¿Vender a Poliwrath? Espero que no sea como con la antigua directiva, que malvendía a todos.",
-                                         "usuario":  "spearow_critico"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Rattata",
-                                         "compartidos":  19,
-                                         "id":  "1796842379940.1313",
-                                         "jornada":  3,
-                                         "likes":  113,
-                                         "temporada":  1,
-                                         "texto":  "Kangaskhan y Onix: la sociedad que nos va a dar la liga.",
-                                         "usuario":  "rattata_top_aficion"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Sandshrew",
-                                         "compartidos":  22,
-                                         "id":  "1796842379939.9539",
-                                         "jornada":  3,
-                                         "likes":  151,
-                                         "temporada":  1,
-                                         "texto":  "Qué química tienen Kangaskhan y Onix.",
-                                         "usuario":  "sandshrew_desde_siempre"
-                                     },
-                                     {
-                                         "animo":  -1,
-                                         "autor":  "Rattata",
-                                         "compartidos":  22,
-                                         "id":  "1796842379939.7444",
-                                         "jornada":  3,
-                                         "likes":  75,
-                                         "temporada":  1,
-                                         "texto":  "Esa defensa hoy era un colador. 0-5.",
-                                         "usuario":  "rattata_top_aficion"
-                                     },
-                                     {
-                                         "animo":  -1,
-                                         "autor":  "Caterpie",
-                                         "compartidos":  16,
-                                         "id":  "1796841291424.1917",
-                                         "jornada":  2,
-                                         "likes":  65,
-                                         "temporada":  1,
-                                         "texto":  "Empatar 1-1 contra ese rival es como perder.",
-                                         "usuario":  "caterpie_dice_la_verdad"
-                                     },
-                                     {
-                                         "animo":  1,
-                                         "autor":  "Rattata",
-                                         "compartidos":  29,
-                                         "id":  "1796841291423.8972",
-                                         "jornada":  2,
-                                         "likes":  119,
-                                         "temporada":  1,
-                                         "texto":  "Golduck es el mejor fichaje que ha hecho este club en años.",
-                                         "usuario":  "rattata_top_aficion"
-                                     },
-                                     {
-                                         "animo":  -1,
-                                         "autor":  "Meowth",
-                                         "compartidos":  30,
-                                         "id":  "1796841291423.3313",
-                                         "jornada":  2,
-                                         "likes":  157,
-                                         "temporada":  1,
-                                         "texto":  "El césped parece un campo de patatas. Así no hay quien juegue al toque.",
-                                         "usuario":  "meowth_abonado"
-                                     },
-                                     {
-                                         "animo":  0,
-                                         "autor":  "Diglett",
-                                         "compartidos":  18,
-                                         "id":  "1796841291422.931",
-                                         "jornada":  2,
-                                         "likes":  73,
-                                         "temporada":  1,
-                                         "texto":  "1-1. Faltó gol, elptoboinas. Hay que buscar un delantero.",
-                                         "usuario":  "diglett_bajo_el_cesped"
-                                     },
-                                     {
-                                         "id":  "1796833754534.6865",
-                                         "autor":  "Pidgey",
-                                         "usuario":  "pidgey_vuela_alto",
-                                         "texto":  "Malvendieron a nuestros mejores jugadores por cuatro duros. Vergüenza.",
-                                         "animo":  -1,
-                                         "likes":  326,
-                                         "compartidos":  20,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754534.3848",
-                                         "autor":  "Caterpie",
-                                         "usuario":  "caterpie_dice_la_verdad",
-                                         "texto":  "Nuevo mánager, misma basura. Este club me da igual quien lo dirija: lo odio.",
-                                         "animo":  -1,
-                                         "likes":  379,
-                                         "compartidos":  27,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754534.141",
-                                         "autor":  "Zubat",
-                                         "usuario":  "zubat_nocturno",
-                                         "texto":  "La antigua directiva ARRUINÓ el club. Años de historia tirados a la basura.",
-                                         "animo":  -1,
-                                         "likes":  226,
-                                         "compartidos":  13,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.9053",
-                                         "autor":  "Jigglypuff",
-                                         "usuario":  "jiggly_canta_goles",
-                                         "texto":  "Ningún patrocinador quiere poner su nombre en nuestra camiseta. ¿Normal? Con esa directiva sí.",
-                                         "animo":  -1,
-                                         "likes":  252,
-                                         "compartidos":  22,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.8845",
-                                         "autor":  "Spearow",
-                                         "usuario":  "spearow_critico",
-                                         "texto":  "Nuevo mánager: elptoboinas. A ver si este no nos roba también.",
-                                         "animo":  -1,
-                                         "likes":  334,
-                                         "compartidos":  24,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.492",
-                                         "autor":  "Vulpix",
-                                         "usuario":  "vulpix_6colas",
-                                         "texto":  "El césped está tan mal que los Diglett hacen hoyos y nadie los tapa.",
-                                         "animo":  -1,
-                                         "likes":  211,
-                                         "compartidos":  16,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.4238",
-                                         "autor":  "Nidoran♀",
-                                         "usuario":  "nidoran_f_socia",
-                                         "texto":  "Las gradas se caen a trozos y los vestuarios huelen a Grimer. ¿En qué se gastaron el dinero?",
-                                         "animo":  -1,
-                                         "likes":  415,
-                                         "compartidos":  14,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.3662",
-                                         "autor":  "Jigglypuff",
-                                         "usuario":  "jiggly_canta_goles",
-                                         "texto":  "Me estafaron con el abono de temporada: lo pagué y cerraron media grada \"por obras\" que nunca hicieron.",
-                                         "animo":  -1,
-                                         "likes":  185,
-                                         "compartidos":  24,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.2163",
-                                         "autor":  "Paras",
-                                         "usuario":  "paras_de_grada",
-                                         "texto":  "Vendieron entradas falsas para el derbi. Mi hijo lloró en la puerta del estadio.",
-                                         "animo":  -1,
-                                         "likes":  362,
-                                         "compartidos":  15,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.1968",
-                                         "autor":  "Pidgey",
-                                         "usuario":  "pidgey_vuela_alto",
-                                         "texto":  "Si alguien de la nueva gestión lee esto: arreglad el estadio y volveremos. Lo prometo.",
-                                         "animo":  -1,
-                                         "likes":  324,
-                                         "compartidos":  27,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     },
-                                     {
-                                         "id":  "1796833754533.0815",
-                                         "autor":  "Mankey",
-                                         "usuario":  "mankey_furioso",
-                                         "texto":  "Llevo 40 años de socia y nunca vi al club tan hundido. Ojalá esto cambie.",
-                                         "animo":  -1,
-                                         "likes":  175,
-                                         "compartidos":  20,
-                                         "temporada":  1,
-                                         "jornada":  1
-                                     }
-                                 ]
-                }
+  "actualizado": "2026-12-10T16:45:45.185Z",
+  "ejemplo": false,
+  "club": {
+    "color": "#d92626",
+    "formacion": "4-3-1-2",
+    "manager": "elptoboinas",
+    "nombre": "Aletico Paniagua",
+    "nombre_auto": false,
+    "nombre_fijo": "Aletico Paniagua",
+    "nombre_juego": "aletico paniagua"
+  },
+  "temporada": 1,
+  "jornada": 6,
+  "proximo_rival": "Atlético Ciudad Verde",
+  "ultimo_partido": {
+    "jornada": 4,
+    "rival": "Inter Orquídea",
+    "marcador": "1-0",
+    "resultado": "V",
+    "supertecnica": null
+  },
+  "racha": {
+    "actual": "V",
+    "n": 1,
+    "ultimos": [
+      "V",
+      "E",
+      "D",
+      "E"
+    ]
+  },
+  "clasificacion": {
+    "e": 2,
+    "equipos": 16,
+    "g": 2,
+    "gc": 9,
+    "gf": 6,
+    "p": 1,
+    "pj": 5,
+    "posicion": 8,
+    "puntos": 8,
+    "top": [
+      {
+        "equipo": "Real Unión Islas Naranja",
+        "pos": 1,
+        "pts": 15,
+        "yo": false
+      },
+      {
+        "equipo": "Unión Celeste",
+        "pos": 2,
+        "pts": 15,
+        "yo": false
+      },
+      {
+        "equipo": "Azafrán FC",
+        "pos": 3,
+        "pts": 12,
+        "yo": false
+      },
+      {
+        "equipo": "SS Carmín",
+        "pos": 4,
+        "pts": 10,
+        "yo": false
+      },
+      {
+        "equipo": "Juventudes Paleta CF",
+        "pos": 5,
+        "pts": 9,
+        "yo": false
+      }
+    ]
+  },
+  "rivales_directos": [
+    {
+      "diferencia": 1,
+      "equipo": "Inter Orquídea",
+      "posicion": 6,
+      "puntos": 9
+    },
+    {
+      "diferencia": 0,
+      "equipo": "Club Pradera",
+      "posicion": 7,
+      "puntos": 8
+    },
+    {
+      "diferencia": -2,
+      "equipo": "Club Escarcha",
+      "posicion": 9,
+      "puntos": 6
+    },
+    {
+      "diferencia": -2,
+      "equipo": "Deportivo Lavanda",
+      "posicion": 10,
+      "puntos": 6
+    }
+  ],
+  "plantilla": [
+    {
+      "baja_jornadas": null,
+      "especie": "Poliwrath",
+      "estado": "ok",
+      "media": 70,
+      "nombre": "Poliwrath",
+      "posicion": "POR",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Seaking",
+      "estado": "ok",
+      "media": 70,
+      "nombre": "Seaking",
+      "posicion": "LI",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Primeape",
+      "estado": "ok",
+      "media": 68,
+      "nombre": "Primeape",
+      "posicion": "DFC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Venusaur",
+      "estado": "ok",
+      "media": 77,
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Arbok",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Arbok",
+      "posicion": "LD",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Magmar",
+      "estado": "ok",
+      "media": 67,
+      "nombre": "Magmar",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Weezing",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Weezing",
+      "posicion": "MCD",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Ninetales",
+      "estado": "ok",
+      "media": 67,
+      "nombre": "Ninetales",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Arcanine",
+      "estado": "ok",
+      "media": 78,
+      "nombre": "Arcanine",
+      "posicion": "MCO",
+      "rareza": "épico",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Charizard",
+      "estado": "ok",
+      "media": 75,
+      "nombre": "Capitán Charizard",
+      "posicion": "DC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Alakazam",
+      "estado": "ok",
+      "media": 75,
+      "nombre": "Alakazam",
+      "posicion": "DC",
+      "rareza": "épico",
+      "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Hypno",
+      "estado": "ok",
+      "media": 64,
+      "nombre": "Hypno",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Kangaskhan",
+      "estado": "ok",
+      "media": 62,
+      "nombre": "Kangaskhan",
+      "posicion": "DC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Onix",
+      "estado": "ok",
+      "media": 61,
+      "nombre": "Onix",
+      "posicion": "LI",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Magneton",
+      "estado": "ok",
+      "media": 64,
+      "nombre": "Magneton",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Exeggutor",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Exeggutor",
+      "posicion": "MCD",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Raichu",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Raichu",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Blastoise",
+      "estado": "ok",
+      "media": 77,
+      "nombre": "Blastoise",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    }
+  ],
+  "enfermeria": [],
+  "economia": {
+    "dinero": 5.03,
+    "sobres": 1
+  },
+  "tramas": [
+    {
+      "id": "debut-liga",
+      "texto": "Debut liguero ante Club Pradera",
+      "estado": "abierta",
+      "origen": "ia"
+    },
+    {
+      "id": "grada-indignada",
+      "texto": "La afición, en pie de guerra con el club",
+      "estado": "abierta",
+      "origen": "ia"
+    }
+  ],
+  "historial": [
+    {
+      "jornada": 5,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Blastoise!"
+    },
+    {
+      "jornada": 4,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizard te envía el informe del partido (1-0)"
+    },
+    {
+      "jornada": 4,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Vileplume… ¿ahora qué hago con ella?»"
+    },
+    {
+      "jornada": 4,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @diglett_bajo_el_cesped: «Vendido Dugtrio. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
+    },
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Raichu!"
+    },
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Vileplume!"
+    },
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Dugtrio!"
+    },
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Weezing!"
+    },
+    {
+      "jornada": 5,
+      "tipo": "previa",
+      "texto": "Previa de la jornada 5 (temporada 1): Casinos Azulona CF"
+    },
+    {
+      "jornada": 4,
+      "tipo": "mercado",
+      "texto": "Golduck vendido: +€540K"
+    },
+    {
+      "jornada": 3,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @weedle_peña: «Me duele ver a Sandslash con otra camiseta.»"
+    },
+    {
+      "jornada": 3,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Sandslash!"
+    },
+    {
+      "jornada": 3,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Tentacruel!"
+    }
+  ],
+  "liga": {
+    "tabla": [
+      {
+        "dg": 17,
+        "equipo": "Real Unión Islas Naranja",
+        "gc": 0,
+        "gf": 17,
+        "pe": 0,
+        "pg": 5,
+        "pj": 5,
+        "pos": 1,
+        "pp": 0,
+        "pts": 15,
+        "yo": false,
+        "forma": [
+          "V",
+          "V",
+          "V",
+          "V",
+          "V"
+        ]
+      },
+      {
+        "dg": 16,
+        "equipo": "Unión Celeste",
+        "gc": 3,
+        "gf": 19,
+        "pe": 0,
+        "pg": 5,
+        "pj": 5,
+        "pos": 2,
+        "pp": 0,
+        "pts": 15,
+        "yo": false,
+        "forma": [
+          "V",
+          "V",
+          "V",
+          "V",
+          "V"
+        ]
+      },
+      {
+        "dg": 6,
+        "equipo": "Azafrán FC",
+        "gc": 5,
+        "gf": 11,
+        "pe": 0,
+        "pg": 4,
+        "pj": 5,
+        "pos": 3,
+        "pp": 1,
+        "pts": 12,
+        "yo": false,
+        "forma": [
+          "V",
+          "D",
+          "V",
+          "V",
+          "V"
+        ]
+      },
+      {
+        "dg": 5,
+        "equipo": "SS Carmín",
+        "gc": 6,
+        "gf": 11,
+        "pe": 1,
+        "pg": 3,
+        "pj": 5,
+        "pos": 4,
+        "pp": 1,
+        "pts": 10,
+        "yo": false,
+        "forma": [
+          "D",
+          "V",
+          "V",
+          "V",
+          "E"
+        ]
+      },
+      {
+        "dg": 5,
+        "equipo": "Juventudes Paleta CF",
+        "gc": 5,
+        "gf": 10,
+        "pe": 0,
+        "pg": 3,
+        "pj": 5,
+        "pos": 5,
+        "pp": 2,
+        "pts": 9,
+        "yo": false,
+        "forma": [
+          "D",
+          "V",
+          "D",
+          "V",
+          "V"
+        ]
+      },
+      {
+        "dg": -2,
+        "equipo": "Inter Orquídea",
+        "gc": 7,
+        "gf": 5,
+        "pe": 0,
+        "pg": 3,
+        "pj": 5,
+        "pos": 6,
+        "pp": 2,
+        "pts": 9,
+        "yo": false,
+        "forma": [
+          "V",
+          "D",
+          "V",
+          "D",
+          "V"
+        ]
+      },
+      {
+        "dg": 3,
+        "equipo": "Club Pradera",
+        "gc": 4,
+        "gf": 7,
+        "pe": 2,
+        "pg": 2,
+        "pj": 5,
+        "pos": 7,
+        "pp": 1,
+        "pts": 8,
+        "yo": false,
+        "forma": [
+          "V",
+          "D",
+          "E",
+          "V",
+          "E"
+        ]
+      },
+      {
+        "dg": -3,
+        "equipo": "Aletico Paniagua",
+        "gc": 9,
+        "gf": 6,
+        "pe": 2,
+        "pg": 2,
+        "pj": 5,
+        "pos": 8,
+        "pp": 1,
+        "pts": 8,
+        "yo": true,
+        "forma": [
+          "V",
+          "V",
+          "E",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "dg": 4,
+        "equipo": "Club Escarcha",
+        "gc": 6,
+        "gf": 10,
+        "pe": 0,
+        "pg": 2,
+        "pj": 5,
+        "pos": 9,
+        "pp": 3,
+        "pts": 6,
+        "yo": false,
+        "forma": [
+          "V",
+          "D",
+          "D",
+          "V",
+          "D"
+        ]
+      },
+      {
+        "dg": -7,
+        "equipo": "Deportivo Lavanda",
+        "gc": 11,
+        "gf": 4,
+        "pe": 0,
+        "pg": 2,
+        "pj": 5,
+        "pos": 10,
+        "pp": 3,
+        "pts": 6,
+        "yo": false,
+        "forma": [
+          "D",
+          "D",
+          "V",
+          "D",
+          "V"
+        ]
+      },
+      {
+        "dg": -5,
+        "equipo": "Atlético Ciudad Verde",
+        "gc": 9,
+        "gf": 4,
+        "pe": 2,
+        "pg": 1,
+        "pj": 5,
+        "pos": 11,
+        "pp": 2,
+        "pts": 5,
+        "yo": false,
+        "forma": [
+          "D",
+          "V",
+          "D",
+          "E",
+          "E"
+        ]
+      },
+      {
+        "dg": -5,
+        "equipo": "Athletic Arena",
+        "gc": 9,
+        "gf": 4,
+        "pe": 2,
+        "pg": 1,
+        "pj": 5,
+        "pos": 12,
+        "pp": 2,
+        "pts": 5,
+        "yo": false,
+        "forma": [
+          "V",
+          "E",
+          "E",
+          "D",
+          "D"
+        ]
+      },
+      {
+        "dg": -11,
+        "equipo": "Fucsia CF",
+        "gc": 16,
+        "gf": 5,
+        "pe": 0,
+        "pg": 1,
+        "pj": 5,
+        "pos": 13,
+        "pp": 4,
+        "pts": 3,
+        "yo": false,
+        "forma": [
+          "D",
+          "V",
+          "D",
+          "D",
+          "D"
+        ]
+      },
+      {
+        "dg": -6,
+        "equipo": "Casinos Azulona CF",
+        "gc": 10,
+        "gf": 4,
+        "pe": 2,
+        "pg": 0,
+        "pj": 5,
+        "pos": 14,
+        "pp": 3,
+        "pts": 2,
+        "yo": false,
+        "forma": [
+          "D",
+          "E",
+          "E",
+          "D",
+          "D"
+        ]
+      },
+      {
+        "dg": -5,
+        "equipo": "Ciudad Plateada CF",
+        "gc": 7,
+        "gf": 2,
+        "pe": 1,
+        "pg": 0,
+        "pj": 5,
+        "pos": 15,
+        "pp": 4,
+        "pts": 1,
+        "yo": false,
+        "forma": [
+          "D",
+          "D",
+          "D",
+          "E",
+          "D"
+        ]
+      },
+      {
+        "dg": -12,
+        "equipo": "Isla Canela Balonpié",
+        "gc": 13,
+        "gf": 1,
+        "pe": 0,
+        "pg": 0,
+        "pj": 5,
+        "pos": 16,
+        "pp": 5,
+        "pts": 0,
+        "yo": false,
+        "forma": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ]
+      }
+    ],
+    "equipos": [
+      {
+        "color": "#d92626",
+        "nombre": "Aletico Paniagua",
+        "yo": true
+      },
+      {
+        "color": "#f97316",
+        "elite": true,
+        "formacion": "4-3-3",
+        "media": 102,
+        "nombre": "Real Unión Islas Naranja",
+        "tipos": [
+          "Volador"
+        ]
+      },
+      {
+        "color": "#1e3a8a",
+        "elite": true,
+        "formacion": "4-3-3",
+        "media": 99,
+        "nombre": "Unión Celeste",
+        "tipos": [
+          "Agua"
+        ]
+      },
+      {
+        "color": "#6b7280",
+        "elite": true,
+        "formacion": "4-2-3-1",
+        "media": 88,
+        "nombre": "Ciudad Plateada CF",
+        "tipos": [
+          "Roca",
+          "Tierra"
+        ]
+      },
+      {
+        "color": "#a21caf",
+        "elite": true,
+        "formacion": "4-3-3",
+        "media": 86,
+        "nombre": "Azafrán FC",
+        "tipos": [
+          "Psíquico",
+          "Fantasma"
+        ]
+      },
+      {
+        "color": "#7c3aed",
+        "elite": true,
+        "formacion": "3-5-2",
+        "media": 90,
+        "nombre": "SS Carmín",
+        "tipos": [
+          "Eléctrico",
+          "Normal"
+        ]
+      },
+      {
+        "color": "#166534",
+        "elite": true,
+        "formacion": "3-5-2",
+        "media": 85,
+        "nombre": "Juventudes Paleta CF",
+        "tipos": [
+          "Normal"
+        ]
+      },
+      {
+        "color": "#b91c1c",
+        "elite": true,
+        "formacion": "4-3-1-2",
+        "media": 70,
+        "nombre": "Isla Canela Balonpié",
+        "tipos": [
+          "Fuego"
+        ]
+      },
+      {
+        "color": "#d97706",
+        "elite": false,
+        "formacion": "4-5-1",
+        "media": 77,
+        "nombre": "Deportivo Lavanda",
+        "tipos": [
+          "Bicho"
+        ]
+      },
+      {
+        "color": "#2563eb",
+        "elite": false,
+        "formacion": "4-1-2-1-2",
+        "media": 81,
+        "nombre": "Fucsia CF",
+        "tipos": [
+          "Dragón",
+          "Volador"
+        ]
+      },
+      {
+        "color": "#059669",
+        "elite": false,
+        "formacion": "5-4-1",
+        "media": 75,
+        "nombre": "Atlético Ciudad Verde",
+        "tipos": [
+          "Psíquico",
+          "Eléctrico"
+        ]
+      },
+      {
+        "color": "#d97706",
+        "elite": false,
+        "formacion": "4-3-3",
+        "media": 76,
+        "nombre": "Casinos Azulona CF",
+        "tipos": [
+          "Planta",
+          "Hada"
+        ]
+      },
+      {
+        "color": "#7c3aed",
+        "elite": false,
+        "formacion": "4-3-3",
+        "media": 84,
+        "nombre": "Inter Orquídea",
+        "tipos": [
+          "Agua",
+          "Hielo"
+        ]
+      },
+      {
+        "color": "#c0392b",
+        "elite": false,
+        "formacion": "3-5-2",
+        "media": 82,
+        "nombre": "Athletic Arena",
+        "tipos": [
+          "Normal",
+          "Psíquico"
+        ]
+      },
+      {
+        "color": "#2563eb",
+        "elite": false,
+        "formacion": "4-5-1",
+        "media": 85,
+        "nombre": "Club Escarcha",
+        "tipos": [
+          "Veneno",
+          "Bicho"
+        ]
+      },
+      {
+        "color": "#059669",
+        "elite": false,
+        "formacion": "5-4-1",
+        "media": 79,
+        "nombre": "Club Pradera",
+        "tipos": [
+          "Tierra",
+          "Roca"
+        ]
+      }
+    ],
+    "resultados": {
+      "jornada": 5,
+      "partidos": [
+        {
+          "local": "Aletico Paniagua",
+          "visitante": "Casinos Azulona CF",
+          "goles_local": 3,
+          "goles_visitante": 2
+        },
+        {
+          "local": "Inter Orquídea",
+          "visitante": "Atlético Ciudad Verde",
+          "goles_local": 1,
+          "goles_visitante": 0
+        },
+        {
+          "local": "Athletic Arena",
+          "visitante": "Fucsia CF",
+          "goles_local": 1,
+          "goles_visitante": 0
+        },
+        {
+          "local": "Club Escarcha",
+          "visitante": "Deportivo Lavanda",
+          "goles_local": 4,
+          "goles_visitante": 0
+        },
+        {
+          "local": "Club Pradera",
+          "visitante": "Isla Canela Balonpié",
+          "goles_local": 2,
+          "goles_visitante": 0
+        },
+        {
+          "local": "Real Unión Islas Naranja",
+          "visitante": "Juventudes Paleta CF",
+          "goles_local": 1,
+          "goles_visitante": 0
+        },
+        {
+          "local": "Unión Celeste",
+          "visitante": "SS Carmín",
+          "goles_local": 2,
+          "goles_visitante": 0
+        },
+        {
+          "local": "Ciudad Plateada CF",
+          "visitante": "Azafrán FC",
+          "goles_local": 0,
+          "goles_visitante": 1
+        }
+      ]
+    },
+    "forma": {
+      "Aletico Paniagua": [
+        "V",
+        "V",
+        "E",
+        "D",
+        "E"
+      ],
+      "Club Pradera": [
+        "V",
+        "D",
+        "E",
+        "V",
+        "E"
+      ],
+      "Real Unión Islas Naranja": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      "Club Escarcha": [
+        "V",
+        "D",
+        "D",
+        "V",
+        "D"
+      ],
+      "Unión Celeste": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      "Athletic Arena": [
+        "V",
+        "E",
+        "E",
+        "D",
+        "D"
+      ],
+      "Ciudad Plateada CF": [
+        "D",
+        "D",
+        "D",
+        "E",
+        "D"
+      ],
+      "Inter Orquídea": [
+        "V",
+        "D",
+        "V",
+        "D",
+        "V"
+      ],
+      "Azafrán FC": [
+        "V",
+        "D",
+        "V",
+        "V",
+        "V"
+      ],
+      "Casinos Azulona CF": [
+        "D",
+        "E",
+        "E",
+        "D",
+        "D"
+      ],
+      "SS Carmín": [
+        "D",
+        "V",
+        "V",
+        "V",
+        "E"
+      ],
+      "Atlético Ciudad Verde": [
+        "D",
+        "V",
+        "D",
+        "E",
+        "E"
+      ],
+      "Juventudes Paleta CF": [
+        "D",
+        "V",
+        "D",
+        "V",
+        "V"
+      ],
+      "Fucsia CF": [
+        "D",
+        "V",
+        "D",
+        "D",
+        "D"
+      ],
+      "Isla Canela Balonpié": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "Deportivo Lavanda": [
+        "D",
+        "D",
+        "V",
+        "D",
+        "V"
+      ]
+    },
+    "siguiente": {
+      "jornada": 6,
+      "partidos": [
+        [
+          "Atlético Ciudad Verde",
+          "Aletico Paniagua"
+        ],
+        [
+          "Fucsia CF",
+          "Casinos Azulona CF"
+        ],
+        [
+          "Deportivo Lavanda",
+          "Inter Orquídea"
+        ],
+        [
+          "Isla Canela Balonpié",
+          "Athletic Arena"
+        ],
+        [
+          "Juventudes Paleta CF",
+          "Club Escarcha"
+        ],
+        [
+          "SS Carmín",
+          "Club Pradera"
+        ],
+        [
+          "Azafrán FC",
+          "Real Unión Islas Naranja"
+        ],
+        [
+          "Ciudad Plateada CF",
+          "Unión Celeste"
+        ]
+      ]
+    }
+  },
+  "fichajes": [
+    {
+      "id": "f-1-realunionislasnaranja-poliwrathagualuchamedia99-367mtentacruelsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Real Unión Islas Naranja",
+      "jugador": "Poliwrath (Agua/Lucha, media 99)",
+      "especie": "Poliwrath",
+      "precio": "€367M. Tentacruel sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Real Unión Islas Naranja ficha a Poliwrath (Agua/Lucha, media 99) por €367M. Tentacruel sale del club."
+    },
+    {
+      "id": "f-1-azafranfc-sandslashtierramedia77-67mdodriosaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Azafrán FC",
+      "jugador": "Sandslash (Tierra, media 77)",
+      "especie": "Sandslash",
+      "precio": "€6,7M. Dodrio sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Azafrán FC ficha a Sandslash (Tierra, media 77) por €6,7M. Dodrio sale del club."
+    },
+    {
+      "id": "f-1-islacanelabalonpie-mrmimepsiquicohadamedia63-520kchanseysaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Isla Canela Balonpié",
+      "jugador": "Mr. Mime (Psíquico/Hada, media 63)",
+      "especie": "Mrmime",
+      "precio": "€520K. Chansey sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Isla Canela Balonpié ficha a Mr. Mime (Psíquico/Hada, media 63) por €520K. Chansey sale del club."
+    },
+    {
+      "id": "f-1-deportivolavanda-alakazampsiquicomedia67-11mcharizardsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Deportivo Lavanda",
+      "jugador": "Alakazam (Psíquico, media 67)",
+      "especie": "Alakazam",
+      "precio": "€1,1M. Charizard sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Deportivo Lavanda ficha a Alakazam (Psíquico, media 67) por €1,1M. Charizard sale del club."
+    },
+    {
+      "id": "f-1-clubescarcha-weepinbellplantavenenomedia76-55mdragonitesaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Club Escarcha",
+      "jugador": "Weepinbell (Planta/Veneno, media 76)",
+      "especie": "Weepinbell",
+      "precio": "€5,5M. Dragonite sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Club Escarcha ficha a Weepinbell (Planta/Veneno, media 76) por €5,5M. Dragonite sale del club."
+    },
+    {
+      "id": "f-1-ciudadplateadacf-pinsirbichomedia79-96mpinsirsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Ciudad Plateada CF",
+      "jugador": "Pinsir (Bicho, media 79)",
+      "especie": "Pinsir",
+      "precio": "€9,6M. Pinsir sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Ciudad Plateada CF ficha a Pinsir (Bicho, media 79) por €9,6M. Pinsir sale del club."
+    },
+    {
+      "id": "f-1-fucsiacf-poliwrathagualuchamedia75-46mkinglersaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Fucsia CF",
+      "jugador": "Poliwrath (Agua/Lucha, media 75)",
+      "especie": "Poliwrath",
+      "precio": "€4,6M. Kingler sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Fucsia CF ficha a Poliwrath (Agua/Lucha, media 75) por €4,6M. Kingler sale del club."
+    },
+    {
+      "id": "f-1-atleticociudadverde-beedrillbichovenenomedia67-11monixsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Atlético Ciudad Verde",
+      "jugador": "Beedrill (Bicho/Veneno, media 67)",
+      "especie": "Beedrill",
+      "precio": "€1,1M. Onix sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Atlético Ciudad Verde ficha a Beedrill (Bicho/Veneno, media 67) por €1,1M. Onix sale del club."
+    },
+    {
+      "id": "f-1-casinosazulonacf-golemrocatierramedia69-16mseadrasaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Casinos Azulona CF",
+      "jugador": "Golem (Roca/Tierra, media 69)",
+      "especie": "Golem",
+      "precio": "€1,6M. Seadra sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
+    },
+    {
+      "id": "f-1-islacanelabalonpie-primeapeluchamedia63-520kmrmimesaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Isla Canela Balonpié",
+      "jugador": "Primeape (Lucha, media 63)",
+      "especie": "Primeape",
+      "precio": "€520K. Mr. Mime sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 4,
+      "texto": "Isla Canela Balonpié ficha a Primeape (Lucha, media 63) por €520K. Mr. Mime sale del club."
+    },
+    {
+      "id": "f-1-fucsiacf-tentacruelaguavenenomedia75-46mpoliwrathsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Fucsia CF",
+      "jugador": "Tentacruel (Agua/Veneno, media 75)",
+      "especie": "Tentacruel",
+      "precio": "€4,6M. Poliwrath sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 4,
+      "texto": "Fucsia CF ficha a Tentacruel (Agua/Veneno, media 75) por €4,6M. Poliwrath sale del club."
+    },
+    {
+      "id": "f-1-interorquidea-blastoiseaguamedia82-166mnidoqueensaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Inter Orquídea",
+      "jugador": "Blastoise (Agua, media 82)",
+      "especie": "Blastoise",
+      "precio": "€16,6M. Nidoqueen sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 4,
+      "texto": "Inter Orquídea ficha a Blastoise (Agua, media 82) por €16,6M. Nidoqueen sale del club."
+    },
+    {
+      "id": "f-1-azafranfc-sandslashtierramedia74-39msandslashsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Azafrán FC",
+      "jugador": "Sandslash (Tierra, media 74)",
+      "especie": "Sandslash",
+      "precio": "€3,9M. Sandslash sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Azafrán FC ficha a Sandslash (Tierra, media 74) por €3,9M. Sandslash sale del club."
+    },
+    {
+      "id": "f-1-islacanelabalonpie-chanseynormalmedia63-520kprimeapesaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Isla Canela Balonpié",
+      "jugador": "Chansey (Normal, media 63)",
+      "especie": "Chansey",
+      "precio": "€520K. Primeape sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Isla Canela Balonpié ficha a Chansey (Normal, media 63) por €520K. Primeape sale del club."
+    },
+    {
+      "id": "f-1-casinosazulonacf-hitmonleeluchamedia69-16mgolemsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Casinos Azulona CF",
+      "jugador": "Hitmonlee (Lucha, media 69)",
+      "especie": "Hitmonlee",
+      "precio": "€1,6M. Golem sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Casinos Azulona CF ficha a Hitmonlee (Lucha, media 69) por €1,6M. Golem sale del club."
+    },
+    {
+      "id": "f-1-clubpradera-marowaktierramedia74-39mfarfetchdsaledelclub",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Club Pradera",
+      "jugador": "Marowak (Tierra, media 74)",
+      "especie": "Marowak",
+      "precio": "€3,9M. Farfetch'd sale del club",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Club Pradera ficha a Marowak (Tierra, media 74) por €3,9M. Farfetch'd sale del club."
+    },
+    {
+      "id": "f-1-azafranfc-sandslash-39m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Azafrán FC",
+      "jugador": "Sandslash",
+      "especie": "Sandslash",
+      "precio": "€3,9M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Azafrán FC ficha a Sandslash (Tierra, media 74) por €3,9M. Sandslash sale del club."
+    },
+    {
+      "id": "f-1-islacanelabalonpie-chansey-520k",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Isla Canela Balonpié",
+      "jugador": "Chansey",
+      "especie": "Chansey",
+      "precio": "€520K",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Isla Canela Balonpié ficha a Chansey (Normal, media 63) por €520K. Primeape sale del club."
+    },
+    {
+      "id": "f-1-casinosazulonacf-hitmonlee-16m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Casinos Azulona CF",
+      "jugador": "Hitmonlee",
+      "especie": "Hitmonlee",
+      "precio": "€1,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Casinos Azulona CF ficha a Hitmonlee (Lucha, media 69) por €1,6M. Golem sale del club."
+    },
+    {
+      "id": "f-1-clubpradera-marowak-39m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Club Pradera",
+      "jugador": "Marowak",
+      "especie": "Marowak",
+      "precio": "€3,9M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 5,
+      "texto": "Club Pradera ficha a Marowak (Tierra, media 74) por €3,9M. Farfetch'd sale del club."
+    },
+    {
+      "id": "f-1-islacanelabalonpie-primeape-520k",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Isla Canela Balonpié",
+      "jugador": "Primeape",
+      "especie": "Primeape",
+      "precio": "€520K",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 4,
+      "texto": "Isla Canela Balonpié ficha a Primeape (Lucha, media 63) por €520K. Mr. Mime sale del club."
+    },
+    {
+      "id": "f-1-fucsiacf-tentacruel-46m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Fucsia CF",
+      "jugador": "Tentacruel",
+      "especie": "Tentacruel",
+      "precio": "€4,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 4,
+      "texto": "Fucsia CF ficha a Tentacruel (Agua/Veneno, media 75) por €4,6M. Poliwrath sale del club."
+    },
+    {
+      "id": "f-1-interorquidea-blastoise-166m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Inter Orquídea",
+      "jugador": "Blastoise",
+      "especie": "Blastoise",
+      "precio": "€16,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 4,
+      "texto": "Inter Orquídea ficha a Blastoise (Agua, media 82) por €16,6M. Nidoqueen sale del club."
+    },
+    {
+      "id": "f-1-nos-poliwrath-21m",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Poliwrath",
+      "especie": "Poliwrath",
+      "precio": "€2,1M",
+      "shiny": false,
+      "posicion": "POR",
+      "media": 61,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Aletico Paniagua ficha a Poliwrath por €2,1M."
+    },
+    {
+      "id": "f-1-nos-arcanine-92m",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Arcanine",
+      "especie": "Arcanine",
+      "precio": "€9,2M",
+      "shiny": false,
+      "posicion": "MCO",
+      "media": 78,
+      "rareza": "épico",
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Aletico Paniagua ficha a Arcanine por €9,2M."
+    },
+    {
+      "id": "f-1-ciudadplateadacf-pinsir-96m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Ciudad Plateada CF",
+      "jugador": "Pinsir",
+      "especie": "Pinsir",
+      "precio": "€9,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Ciudad Plateada CF ficha a Pinsir (Bicho, media 79) por €9,6M. Pinsir sale del club."
+    },
+    {
+      "id": "f-1-fucsiacf-poliwrath-46m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Fucsia CF",
+      "jugador": "Poliwrath",
+      "especie": "Poliwrath",
+      "precio": "€4,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Fucsia CF ficha a Poliwrath (Agua/Lucha, media 75) por €4,6M. Kingler sale del club."
+    },
+    {
+      "id": "f-1-atleticociudadverde-beedrill-11m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Atlético Ciudad Verde",
+      "jugador": "Beedrill",
+      "especie": "Beedrill",
+      "precio": "€1,1M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Atlético Ciudad Verde ficha a Beedrill (Bicho/Veneno, media 67) por €1,1M. Onix sale del club."
+    },
+    {
+      "id": "f-1-casinosazulonacf-golem-16m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Casinos Azulona CF",
+      "jugador": "Golem",
+      "especie": "Golem",
+      "precio": "€1,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
+    },
+    {
+      "id": "f-1-nos-venusaur-77m",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Venusaur",
+      "especie": "Venusaur",
+      "precio": "€7,7M",
+      "shiny": false,
+      "posicion": "DFC",
+      "media": 77,
+      "rareza": "inicial",
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Aletico Paniagua ficha a Venusaur por €7,7M."
+    },
+    {
+      "id": "f-1-realunionislasnaranja-poliwrath-367m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Real Unión Islas Naranja",
+      "jugador": "Poliwrath",
+      "especie": "Poliwrath",
+      "precio": "€367M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Real Unión Islas Naranja ficha a Poliwrath (Agua/Lucha, media 99) por €367M. Tentacruel sale del club."
+    },
+    {
+      "id": "f-1-azafranfc-sandslash-67m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Azafrán FC",
+      "jugador": "Sandslash",
+      "especie": "Sandslash",
+      "precio": "€6,7M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Azafrán FC ficha a Sandslash (Tierra, media 77) por €6,7M. Dodrio sale del club."
+    },
+    {
+      "id": "f-1-islacanelabalonpie-mrmime-520k",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Isla Canela Balonpié",
+      "jugador": "Mr. Mime",
+      "especie": "Mrmime",
+      "precio": "€520K",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Isla Canela Balonpié ficha a Mr. Mime (Psíquico/Hada, media 63) por €520K. Chansey sale del club."
+    },
+    {
+      "id": "f-1-deportivolavanda-alakazam-11m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Deportivo Lavanda",
+      "jugador": "Alakazam",
+      "especie": "Alakazam",
+      "precio": "€1,1M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Deportivo Lavanda ficha a Alakazam (Psíquico, media 67) por €1,1M. Charizard sale del club."
+    },
+    {
+      "id": "f-1-clubescarcha-weepinbell-55m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Club Escarcha",
+      "jugador": "Weepinbell",
+      "especie": "Weepinbell",
+      "precio": "€5,5M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "temporada": 1,
+      "jornada": 2,
+      "texto": "Club Escarcha ficha a Weepinbell (Planta/Veneno, media 76) por €5,5M. Dragonite sale del club."
+    },
+    {
+      "id": "f-1-nos-arbok-862k",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Arbok",
+      "especie": "Arbok",
+      "precio": "€862K",
+      "shiny": false,
+      "posicion": "LD",
+      "media": 65,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "Aletico Paniagua ficha a Arbok por €862K."
+    },
+    {
+      "id": "f-1-nos-onix-414k",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Onix",
+      "especie": "Onix",
+      "precio": "€414K",
+      "shiny": false,
+      "posicion": "LI",
+      "media": 61,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "Aletico Paniagua ficha a Onix por €414K."
+    },
+    {
+      "id": "f-1-nos-primeape-15m",
+      "tipo": "alta",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Primeape",
+      "especie": "Primeape",
+      "precio": "€1,5M",
+      "shiny": false,
+      "posicion": "DFC",
+      "media": 68,
+      "rareza": "común",
+      "temporada": 1,
+      "jornada": 1,
+      "texto": "Aletico Paniagua ficha a Primeape por €1,5M."
+    }
+  ],
+  "aficion": {
+    "termometro": "expectante",
+    "mensajes": [
+      {
+        "animo": 1,
+        "autor": "Spearow",
+        "compartidos": 34,
+        "id": "1796844573513.2603",
+        "jornada": 5,
+        "likes": 165,
+        "temporada": 1,
+        "texto": "Camiseta de Alakazam comprada. No hay más que hablar.",
+        "usuario": "spearow_critico"
+      },
+      {
+        "animo": 1,
+        "autor": "Pikachu",
+        "compartidos": 26,
+        "id": "1796844573512.5042",
+        "jornada": 5,
+        "likes": 161,
+        "temporada": 1,
+        "texto": "¡QUÉ PARTIDO! 1-0. El míster elptoboinas sabe lo que hace.",
+        "usuario": "pika_pika_gol"
+      },
+      {
+        "animo": -1,
+        "autor": "Weedle",
+        "compartidos": 13,
+        "id": "1796843917241.7727",
+        "jornada": 4,
+        "likes": 137,
+        "temporada": 1,
+        "texto": "Me duele ver a Sandslash con otra camiseta.",
+        "usuario": "weedle_peña"
+      },
+      {
+        "animo": 1,
+        "autor": "Diglett",
+        "compartidos": 22,
+        "id": "1796843555181.8367",
+        "jornada": 4,
+        "likes": 116,
+        "temporada": 1,
+        "texto": "La conexión Kangaskhan-Onix es lo mejor de la temporada.",
+        "usuario": "diglett_bajo_el_cesped"
+      },
+      {
+        "animo": -1,
+        "autor": "Caterpie",
+        "compartidos": 27,
+        "id": "1796843555180.9841",
+        "jornada": 4,
+        "likes": 89,
+        "temporada": 1,
+        "texto": "Empate 1-1. Lo mejor que sabe hacer este equipo: aburrir.",
+        "usuario": "caterpie_dice_la_verdad"
+      },
+      {
+        "animo": 1,
+        "autor": "Zorua",
+        "compartidos": 39,
+        "id": "1796843555180.082",
+        "jornada": 4,
+        "likes": 100,
+        "temporada": 1,
+        "texto": "Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas.",
+        "usuario": "zorua_misterioso"
+      },
+      {
+        "animo": 1,
+        "autor": "Nidoran♀",
+        "compartidos": 11,
+        "id": "1796843555179.5752",
+        "jornada": 4,
+        "likes": 91,
+        "temporada": 1,
+        "texto": "Capitán Charizard · Charizard ha ido a saludar a la grada después del partido. Detalles que importan.",
+        "usuario": "nidoran_f_socia"
+      },
+      {
+        "animo": -1,
+        "autor": "Mankey",
+        "compartidos": 30,
+        "id": "1796843555179.4868",
+        "jornada": 4,
+        "likes": 96,
+        "temporada": 1,
+        "texto": "Ni un acomodador. He tardado media hora en encontrar mi asiento.",
+        "usuario": "mankey_furioso"
+      },
+      {
+        "animo": 1,
+        "autor": "Venonat",
+        "compartidos": 16,
+        "id": "1796843555178.6064",
+        "jornada": 4,
+        "likes": 108,
+        "temporada": 1,
+        "texto": "Ese gol de Capitán Charizard · Charizard lo voy a ver 100 veces.",
+        "usuario": "venonat_ojos_al_balon"
+      },
+      {
+        "animo": 0,
+        "autor": "Paras",
+        "compartidos": 24,
+        "id": "1796843555178.2688",
+        "jornada": 4,
+        "likes": 143,
+        "temporada": 1,
+        "texto": "1-1… Hoy el balón no quería entrar #aleticopaniagua",
+        "usuario": "paras_de_grada"
+      },
+      {
+        "animo": 0,
+        "autor": "Weedle",
+        "compartidos": 15,
+        "id": "1796843555172.8396",
+        "jornada": 4,
+        "likes": 82,
+        "temporada": 1,
+        "texto": "Se rumorea que en el vestuario hay un romance… 👀",
+        "usuario": "weedle_peña"
+      },
+      {
+        "animo": -1,
+        "autor": "Spearow",
+        "compartidos": 25,
+        "id": "1796842471777.3997",
+        "jornada": 3,
+        "likes": 99,
+        "temporada": 1,
+        "texto": "¿Vender a Poliwrath? Espero que no sea como con la antigua directiva, que malvendía a todos.",
+        "usuario": "spearow_critico"
+      },
+      {
+        "animo": 1,
+        "autor": "Rattata",
+        "compartidos": 19,
+        "id": "1796842379940.1313",
+        "jornada": 3,
+        "likes": 113,
+        "temporada": 1,
+        "texto": "Kangaskhan y Onix: la sociedad que nos va a dar la liga.",
+        "usuario": "rattata_top_aficion"
+      },
+      {
+        "animo": 1,
+        "autor": "Sandshrew",
+        "compartidos": 22,
+        "id": "1796842379939.9539",
+        "jornada": 3,
+        "likes": 151,
+        "temporada": 1,
+        "texto": "Qué química tienen Kangaskhan y Onix.",
+        "usuario": "sandshrew_desde_siempre"
+      },
+      {
+        "animo": -1,
+        "autor": "Rattata",
+        "compartidos": 22,
+        "id": "1796842379939.7444",
+        "jornada": 3,
+        "likes": 75,
+        "temporada": 1,
+        "texto": "Esa defensa hoy era un colador. 0-5.",
+        "usuario": "rattata_top_aficion"
+      },
+      {
+        "animo": -1,
+        "autor": "Caterpie",
+        "compartidos": 16,
+        "id": "1796841291424.1917",
+        "jornada": 2,
+        "likes": 65,
+        "temporada": 1,
+        "texto": "Empatar 1-1 contra ese rival es como perder.",
+        "usuario": "caterpie_dice_la_verdad"
+      },
+      {
+        "animo": 1,
+        "autor": "Rattata",
+        "compartidos": 29,
+        "id": "1796841291423.8972",
+        "jornada": 2,
+        "likes": 119,
+        "temporada": 1,
+        "texto": "Golduck es el mejor fichaje que ha hecho este club en años.",
+        "usuario": "rattata_top_aficion"
+      },
+      {
+        "animo": -1,
+        "autor": "Meowth",
+        "compartidos": 30,
+        "id": "1796841291423.3313",
+        "jornada": 2,
+        "likes": 157,
+        "temporada": 1,
+        "texto": "El césped parece un campo de patatas. Así no hay quien juegue al toque.",
+        "usuario": "meowth_abonado"
+      },
+      {
+        "animo": 0,
+        "autor": "Diglett",
+        "compartidos": 18,
+        "id": "1796841291422.931",
+        "jornada": 2,
+        "likes": 73,
+        "temporada": 1,
+        "texto": "1-1. Faltó gol, elptoboinas. Hay que buscar un delantero.",
+        "usuario": "diglett_bajo_el_cesped"
+      },
+      {
+        "id": "1796833754534.6865",
+        "autor": "Pidgey",
+        "usuario": "pidgey_vuela_alto",
+        "texto": "Malvendieron a nuestros mejores jugadores por cuatro duros. Vergüenza.",
+        "animo": -1,
+        "likes": 326,
+        "compartidos": 20,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754534.3848",
+        "autor": "Caterpie",
+        "usuario": "caterpie_dice_la_verdad",
+        "texto": "Nuevo mánager, misma basura. Este club me da igual quien lo dirija: lo odio.",
+        "animo": -1,
+        "likes": 379,
+        "compartidos": 27,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754534.141",
+        "autor": "Zubat",
+        "usuario": "zubat_nocturno",
+        "texto": "La antigua directiva ARRUINÓ el club. Años de historia tirados a la basura.",
+        "animo": -1,
+        "likes": 226,
+        "compartidos": 13,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.9053",
+        "autor": "Jigglypuff",
+        "usuario": "jiggly_canta_goles",
+        "texto": "Ningún patrocinador quiere poner su nombre en nuestra camiseta. ¿Normal? Con esa directiva sí.",
+        "animo": -1,
+        "likes": 252,
+        "compartidos": 22,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.8845",
+        "autor": "Spearow",
+        "usuario": "spearow_critico",
+        "texto": "Nuevo mánager: elptoboinas. A ver si este no nos roba también.",
+        "animo": -1,
+        "likes": 334,
+        "compartidos": 24,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.492",
+        "autor": "Vulpix",
+        "usuario": "vulpix_6colas",
+        "texto": "El césped está tan mal que los Diglett hacen hoyos y nadie los tapa.",
+        "animo": -1,
+        "likes": 211,
+        "compartidos": 16,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.4238",
+        "autor": "Nidoran♀",
+        "usuario": "nidoran_f_socia",
+        "texto": "Las gradas se caen a trozos y los vestuarios huelen a Grimer. ¿En qué se gastaron el dinero?",
+        "animo": -1,
+        "likes": 415,
+        "compartidos": 14,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.3662",
+        "autor": "Jigglypuff",
+        "usuario": "jiggly_canta_goles",
+        "texto": "Me estafaron con el abono de temporada: lo pagué y cerraron media grada \"por obras\" que nunca hicieron.",
+        "animo": -1,
+        "likes": 185,
+        "compartidos": 24,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.2163",
+        "autor": "Paras",
+        "usuario": "paras_de_grada",
+        "texto": "Vendieron entradas falsas para el derbi. Mi hijo lloró en la puerta del estadio.",
+        "animo": -1,
+        "likes": 362,
+        "compartidos": 15,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.1968",
+        "autor": "Pidgey",
+        "usuario": "pidgey_vuela_alto",
+        "texto": "Si alguien de la nueva gestión lee esto: arreglad el estadio y volveremos. Lo prometo.",
+        "animo": -1,
+        "likes": 324,
+        "compartidos": 27,
+        "temporada": 1,
+        "jornada": 1
+      },
+      {
+        "id": "1796833754533.0815",
+        "autor": "Mankey",
+        "usuario": "mankey_furioso",
+        "texto": "Llevo 40 años de socia y nunca vi al club tan hundido. Ojalá esto cambie.",
+        "animo": -1,
+        "likes": 175,
+        "compartidos": 20,
+        "temporada": 1,
+        "jornada": 1
+      }
+    ]
+  }
 }
