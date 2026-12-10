@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:50:16.234Z",
+  "actualizado": "2026-12-10T17:50:24.297Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -215,12 +215,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Alakazam",
+      "especie": "Squirtle_gavi",
       "estado": "ok",
-      "media": 75,
-      "nombre": "Alakazam",
+      "media": 76,
+      "nombre": "Squirtle_gavi",
       "posicion": "DC",
-      "rareza": "épico",
+      "rareza": "común",
       "shiny": false,
       "titular": true
     },
@@ -232,17 +232,6 @@
       "nombre": "Blastoise",
       "posicion": "DFC",
       "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Squirtle_gavi",
-      "estado": "ok",
-      "media": 76,
-      "nombre": "Squirtle_gavi",
-      "posicion": "DC",
-      "rareza": "común",
       "shiny": false,
       "titular": false
     },
@@ -314,12 +303,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Absol_lucasetos",
+      "especie": "Alakazam",
       "estado": "ok",
-      "media": 69,
-      "nombre": "Absol_lucasetos",
+      "media": 75,
+      "nombre": "Alakazam",
       "posicion": "DC",
-      "rareza": "común",
+      "rareza": "épico",
       "shiny": false,
       "titular": false
     }
@@ -344,6 +333,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Onix… ¿ahora qué hago con ella?»"
+    },
     {
       "jornada": 8,
       "tipo": "fichaje",
@@ -413,11 +407,6 @@
       "jornada": 8,
       "tipo": "mercado",
       "texto": "Golem vendido: +€300K"
-    },
-    {
-      "jornada": 7,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @jiggly_canta_goles: «¿Vender a Golem? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
     }
   ],
   "liga": {
