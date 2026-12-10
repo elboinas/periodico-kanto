@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:05:20.953Z",
+  "actualizado": "2026-12-10T17:22:05.632Z",
   "noticias": [
+    {
+      "id": "nk-20261210-jornada_liga-177t864",
+      "fecha": "2026-12-10T17:22:05.627Z",
+      "jornada": 7,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 7",
+        "Deportivo Lavanda"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Atlético Ciudad Verde 0-2 Deportivo Lavanda | Casinos Azulona CF 3-1 Isla Canela Balonpié | Inter Orquídea 1-3 Juventudes Paleta CF | Athletic Arena 0-1 SS Carmín | Club Escarcha 1-1 Azafrán FC | Club Pradera 0-0 Ciudad Plateada CF | Real Unión Islas Naranja 2-2 Unión Celeste"
+      },
+      "titular": "Así fue la jornada 7 en el resto de la liga",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 19 puntos; el Isla Canela Balonpié cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 7: Atlético Ciudad Verde 0-2 Deportivo Lavanda; Casinos Azulona CF 3-1 Isla Canela Balonpié; Inter Orquídea 1-3 Juventudes Paleta CF; Athletic Arena 0-1 SS Carmín; Club Escarcha 1-1 Azafrán FC; Club Pradera 0-0 Ciudad Plateada CF; Real Unión Islas Naranja 2-2 Unión Celeste.",
+        "El golpe de la jornada lo dio el Deportivo Lavanda, que no dejó opción al Atlético Ciudad Verde. Hubo 3 empates en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Real Unión Islas Naranja suma 19 puntos (6V 1E 0D, +18 de diferencia de goles). Abajo, el Isla Canela Balonpié es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
     {
       "id": "nk-20261210-vt8u68",
       "fecha": "2026-12-10T17:04:45.814Z",
