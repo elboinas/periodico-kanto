@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:05:09.589Z",
+  "actualizado": "2026-12-10T17:05:14.694Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -324,6 +324,11 @@
   "historial": [
     {
       "jornada": 6,
+      "tipo": "aficion",
+      "texto": "2 mensaje(s) nuevo(s) de la afición: @oddish_curva_sur: «0-1. ¿Alguien sabe qué ha pasado en la segunda parte? Porque yo no.» · @mankey_furioso: «Las fotos de Dugtrio shiny están arrasando en las rede"
+    },
+    {
+      "jornada": 6,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Fearow"
     },
@@ -391,11 +396,6 @@
       "jornada": 4,
       "tipo": "resultado",
       "texto": "note · Capitán Charizard te envía el informe del partido (1-0)"
-    },
-    {
-      "jornada": 4,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Vileplume… ¿ahora qué hago con ella?»"
     }
   ],
   "liga": {
