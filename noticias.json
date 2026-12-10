@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T16:46:10.904Z",
+  "actualizado": "2026-12-10T16:47:36.564Z",
   "noticias": [
+    {
+      "id": "nk-20261210-gsscbr",
+      "fecha": "2026-12-10T16:47:31.777Z",
+      "jornada": 5,
+      "seccion": "mercado",
+      "titular": "Así es Charizard, el nuevo fichaje",
+      "subtitulo": "La afición ya sueña con ver a Charizard sobre el césped en la próxima jornada.",
+      "cuerpo": [
+        "▸ Nombre: Charizard.",
+        "▸ Tipo: Fuego.",
+        "Qué aporta. Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Fuego a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Charizard se suma a un vestuario en el que ya brillan Arcanine, Blastoise y Venusaur."
+      ],
+      "pokemon_protagonista": "Charizard",
+      "tipo_elemental": "fuego",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Fuego",
+        "Charizard"
+      ],
+      "formato": "perfil",
+      "antetitulo": "Perfil",
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Charizard!"
+      }
+    },
     {
       "id": "nk-20261210-1f9ksh7",
       "fecha": "2026-12-10T16:45:39.766Z",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T16:46:10.906Z",
+  "actualizado": "2026-12-10T16:47:36.567Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -127,12 +127,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Primeape",
+      "especie": "Blastoise",
       "estado": "ok",
-      "media": 68,
-      "nombre": "Primeape",
+      "media": 77,
+      "nombre": "Blastoise",
       "posicion": "DFC",
-      "rareza": "común",
+      "rareza": "inicial",
       "shiny": false,
       "titular": true
     },
@@ -292,11 +292,33 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Blastoise",
+      "especie": "Primeape",
       "estado": "ok",
-      "media": 77,
-      "nombre": "Blastoise",
+      "media": 68,
+      "nombre": "Primeape",
       "posicion": "DFC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Charizard",
+      "estado": "ok",
+      "media": 76,
+      "nombre": "Charizard",
+      "posicion": "DC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Charizard",
+      "estado": "ok",
+      "media": 73,
+      "nombre": "Charizard",
+      "posicion": "DC",
       "rareza": "inicial",
       "shiny": false,
       "titular": false
@@ -305,7 +327,7 @@
   "enfermeria": [],
   "economia": {
     "dinero": 5.03,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -322,6 +344,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 5,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Charizard!"
+    },
     {
       "jornada": 5,
       "tipo": "sobre",
@@ -391,11 +418,6 @@
       "jornada": 5,
       "tipo": "previa",
       "texto": "Previa de la jornada 5 (temporada 1): Casinos Azulona CF"
-    },
-    {
-      "jornada": 4,
-      "tipo": "mercado",
-      "texto": "Golduck vendido: +€540K"
     }
   ],
   "liga": {
