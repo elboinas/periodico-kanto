@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      3.3.1
+// @version      3.4.0
 // @require      https://elboinas.github.io/periodico-kanto/herramientas/instantanea.js
 // @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
 // @match        https://pokesoccer.com/*
@@ -290,8 +290,42 @@
       crudo[k] = s; estado[k] = d; ultimo = d;
       if (habia) detectar(previo, d).forEach(function (e) { publicar(e); });
       // diferido: en la primera lectura el resto del script aún no ha arrancado
+      if (!habia) setTimeout(ponerseAlDia.bind(null, d), 3000);
       setTimeout(previaSiToca.bind(null, d), 4000);
     }
+  }
+
+  // Al arrancar: si se jugaron partidos con el script apagado, los publica ahora.
+  // Compara el guardado con lo último que tiene publicado el periódico.
+  function ponerseAlDia(d) {
+    if (!d || !d.league) return;
+    var url = 'https://' + cfg.repo.split('/')[0] + '.github.io/' + cfg.repo.split('/')[1] + '/partida.json?' + Date.now();
+    fetch(url, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (web) {
+      var w = (web && web.clasificacion) || {};
+      var yo = miIndice(d);
+      var f = (d.league.table || [])[yo] || {};
+      if ((web.temporada || 1) !== (d.league.season || 1)) return; // cambio de temporada: no adivinamos
+      var falta = (f.pj || 0) - (w.pj || 0);
+      if (falta === 1) {
+        var gf = (f.gf || 0) - (w.gf || 0), gc = (f.gc || 0) - (w.gc || 0);
+        var j = (w.pj || 0) + 1;
+        var rival = rivalDeJornada(d, j - 1);
+        var res = gf > gc ? 'Victoria' : gf < gc ? 'Derrota' : 'Empate';
+        publicar({
+          tipo: 'resultado',
+          texto: res + ' ' + gf + '-' + gc + (rival ? ' contra ' + rival : '') + ' en la jornada ' + j,
+          jornada: j,
+          datos: { marcador: gf + '-' + gc, rival: rival }
+        });
+      } else if (falta > 1) {
+        publicar({
+          tipo: 'otro',
+          texto: 'Se han disputado ' + falta + ' jornadas: ' + ((f.g || 0) - (w.g || 0)) + ' victorias, ' +
+            ((f.e || 0) - (w.e || 0)) + ' empates y ' + ((f.p || 0) - (w.p || 0)) + ' derrotas',
+          jornada: d.league.round || falta
+        });
+      }
+    }).catch(function () { /* sin conexión: ya se publicará con el siguiente cambio */ });
   }
 
   // Previa automática: una por jornada (publicar() no repite el mismo texto + jornada)
