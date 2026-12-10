@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:51:00.032Z",
+  "actualizado": "2026-12-10T17:51:14.375Z",
   "noticias": [
+    {
+      "id": "nk-20261210-ymzqog",
+      "fecha": "2026-12-10T17:51:01.744Z",
+      "jornada": 8,
+      "seccion": "portada",
+      "titular": "El míster elptoboinas, sobre Ditto: «Es el fruto del trabajo diario en la ciudad deportiva»",
+      "subtitulo": "Lo que se dijo en la sala de prensa tras la noticia del día.",
+      "cuerpo": [
+        "Comparecencia breve y sin rodeos. Preguntado por la actualidad del club, el míster elptoboinas fue claro: «Es el fruto del trabajo diario en la ciudad deportiva».",
+        "La evolución de Venusaur en Ditto supone un salto cualitativo para el equipo, que aportará el carácter del tipo Normal a la plantilla.",
+        "Sobre lo que viene, el míster elptoboinas no quiso mojarse: «Partido a partido».",
+        "Ditto se suma a un vestuario en el que ya brillan FRIGOADRI, Venusaur y SERENA."
+      ],
+      "pokemon_protagonista": "Ditto",
+      "tipo_elemental": "normal",
+      "urgencia": "alta",
+      "tipo_evento": "evolucion",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Normal",
+        "Ditto"
+      ],
+      "formato": "declaraciones",
+      "antetitulo": "Declaraciones",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Venusaur ha evolucionado a Ditto"
+      }
+    },
     {
       "id": "nk-20261210-mercado_liga-57w3lv",
       "fecha": "2026-12-10T17:51:00.027Z",

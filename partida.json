@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:51:05.671Z",
+  "actualizado": "2026-12-10T17:51:14.378Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -127,13 +127,24 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Venusaur",
+      "especie": "Ditto",
       "estado": "ok",
       "media": 80,
-      "nombre": "Venusaur",
+      "nombre": "Ditto",
       "posicion": "DFC",
       "rareza": "inicial",
       "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Aggron_frigoadri",
+      "estado": "ok",
+      "media": 90,
+      "nombre": "FRIGOADRI",
+      "posicion": "DFC",
+      "rareza": "común",
+      "shiny": true,
       "titular": true
     },
     {
@@ -171,12 +182,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Venusaur",
+      "especie": "Ditto",
       "estado": "ok",
       "media": 66,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
+      "nombre": "Ditto",
+      "posicion": "LIB",
+      "rareza": "común",
       "shiny": true,
       "titular": true
     },
@@ -324,6 +335,11 @@
   "historial": [
     {
       "jornada": 8,
+      "tipo": "evolucion",
+      "texto": "Venusaur ha evolucionado a Ditto"
+    },
+    {
+      "jornada": 8,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «No entiendo la venta de Ninetales. Explicaciones, elptoboinas.»"
     },
@@ -391,11 +407,6 @@
       "jornada": 8,
       "tipo": "otro",
       "texto": "note · Capitán Charizar, mejor jugador del partido"
-    },
-    {
-      "jornada": 9,
-      "tipo": "previa",
-      "texto": "Previa de la jornada 9 (temporada 1): Isla Canela Balonpié"
     }
   ],
   "liga": {
