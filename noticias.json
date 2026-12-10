@@ -1,7 +1,108 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:12:50.139Z",
+  "actualizado": "2026-12-10T18:29:23.566Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1wz3972",
+      "fecha": "2026-12-10T18:29:11.736Z",
+      "jornada": 10,
+      "seccion": "cronicas",
+      "titular": "El 1-0 ante Juventudes Paleta CF, en números",
+      "subtitulo": "Todo lo que hay que saber, de un vistazo.",
+      "cuerpo": [
+        "▸ Resultado: 1-0 ante Juventudes Paleta CF.",
+        "▸ Jornada: 10.",
+        "▸ Clasificación: 6º con 18 puntos.",
+        "▸ Próximo rival: SS Carmín.",
+        "Con estos tres puntos, el equipo afronta la jornada 11 con la moral por las nubes."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "1-0",
+      "supertecnica": null,
+      "rival": "Juventudes Paleta CF",
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Normal",
+        "Juventudes Paleta CF"
+      ],
+      "formato": "datos",
+      "antetitulo": "En datos",
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Victoria 1-0 contra Juventudes Paleta CF en la jornada 10"
+      }
+    },
+    {
+      "id": "nk-20261210-jornada_liga-19waekx",
+      "fecha": "2026-12-10T18:29:23.565Z",
+      "jornada": 10,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 10",
+        "Unión Celeste"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "SS Carmín 1-0 Isla Canela Balonpié | Azafrán FC 3-0 Deportivo Lavanda | Ciudad Plateada CF 1-1 Fucsia CF | Unión Celeste 5-0 Atlético Ciudad Verde | Real Unión Islas Naranja 4-0 Casinos Azulona CF | Club Pradera 2-3 Inter Orquídea | Club Escarcha 1-0 Athletic Arena"
+      },
+      "titular": "Jornada 10: el Unión Celeste arrolla al Atlético Ciudad Verde (5-0)",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 28 puntos; el Isla Canela Balonpié cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 10: SS Carmín 1-0 Isla Canela Balonpié; Azafrán FC 3-0 Deportivo Lavanda; Ciudad Plateada CF 1-1 Fucsia CF; Unión Celeste 5-0 Atlético Ciudad Verde; Real Unión Islas Naranja 4-0 Casinos Azulona CF; Club Pradera 2-3 Inter Orquídea; Club Escarcha 1-0 Athletic Arena.",
+        "El golpe de la jornada lo dio el Unión Celeste, que no dejó opción al Atlético Ciudad Verde. Hubo 1 empate en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Real Unión Islas Naranja suma 28 puntos (9V 1E 0D, +26 de diferencia de goles). Abajo, el Isla Canela Balonpié es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261210-mercado_liga-mw3g2b",
+      "fecha": "2026-12-10T18:29:23.566Z",
+      "jornada": 11,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Chansey",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Deportivo Lavanda",
+        "Athletic Arena"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Deportivo Lavanda ficha a Gengar (Fantasma/Veneno, media 63) por €520K. Gengar sale del club. | Athletic Arena ficha a Chansey (Normal, media 82) por €16,6M. Venusaur sale del club."
+      },
+      "formato": "claves",
+      "antetitulo": "Las claves",
+      "titular": "Baile de fichajes: 2 caras nuevas en la liga",
+      "subtitulo": "Quién llega, a dónde y por cuánto: el mercado de la jornada, al detalle.",
+      "cuerpo": [
+        "Tres apuntes del mercado de la liga.",
+        "1. La operación más cara: Chansey (Normal, media 82) al Athletic Arena por €16,6M. Venusaur sale del club.",
+        "2. Nadie quiere quedarse atrás: 2 clubes han movido ficha.",
+        "3. El más activo: el Deportivo Lavanda, con 1 incorporación."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261210-v79a2w",
       "fecha": "2026-12-10T18:12:35.750Z",
