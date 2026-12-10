@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:23:37.290Z",
+  "actualizado": "2026-12-10T17:26:07.918Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1tgucjh",
+      "fecha": "2026-12-10T17:25:55.775Z",
+      "jornada": 8,
+      "seccion": "rumores",
+      "titular": "Mercado: Golem vendido: +€300K",
+      "subtitulo": "Lo contamos en dos líneas.",
+      "cuerpo": [
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Ampliaremos."
+      ],
+      "pokemon_protagonista": "Golem",
+      "tipo_elemental": "roca",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Roca",
+        "Golem"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Golem vendido: +€300K"
+      }
+    },
     {
       "id": "nk-20261210-yz755c",
       "fecha": "2026-12-10T17:23:29.743Z",
