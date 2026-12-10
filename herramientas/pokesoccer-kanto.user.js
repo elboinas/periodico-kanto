@@ -1,9 +1,11 @@
 // ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      3.5.0
-// @require      https://elboinas.github.io/periodico-kanto/herramientas/instantanea.js
-// @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
+// @version      3.6.0
+// @require      __PAGINAS__/herramientas/instantanea.js
+// @downloadURL  __PAGINAS__/herramientas/pokesoccer-kanto.user.js
+// @updateURL    __PAGINAS__/herramientas/pokesoccer-kanto.user.js
+// @description  Lee tu partida de PokéSoccer (resultados, fichajes, sobres, afición…) y la publica sola en tu Periódico de Kanto (__REPO__).
 // @match        https://pokesoccer.com/*
 // @match        https://*.pokesoccer.com/*
 // @grant        GM_xmlhttpRequest
@@ -34,7 +36,8 @@
  * Además observa el aviso emergente #toast de la web (por si el juego avisa
  * de algo que no se refleja en el guardado).
  *
- * Configuración: menú de Tampermonkey → "Kanto: configurar webhook".
+ * Configuración: menú de Tampermonkey → "Kanto: pegar token de GitHub" (y, si hiciera falta,
+ * "Kanto: cambiar el repositorio del periódico").
  * Modo "automático" (por defecto): publica solo, sin preguntar. Se puede cambiar a "confirmar" en el menú.
  */
 (function () {
@@ -45,7 +48,8 @@
 
   var cfg = {
     token: GM_getValue('token', ''),          // token de GitHub: publicación directa, sin Artifex
-    repo: GM_getValue('repo', 'elboinas/periodico-kanto'),
+    // Al publicar la web, GitHub Actions escribe aquí el repositorio de cada copia de la plantilla
+    repo: GM_getValue('repo', '') || (/^__/.test('__REPO__') ? '' : '__REPO__'),
     webhook: GM_getValue('webhook', ''),
     clave: GM_getValue('clave', ''),
     modo: GM_getValue('modo', 'automatico') // 'confirmar' | 'automatico'
@@ -57,6 +61,15 @@
     cfg.token = t.trim();
     GM_setValue('token', cfg.token);
     pastilla(cfg.token ? 'Token guardado: publicaré directamente en GitHub' : 'Token borrado');
+  });
+  GM_registerMenuCommand('Kanto: cambiar el repositorio del periódico', function () {
+    var r = prompt('Repositorio de GitHub de tu periódico (usuario/repositorio). Vacío = el de esta instalación:', cfg.repo);
+    if (r === null) return;
+    r = r.trim().replace(/^https?:\/\/github\.com\//, '').replace(/\/+$/, '');
+    if (r && !/^[\w.-]+\/[\w.-]+$/.test(r)) return pastilla('Formato no válido: escribe usuario/repositorio');
+    GM_setValue('repo', r);
+    cfg.repo = r || (/^__/.test('__REPO__') ? '' : '__REPO__');
+    pastilla(cfg.repo ? 'Publicaré en ' + cfg.repo : 'Sin repositorio configurado');
   });
   GM_registerMenuCommand('Kanto: configurar webhook', function () {
     var w = prompt('URL del webhook de Artifex:', cfg.webhook);
@@ -290,7 +303,8 @@
   // Compara el guardado con lo último que tiene publicado el periódico.
   function ponerseAlDia(d) {
     if (!d || !d.league) return;
-    var url = 'https://' + cfg.repo.split('/')[0] + '.github.io/' + cfg.repo.split('/')[1] + '/partida.json?' + Date.now();
+    if (!cfg.repo) return;
+    var url = 'https://' + cfg.repo.split('/')[0].toLowerCase() + '.github.io/' + cfg.repo.split('/')[1] + '/partida.json?' + Date.now();
     fetch(url, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (web) {
       var w = (web && web.clasificacion) || {};
       var yo = miIndice(d);
@@ -364,6 +378,7 @@
 
   function enviar(e) {
     if (!cfg.webhook && !cfg.token) { pastilla('Pega primero tu token de GitHub (menú de Tampermonkey → Kanto: pegar token).'); return; }
+    if (!cfg.webhook && !cfg.repo) { pastilla('No sé cuál es tu periódico: menú de Tampermonkey → Kanto: cambiar el repositorio del periódico.'); return; }
     var ev = {
       version: 1,
       origen: location.hostname,
