@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T16:46:06.825Z",
+  "actualizado": "2026-12-10T16:46:10.906Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -324,6 +324,11 @@
   "historial": [
     {
       "jornada": 5,
+      "tipo": "sobre",
+      "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
+    },
+    {
+      "jornada": 5,
       "tipo": "resultado",
       "texto": "Victoria 3-2 contra Casinos Azulona CF en la jornada 5"
     },
@@ -391,11 +396,6 @@
       "jornada": 4,
       "tipo": "mercado",
       "texto": "Golduck vendido: +€540K"
-    },
-    {
-      "jornada": 3,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @weedle_peña: «Me duele ver a Sandslash con otra camiseta.»"
     }
   ],
   "liga": {
