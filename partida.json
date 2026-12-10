@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:29:54.141Z",
+  "actualizado": "2026-12-10T18:30:19.578Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -138,6 +138,17 @@
     },
     {
       "baja_jornadas": null,
+      "especie": "Aggron_frigoadri",
+      "estado": "ok",
+      "media": 90,
+      "nombre": "FRIGOADRI",
+      "posicion": "DFC",
+      "rareza": "común",
+      "shiny": true,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
       "especie": "Umbreon_celeste",
       "estado": "ok",
       "media": 80,
@@ -145,6 +156,17 @@
       "posicion": "LD",
       "rareza": "común",
       "shiny": false,
+      "titular": true
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Gardevoir_folana",
+      "estado": "ok",
+      "media": 66,
+      "nombre": "Gardevoir_folana",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": true,
       "titular": true
     },
     {
@@ -160,24 +182,13 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Aggron_frigoadri",
+      "especie": "Magmar",
       "estado": "ok",
-      "media": 90,
-      "nombre": "FRIGOADRI",
-      "posicion": "DFC",
-      "rareza": "común",
-      "shiny": true,
-      "titular": true
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Gardevoir_folana",
-      "estado": "ok",
-      "media": 66,
-      "nombre": "Gardevoir_folana",
+      "media": 67,
+      "nombre": "Magmar",
       "posicion": "MC",
       "rareza": "común",
-      "shiny": true,
+      "shiny": false,
       "titular": true
     },
     {
@@ -231,17 +242,6 @@
       "media": 76,
       "nombre": "Squirtle_gavi",
       "posicion": "DC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Magmar",
-      "estado": "ok",
-      "media": 67,
-      "nombre": "Magmar",
-      "posicion": "MC",
       "rareza": "común",
       "shiny": false,
       "titular": false
@@ -311,6 +311,28 @@
       "rareza": "inicial",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Blastoise",
+      "estado": "ok",
+      "media": 70,
+      "nombre": "Blastoise",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Venusaur",
+      "estado": "ok",
+      "media": 72,
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [
@@ -321,7 +343,7 @@
   ],
   "economia": {
     "dinero": 25.52,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -350,6 +372,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 10,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Blastoise!"
+    },
     {
       "jornada": 11,
       "tipo": "previa",
@@ -419,11 +446,6 @@
       "jornada": 9,
       "tipo": "aficion",
       "texto": "6 mensaje(s) nuevo(s) de la afición: @zorua_misterioso: «Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas.» · @caterpie_dice_la_verdad: «El rival jugaba con los ojos cerrados."
-    },
-    {
-      "jornada": 10,
-      "tipo": "previa",
-      "texto": "Previa de la jornada 10 (temporada 1): Juventudes Paleta CF"
     }
   ],
   "liga": {

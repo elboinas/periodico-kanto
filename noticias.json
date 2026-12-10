@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:29:54.138Z",
+  "actualizado": "2026-12-10T18:30:19.574Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1itkeph",
+      "fecha": "2026-12-10T18:30:13.786Z",
+      "jornada": 10,
+      "seccion": "mercado",
+      "titular": "Perfil: Blastoise, nuevo inquilino del vestuario",
+      "subtitulo": "El cuerpo técnico celebra una incorporación que aporta el músculo de tipo Agua al once titular.",
+      "cuerpo": [
+        "▸ Nombre: Blastoise.",
+        "▸ Tipo: Agua.",
+        "Qué aporta. Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Agua a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Blastoise se suma a un vestuario en el que ya brillan FRIGOADRI, SERENA y Folana."
+      ],
+      "pokemon_protagonista": "Blastoise",
+      "tipo_elemental": "agua",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Agua",
+        "Blastoise"
+      ],
+      "formato": "perfil",
+      "antetitulo": "Perfil",
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Blastoise!"
+      }
+    },
     {
       "id": "nk-previa-t1-j11",
       "fecha": "2026-12-10T18:29:54.137Z",
