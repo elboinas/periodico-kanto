@@ -1,7 +1,44 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:22:19.734Z",
+  "actualizado": "2026-12-10T17:22:25.202Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j8",
+      "fecha": "2026-12-10T17:22:25.202Z",
+      "jornada": 8,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "bicho",
+      "urgencia": "media",
+      "pokemon_protagonista": "Arcanine",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Deportivo Lavanda",
+      "etiquetas": [
+        "Previa",
+        "Jornada 8",
+        "Deportivo Lavanda",
+        "Arcanine",
+        "Blastoise"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 8 (temporada 1): Deportivo Lavanda"
+      },
+      "titular": "Previa J8: Aletico Paniagua – Deportivo Lavanda, duelo de máxima igualdad",
+      "subtitulo": "A domicilio y con Arcanine y Blastoise como estandartes, ante un rival de media 77 y tipo Bicho.",
+      "cuerpo": [
+        "Llega la jornada 8 y el Aletico Paniagua viaja para medirse al Deportivo Lavanda. Los nuestros son 8º con 9 puntos, y el rival, 9º con 9.",
+        "El Deportivo Lavanda es un bloque de tipo Bicho que forma con un 4-5-1 y una media de 77, 6 puntos por encima de nuestro once titular (71).",
+        "La responsabilidad recae sobre Arcanine (MCO, 78) y Blastoise (DFC, 77). La enfermería está vacía: el míster tiene a todos disponibles.",
+        "La afición espera señales. El partido puede inclinar la balanza hacia un lado u otro.",
+        "En el resto de la jornada destacan el Isla Canela Balonpié – Fucsia CF y el Juventudes Paleta CF – Atlético Ciudad Verde."
+      ],
+      "formato": "cronica",
+      "antetitulo": "Previa",
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261210-hkzfgv",
       "fecha": "2026-12-10T17:21:47.752Z",

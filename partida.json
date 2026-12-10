@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:22:19.737Z",
+  "actualizado": "2026-12-10T17:22:25.204Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -334,6 +334,11 @@
   ],
   "historial": [
     {
+      "jornada": 8,
+      "tipo": "previa",
+      "texto": "Previa de la jornada 8 (temporada 1): Deportivo Lavanda"
+    },
+    {
       "jornada": 7,
       "tipo": "otro",
       "texto": "note · Capitán Charizar, mejor jugador del partido"
@@ -402,11 +407,6 @@
       "jornada": 5,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
-    },
-    {
-      "jornada": 5,
-      "tipo": "resultado",
-      "texto": "Victoria 3-2 contra Casinos Azulona CF en la jornada 5"
     }
   ],
   "liga": {
