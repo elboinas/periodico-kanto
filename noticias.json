@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:12:38.628Z",
+  "actualizado": "2026-12-10T18:12:50.139Z",
   "noticias": [
+    {
+      "id": "nk-20261210-v79a2w",
+      "fecha": "2026-12-10T18:12:35.750Z",
+      "jornada": 9,
+      "seccion": "portada",
+      "titular": "El míster elptoboinas, sobre Gardevoir: «El salto de Ditto nos da otra dimensión»",
+      "subtitulo": "Lo que se dijo en la sala de prensa tras la noticia del día.",
+      "cuerpo": [
+        "Comparecencia breve y sin rodeos. Preguntado por la actualidad del club, el míster elptoboinas fue claro: «El salto de Ditto nos da otra dimensión».",
+        "La evolución de Ditto en Gardevoir supone un salto cualitativo para el equipo, que aportará el carácter del tipo Psíquico a la plantilla.",
+        "Sobre lo que viene, el míster elptoboinas no quiso mojarse: «Partido a partido».",
+        "Gardevoir se suma a un vestuario en el que ya brillan FRIGOADRI, Venusaur y SERENA."
+      ],
+      "pokemon_protagonista": "Gardevoir",
+      "tipo_elemental": "psiquico",
+      "urgencia": "alta",
+      "tipo_evento": "evolucion",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Psíquico",
+        "Gardevoir"
+      ],
+      "formato": "declaraciones",
+      "antetitulo": "Declaraciones",
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Ditto ha evolucionado a Gardevoir_folana"
+      }
+    },
     {
       "id": "nk-20261210-102vyi5",
       "fecha": "2026-12-10T18:12:33.739Z",

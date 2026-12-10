@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:12:38.630Z",
+  "actualizado": "2026-12-10T18:12:50.141Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -160,10 +160,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ditto",
+      "especie": "Gardevoir_folana",
       "estado": "ok",
       "media": 80,
-      "nombre": "Ditto",
+      "nombre": "Folana",
       "posicion": "MC",
       "rareza": "común",
       "shiny": false,
@@ -182,11 +182,11 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ditto",
+      "especie": "Gardevoir_folana",
       "estado": "ok",
       "media": 66,
-      "nombre": "Ditto",
-      "posicion": "LIB",
+      "nombre": "Gardevoir_folana",
+      "posicion": "MC",
       "rareza": "común",
       "shiny": true,
       "titular": true
@@ -342,6 +342,11 @@
     {
       "jornada": 9,
       "tipo": "evolucion",
+      "texto": "Ditto ha evolucionado a Gardevoir_folana"
+    },
+    {
+      "jornada": 9,
+      "tipo": "evolucion",
       "texto": "Gardevoir_folana ha evolucionado a Ditto"
     },
     {
@@ -408,11 +413,6 @@
       "jornada": 9,
       "tipo": "sobre",
       "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
-    },
-    {
-      "jornada": 8,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Aggron_frigoadri (variocolor)!"
     }
   ],
   "liga": {
