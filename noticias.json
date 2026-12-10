@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:29:30.853Z",
+  "actualizado": "2026-12-10T18:29:35.485Z",
   "noticias": [
+    {
+      "id": "nk-20261210-qd7kz6",
+      "fecha": "2026-12-10T18:29:11.766Z",
+      "jornada": 10,
+      "seccion": "rumores",
+      "titular": "Última hora desde el estadio: arc · zorua",
+      "subtitulo": "La redacción de Kanto recoge el último aviso llegado desde el campo.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «arc · zorua».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "arc · zorua"
+      }
+    },
     {
       "id": "nk-20261210-1d4fhrl",
       "fecha": "2026-12-10T18:29:11.764Z",
