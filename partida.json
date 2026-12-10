@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:05:51.530Z",
+  "actualizado": "2026-12-10T13:05:59.049Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -256,6 +256,17 @@
     },
     {
       "baja_jornadas": null,
+      "especie": "Eevee",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Eevee",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
       "especie": "Magneton",
       "estado": "ok",
       "media": 64,
@@ -278,6 +289,17 @@
     },
     {
       "baja_jornadas": null,
+      "especie": "Dugtrio",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Dugtrio",
+      "posicion": "DC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
       "especie": "Raichu",
       "estado": "ok",
       "media": 65,
@@ -290,7 +312,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 12.326,
+    "dinero": 11.726,
     "sobres": 0
   },
   "tramas": [
@@ -308,6 +330,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 4,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Vileplume… ¿ahora qué hago con ella?»"
+    },
     {
       "jornada": 4,
       "tipo": "aficion",
@@ -377,11 +404,6 @@
       "jornada": 3,
       "tipo": "otro",
       "texto": "thanks"
-    },
-    {
-      "jornada": 3,
-      "tipo": "sobre",
-      "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
     }
   ],
   "liga": {
