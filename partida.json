@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T16:47:53.461Z",
+  "actualizado": "2026-12-10T16:48:17.779Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -207,7 +207,7 @@
       "especie": "Charizard",
       "estado": "ok",
       "media": 75,
-      "nombre": "Capitán Charizard",
+      "nombre": "Capitán Charizar",
       "posicion": "DC",
       "rareza": "inicial",
       "shiny": false,
@@ -303,17 +303,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Charizard",
-      "estado": "ok",
-      "media": 76,
-      "nombre": "Charizard",
-      "posicion": "DC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Golem",
       "estado": "ok",
       "media": 60,
@@ -326,7 +315,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 6.956,
+    "dinero": 10.286,
     "sobres": 0
   },
   "tramas": [
@@ -344,6 +333,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 5,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Si se ha vendido a Charizard será por algo. Confío en el míster.»"
+    },
     {
       "jornada": 5,
       "tipo": "fichaje",
@@ -413,11 +407,6 @@
       "jornada": 4,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Dugtrio!"
-    },
-    {
-      "jornada": 4,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Weezing!"
     }
   ],
   "liga": {
