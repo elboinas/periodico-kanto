@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T16:46:00.724Z",
+  "actualizado": "2026-12-10T16:46:06.825Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -16,16 +16,17 @@
   "jornada": 6,
   "proximo_rival": "Atlético Ciudad Verde",
   "ultimo_partido": {
-    "jornada": 4,
-    "rival": "Inter Orquídea",
-    "marcador": "1-0",
+    "jornada": 5,
+    "rival": "Casinos Azulona CF",
+    "marcador": "3-2",
     "resultado": "V",
     "supertecnica": null
   },
   "racha": {
     "actual": "V",
-    "n": 1,
+    "n": 2,
     "ultimos": [
+      "V",
       "V",
       "E",
       "D",
@@ -323,6 +324,11 @@
   "historial": [
     {
       "jornada": 5,
+      "tipo": "resultado",
+      "texto": "Victoria 3-2 contra Casinos Azulona CF en la jornada 5"
+    },
+    {
+      "jornada": 5,
       "tipo": "otro",
       "texto": "note · Capitán Charizard, mejor jugador del partido"
     },
@@ -390,11 +396,6 @@
       "jornada": 3,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @weedle_peña: «Me duele ver a Sandslash con otra camiseta.»"
-    },
-    {
-      "jornada": 3,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Sandslash!"
     }
   ],
   "liga": {

@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T16:46:00.722Z",
+  "actualizado": "2026-12-10T16:46:06.822Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1j971bh",
+      "fecha": "2026-12-10T16:45:39.760Z",
+      "jornada": 5,
+      "seccion": "cronicas",
+      "titular": "Tres ideas para entender el 3-2 ante Casinos Azulona CF",
+      "subtitulo": "El equipo suma de tres y la afición se marcha cantando a casa.",
+      "cuerpo": [
+        "Más allá del marcador, el partido dejó tres lecturas.",
+        "1. El resultado. Un 3-2 que vale tres puntos y, sobre todo, confianza.",
+        "2. El protagonista. El equipo mostró oficio, orden y colmillo en los momentos decisivos.",
+        "3. Lo que viene. El Aletico Paniagua suma 8 puntos y ocupa la 8ª plaza. Próxima parada: Atlético Ciudad Verde."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "3-2",
+      "supertecnica": null,
+      "rival": "Casinos Azulona CF",
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Normal",
+        "Casinos Azulona CF"
+      ],
+      "formato": "claves",
+      "antetitulo": "Las claves",
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Victoria 3-2 contra Casinos Azulona CF en la jornada 5"
+      }
+    },
     {
       "id": "nk-20261210-k1saxx",
       "fecha": "2026-12-10T16:45:43.744Z",
