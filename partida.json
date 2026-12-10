@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:45:53.472Z",
+  "actualizado": "2026-12-10T17:46:00.697Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -16,21 +16,21 @@
   "jornada": 9,
   "proximo_rival": "Isla Canela Balonpié",
   "ultimo_partido": {
-    "jornada": 7,
+    "jornada": 8,
     "rival": null,
-    "marcador": "2-2",
-    "resultado": "E",
+    "marcador": "4-0",
+    "resultado": "V",
     "supertecnica": null
   },
   "racha": {
-    "actual": "E",
+    "actual": "V",
     "n": 1,
     "ultimos": [
+      "V",
       "E",
       "V",
       "V",
-      "E",
-      "D"
+      "E"
     ]
   },
   "clasificacion": {
@@ -335,6 +335,11 @@
   "historial": [
     {
       "jornada": 8,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizar te envía el informe del partido (4-0)"
+    },
+    {
+      "jornada": 8,
       "tipo": "otro",
       "texto": "note · Capitán Charizar, mejor jugador del partido"
     },
@@ -402,11 +407,6 @@
       "jornada": 7,
       "tipo": "resultado",
       "texto": "note · Capitán Charizar te envía el informe del partido (2-2)"
-    },
-    {
-      "jornada": 7,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Ditto (variocolor)!"
     }
   ],
   "liga": {

@@ -1,7 +1,40 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:45:53.469Z",
+  "actualizado": "2026-12-10T17:46:00.694Z",
   "noticias": [
+    {
+      "id": "nk-20261210-12xqixy",
+      "fecha": "2026-12-10T17:45:35.745Z",
+      "jornada": 8,
+      "seccion": "portada",
+      "titular": "Hoy ha salido todo, y eso no pasa siempre: hay que disfrutarlo, dice el míster elptoboinas tras el 4-0",
+      "subtitulo": "Lo que se dijo en la sala de prensa tras el 4-0.",
+      "cuerpo": [
+        "Comparecencia breve y sin rodeos. Preguntado por el partido, el míster elptoboinas fue claro: «Hoy ha salido todo, y eso no pasa siempre: hay que disfrutarlo».",
+        "El equipo mostró oficio, orden y colmillo en los momentos decisivos.",
+        "Sobre lo que viene, el míster elptoboinas no quiso mojarse: «No miro la clasificación, miro al grupo».",
+        "El Aletico Paniagua suma 12 puntos y ocupa la 7ª plaza. Próxima parada: Isla Canela Balonpié."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "alta",
+      "tipo_evento": "resultado",
+      "marcador": "4-0",
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Normal"
+      ],
+      "formato": "declaraciones",
+      "antetitulo": "Declaraciones",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizar te envía el informe del partido (4-0)"
+      }
+    },
     {
       "id": "nk-20261210-1mx35sb",
       "fecha": "2026-12-10T17:45:35.748Z",
