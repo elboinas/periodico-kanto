@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:49:39.750Z",
+  "actualizado": "2026-12-10T17:49:48.551Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -149,21 +149,21 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Blastoise",
+      "especie": "Raticate",
       "estado": "ok",
-      "media": 77,
-      "nombre": "Blastoise",
-      "posicion": "DFC",
-      "rareza": "inicial",
+      "media": 67,
+      "nombre": "Raticate",
+      "posicion": "LD",
+      "rareza": "común",
       "shiny": false,
       "titular": true
     },
     {
       "baja_jornadas": null,
-      "especie": "Magmar",
+      "especie": "Gardevoir_folana",
       "estado": "ok",
-      "media": 67,
-      "nombre": "Magmar",
+      "media": 80,
+      "nombre": "Folana",
       "posicion": "MC",
       "rareza": "común",
       "shiny": false,
@@ -226,10 +226,32 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Raticate",
+      "especie": "Blastoise",
+      "estado": "ok",
+      "media": 77,
+      "nombre": "Blastoise",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Magmar",
       "estado": "ok",
       "media": 67,
-      "nombre": "Raticate",
+      "nombre": "Magmar",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Arbok",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Arbok",
       "posicion": "LD",
       "rareza": "común",
       "shiny": false,
@@ -270,28 +292,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Arbok",
-      "estado": "ok",
-      "media": 65,
-      "nombre": "Arbok",
-      "posicion": "LD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Kangaskhan",
-      "estado": "ok",
-      "media": 62,
-      "nombre": "Kangaskhan",
-      "posicion": "DC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Onix",
       "estado": "ok",
       "media": 61,
@@ -311,22 +311,11 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Magneton",
-      "estado": "ok",
-      "media": 66,
-      "nombre": "Magneton",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 19.5915,
+    "dinero": 20.6055,
     "sobres": 0
   },
   "tramas": [
