@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:30:27.431Z",
+  "actualizado": "2026-12-10T18:30:32.579Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -333,17 +333,6 @@
       "rareza": "inicial",
       "shiny": false,
       "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Arbok",
-      "estado": "ok",
-      "media": 66,
-      "nombre": "Arbok",
-      "posicion": "LD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
     }
   ],
   "enfermeria": [
@@ -383,6 +372,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 10,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Venusaur!"
+    },
     {
       "jornada": 10,
       "tipo": "fichaje",
@@ -452,11 +446,6 @@
       "jornada": 9,
       "tipo": "resultado",
       "texto": "note · Capitán Charizar te envía el informe del partido (2-0)"
-    },
-    {
-      "jornada": 9,
-      "tipo": "resultado",
-      "texto": "note · Capitán Charizar te envía el informe del partido (4-0)"
     }
   ],
   "liga": {
