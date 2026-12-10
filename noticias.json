@@ -1,7 +1,76 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:09:11.332Z",
+  "actualizado": "2026-12-10T18:09:15.674Z",
   "noticias": [
+    {
+      "id": "nk-20261210-o7p68e",
+      "fecha": "2026-12-10T18:09:06.327Z",
+      "jornada": 9,
+      "seccion": "mercado",
+      "titular": "El míster elptoboinas, sobre Venomoth: «Venomoth es un jugador que seguíamos desde hace tiempo»",
+      "subtitulo": "Lo que se dijo en la sala de prensa tras la noticia del día.",
+      "cuerpo": [
+        "Comparecencia breve y sin rodeos. Preguntado por la actualidad del club, el míster elptoboinas fue claro: «Venomoth es un jugador que seguíamos desde hace tiempo».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Bicho a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Sobre lo que viene, el míster elptoboinas no quiso mojarse: «Partido a partido».",
+        "Venomoth se suma a un vestuario en el que ya brillan FRIGOADRI, Venusaur y SERENA."
+      ],
+      "pokemon_protagonista": "Venomoth",
+      "tipo_elemental": "bicho",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Bicho",
+        "Venomoth"
+      ],
+      "formato": "declaraciones",
+      "antetitulo": "Declaraciones",
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Venomoth!"
+      }
+    },
+    {
+      "id": "nk-20261210-mercado_liga-p9vvec",
+      "fecha": "2026-12-10T18:09:15.673Z",
+      "jornada": 10,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Starmie",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Club Escarcha",
+        "Azafrán FC",
+        "Juventudes Paleta CF",
+        "Club Pradera"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Club Escarcha se lleva a Lickitung en la puja por €540K. | Azafrán FC se lleva a Marowak en la puja por €1,4M. | Juventudes Paleta CF se lleva a Nidoqueen en la puja por €1,9M. | Club Pradera se lleva a Hypno en la puja por €1,8M. | Unión Celeste se lleva a Raticate en la puja por €2,2M. | Isla Canela Balonpié se lleva a Machamp shiny en la puja por €6,5M. | Azafrán FC se lleva a Cloyster en la puja por €690K. | Casinos Azulona CF se lleva a Butterfree en la puja por €500K. | Real Unión Islas Naranja se lleva a Starmie en la puja por €7,5M."
+      },
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "titular": "Mercado de la liga: 9 fichajes en 8 clubes",
+      "subtitulo": "Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.",
+      "cuerpo": [
+        "El mercado no descansa. El Club Escarcha incorpora a Lickitung (€540K). El Azafrán FC incorpora a Marowak (€1,4M) y Cloyster (€690K). El Juventudes Paleta CF incorpora a Nidoqueen (€1,9M). El Club Pradera incorpora a Hypno (€1,8M). El Unión Celeste incorpora a Raticate (€2,2M). El Isla Canela Balonpié incorpora a Machamp shiny (€6,5M). El Casinos Azulona CF incorpora a Butterfree (€500K). El Real Unión Islas Naranja incorpora a Starmie (€7,5M).",
+        "Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.",
+        "Seguiremos de cerca el mercado del resto de la liga en esta misma sección."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261210-3eppqy",
       "fecha": "2026-12-10T18:09:05.759Z",
