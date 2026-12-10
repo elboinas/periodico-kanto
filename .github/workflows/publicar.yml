@@ -1,7 +1,8 @@
 # El Periódico de Kanto — publicación automática
 #
 #  · repository_dispatch (event_type: aviso-pokesoccer) → lo llama Artifex con el aviso.
-#  · workflow_dispatch → prueba manual desde la pestaña Actions de GitHub.
+#  · workflow_dispatch → prueba manual desde la pestaña Actions de GitHub
+#    (sin texto: solo publica la web; es lo que hay que hacer la primera vez en una copia de la plantilla).
 #  · push a main → vuelve a desplegar la web cuando cambias el código.
 #
 # Requisito: Settings → Pages → Build and deployment → Source: "GitHub Actions".
@@ -14,8 +15,8 @@ on:
   workflow_dispatch:
     inputs:
       texto:
-        description: 'Aviso crudo de PokéSoccer (ej: ¡Has fichado a Charizard!)'
-        required: true
+        description: 'Aviso crudo de PokéSoccer (ej: ¡Has fichado a Charizard!). Déjalo vacío para solo publicar la web.'
+        required: false
       jornada:
         description: 'Jornada (opcional)'
         required: false
@@ -29,7 +30,7 @@ permissions:
 
 jobs:
   redactar:
-    if: github.event_name != 'push'
+    if: github.event_name == 'repository_dispatch' || (github.event_name == 'workflow_dispatch' && github.event.inputs.texto != '')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -85,6 +86,14 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v5
+      - name: Personalizar el script de Tampermonkey para este repositorio
+        # Cada copia de la plantilla sirve un script que ya sabe a qué repositorio publicar.
+        run: |
+          DUENO="${GITHUB_REPOSITORY_OWNER,,}"
+          NOMBRE="${GITHUB_REPOSITORY#*/}"
+          if [ "${NOMBRE,,}" = "$DUENO.github.io" ]; then PAGINAS="https://$DUENO.github.io"; else PAGINAS="https://$DUENO.github.io/$NOMBRE"; fi
+          sed -i -e "s#__PAGINAS__#$PAGINAS#g" -e "s#__REPO__#$GITHUB_REPOSITORY#g" herramientas/pokesoccer-kanto.user.js
+          grep -m3 -E "@require|@downloadURL|repo:" herramientas/pokesoccer-kanto.user.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
