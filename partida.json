@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:05:59.049Z",
+  "actualizado": "2026-12-10T13:06:05.523Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -256,17 +256,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Eevee",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Eevee",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Magneton",
       "estado": "ok",
       "media": 64,
@@ -289,17 +278,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Dugtrio",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Dugtrio",
-      "posicion": "DC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Raichu",
       "estado": "ok",
       "media": 65,
@@ -312,7 +290,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 11.726,
+    "dinero": 12.326,
     "sobres": 0
   },
   "tramas": [
