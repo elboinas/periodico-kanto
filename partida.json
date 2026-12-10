@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:49:58.337Z",
+  "actualizado": "2026-12-10T17:50:07.331Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -215,12 +215,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Alakazam",
+      "especie": "Squirtle_gavi",
       "estado": "ok",
-      "media": 75,
-      "nombre": "Alakazam",
+      "media": 76,
+      "nombre": "Squirtle_gavi",
       "posicion": "DC",
-      "rareza": "épico",
+      "rareza": "común",
       "shiny": false,
       "titular": true
     },
@@ -292,17 +292,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Onix",
-      "estado": "ok",
-      "media": 61,
-      "nombre": "Onix",
-      "posicion": "LI",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Exeggutor",
       "estado": "ok",
       "media": 60,
@@ -314,19 +303,19 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Squirtle_gavi",
+      "especie": "Alakazam",
       "estado": "ok",
-      "media": 76,
-      "nombre": "Squirtle_gavi",
+      "media": 75,
+      "nombre": "Alakazam",
       "posicion": "DC",
-      "rareza": "común",
+      "rareza": "épico",
       "shiny": false,
       "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 20.6055,
+    "dinero": 20.9175,
     "sobres": 0
   },
   "tramas": [
