@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:10:27.212Z",
+  "actualizado": "2026-12-10T18:12:38.630Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -160,10 +160,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Gardevoir_folana",
+      "especie": "Ditto",
       "estado": "ok",
       "media": 80,
-      "nombre": "Folana",
+      "nombre": "Ditto",
       "posicion": "MC",
       "rareza": "común",
       "shiny": false,
@@ -182,11 +182,11 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Gardevoir_folana",
+      "especie": "Ditto",
       "estado": "ok",
       "media": 66,
-      "nombre": "Gardevoir_folana",
-      "posicion": "MC",
+      "nombre": "Ditto",
+      "posicion": "LIB",
       "rareza": "común",
       "shiny": true,
       "titular": true
@@ -341,6 +341,11 @@
   "historial": [
     {
       "jornada": 9,
+      "tipo": "evolucion",
+      "texto": "Gardevoir_folana ha evolucionado a Ditto"
+    },
+    {
+      "jornada": 9,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Venomoth!"
     },
@@ -408,11 +413,6 @@
       "jornada": 8,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Aggron_frigoadri (variocolor)!"
-    },
-    {
-      "jornada": 8,
-      "tipo": "evolucion",
-      "texto": "Ditto ha evolucionado a Gardevoir_folana"
     }
   ],
   "liga": {
@@ -1321,6 +1321,25 @@
       "texto": "Atlético Ciudad Verde ficha a Rapidash (Fuego, media 67) por €1,1M. Beedrill sale del club."
     },
     {
+      "id": "f-1-casinosazulonacf-golem-16m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Casinos Azulona CF",
+      "jugador": "Golem",
+      "especie": "Golem",
+      "precio": "€1,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
+    },
+    {
       "id": "f-1-islacanelabalonpie-primeape-520k",
       "tipo": "alta",
       "propio": false,
@@ -1889,25 +1908,6 @@
       "temporada": 1,
       "jornada": 6,
       "texto": "aletico paniagua vende a Primeape por €774K."
-    },
-    {
-      "id": "f-1-casinosazulonacf-golem-16m",
-      "tipo": "alta",
-      "propio": false,
-      "club": "Casinos Azulona CF",
-      "jugador": "Golem",
-      "especie": "Golem",
-      "precio": "€1,6M",
-      "shiny": false,
-      "posicion": null,
-      "media": null,
-      "rareza": null,
-      "tipos": null,
-      "sale": null,
-      "puja": false,
-      "temporada": 1,
-      "jornada": 3,
-      "texto": "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
     },
     {
       "id": "f-1-deportivolavanda-alakazam-11m",
