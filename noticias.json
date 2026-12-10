@@ -1,7 +1,36 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T13:07:26.583Z",
+  "actualizado": "2026-12-10T13:07:32.424Z",
   "noticias": [
+    {
+      "id": "nk-20261210-a5gt51",
+      "fecha": "2026-12-10T13:07:21.744Z",
+      "jornada": 4,
+      "seccion": "rumores",
+      "titular": "Lo que se cuece en el club: thanks",
+      "subtitulo": "La redacción de Kanto recoge el último aviso llegado desde el campo.",
+      "cuerpo": [
+        "El teletipo llegó a la redacción a toda velocidad: «thanks».",
+        "Seguiremos ampliando la información en próximas ediciones."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "thanks"
+      }
+    },
     {
       "id": "nk-20261210-1wn7bsj",
       "fecha": "2026-12-10T13:07:21.746Z",
