@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:51:14.378Z",
+  "actualizado": "2026-12-10T17:51:19.796Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -127,10 +127,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ditto",
+      "especie": "Venusaur",
       "estado": "ok",
       "media": 80,
-      "nombre": "Ditto",
+      "nombre": "Venusaur",
       "posicion": "DFC",
       "rareza": "inicial",
       "shiny": false,
@@ -182,11 +182,11 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ditto",
+      "especie": "Gardevoir_folana",
       "estado": "ok",
       "media": 66,
-      "nombre": "Ditto",
-      "posicion": "LIB",
+      "nombre": "Gardevoir_folana",
+      "posicion": "MC",
       "rareza": "común",
       "shiny": true,
       "titular": true
@@ -336,6 +336,11 @@
     {
       "jornada": 8,
       "tipo": "evolucion",
+      "texto": "Ditto ha evolucionado a Gardevoir_folana"
+    },
+    {
+      "jornada": 8,
+      "tipo": "evolucion",
       "texto": "Venusaur ha evolucionado a Ditto"
     },
     {
@@ -402,11 +407,6 @@
       "jornada": 8,
       "tipo": "resultado",
       "texto": "note · Capitán Charizar te envía el informe del partido (4-0)"
-    },
-    {
-      "jornada": 8,
-      "tipo": "otro",
-      "texto": "note · Capitán Charizar, mejor jugador del partido"
     }
   ],
   "liga": {

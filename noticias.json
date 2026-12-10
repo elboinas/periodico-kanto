@@ -1,7 +1,42 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:51:14.375Z",
+  "actualizado": "2026-12-10T17:51:19.794Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1h6wht8",
+      "fecha": "2026-12-10T17:51:03.751Z",
+      "jornada": 8,
+      "seccion": "portada",
+      "titular": "Quién es Gardevoir y qué aporta al equipo",
+      "subtitulo": "Los preparadores físicos no dan crédito al salto de rendimiento.",
+      "cuerpo": [
+        "▸ Nombre: Gardevoir.",
+        "▸ Tipo: Psíquico.",
+        "▸ Antes: Ditto.",
+        "Qué aporta. La evolución de Ditto en Gardevoir supone un salto cualitativo para el equipo, que aportará el carácter del tipo Psíquico a la plantilla.",
+        "Gardevoir se suma a un vestuario en el que ya brillan FRIGOADRI, Venusaur y SERENA."
+      ],
+      "pokemon_protagonista": "Gardevoir",
+      "tipo_elemental": "psiquico",
+      "urgencia": "alta",
+      "tipo_evento": "evolucion",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Psíquico",
+        "Gardevoir"
+      ],
+      "formato": "perfil",
+      "antetitulo": "Perfil",
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Ditto ha evolucionado a Gardevoir_folana"
+      }
+    },
     {
       "id": "nk-20261210-ymzqog",
       "fecha": "2026-12-10T17:51:01.744Z",
