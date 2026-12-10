@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:46:22.182Z",
+  "actualizado": "2026-12-10T17:49:35.431Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1vm67u0",
+      "fecha": "2026-12-10T17:49:19.792Z",
+      "jornada": 8,
+      "seccion": "mercado",
+      "titular": "El míster elptoboinas, sobre Gardevoir_folana: «Gardevoir_folana es un jugador que seguíamos desde hace tiempo»",
+      "subtitulo": "Lo que se dijo en la sala de prensa tras la noticia del día.",
+      "cuerpo": [
+        "Comparecencia breve y sin rodeos. Preguntado por la actualidad del club, el míster elptoboinas fue claro: «Gardevoir_folana es un jugador que seguíamos desde hace tiempo».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado. La pretemporada exprés empieza esta misma semana.",
+        "Sobre lo que viene, el míster elptoboinas no quiso mojarse: «No miro la clasificación, miro al grupo».",
+        "Gardevoir_folana se suma a un vestuario en el que ya brillan Venusaur, Arcanine y Blastoise."
+      ],
+      "pokemon_protagonista": "Gardevoir_folana",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal",
+        "Gardevoir_folana"
+      ],
+      "formato": "declaraciones",
+      "antetitulo": "Declaraciones",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Gardevoir_folana!"
+      }
+    },
     {
       "id": "nk-20261210-87r36s",
       "fecha": "2026-12-10T17:45:51.742Z",
