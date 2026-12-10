@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:49:35.431Z",
+  "actualizado": "2026-12-10T17:49:58.335Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1hetckk",
+      "fecha": "2026-12-10T17:49:43.740Z",
+      "jornada": 8,
+      "seccion": "mercado",
+      "titular": "¡Bombazo! Squirtle_gavi ya es nuevo jugador del club",
+      "subtitulo": "Lo que piensa la tribuna de prensa, sin anestesia.",
+      "cuerpo": [
+        "Me gusta el fichaje de Squirtle_gavi, y les explico por qué.",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado. La pretemporada exprés empieza esta misma semana.",
+        "Squirtle_gavi se suma a un vestuario en el que ya brillan Venusaur, Folana y Arcanine.",
+        "Ojalá me equivoque; sospecho que no."
+      ],
+      "pokemon_protagonista": "Squirtle_gavi",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal",
+        "Squirtle_gavi"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Columna · Desde el córner",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Squirtle_gavi!"
+      }
+    },
     {
       "id": "nk-20261210-1vm67u0",
       "fecha": "2026-12-10T17:49:19.792Z",
