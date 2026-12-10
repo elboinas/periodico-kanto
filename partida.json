@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:09:15.676Z",
+  "actualizado": "2026-12-10T18:09:21.047Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -308,17 +308,6 @@
       "media": 60,
       "nombre": "Exeggutor",
       "posicion": "MCD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Venomoth",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Venomoth",
-      "posicion": "MCO",
       "rareza": "común",
       "shiny": false,
       "titular": false
