@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T16:45:55.243Z",
+  "actualizado": "2026-12-10T16:46:00.724Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -323,6 +323,11 @@
   "historial": [
     {
       "jornada": 5,
+      "tipo": "otro",
+      "texto": "note · Capitán Charizard, mejor jugador del partido"
+    },
+    {
+      "jornada": 5,
       "tipo": "aficion",
       "texto": "6 mensaje(s) nuevo(s) de la afición: @oddish_curva_sur: «8º. Ni fu ni fa, pero vamos por buen camino.» · @zorua_misterioso: «Odiar es fácil. Volver a llenar un estadio que estaba en ruinas, no tanto.»"
     },
@@ -390,11 +395,6 @@
       "jornada": 3,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Sandslash!"
-    },
-    {
-      "jornada": 3,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Tentacruel!"
     }
   ],
   "liga": {
