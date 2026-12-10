@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:10:15.547Z",
+  "actualizado": "2026-12-10T18:10:27.209Z",
   "noticias": [
+    {
+      "id": "nk-20261210-mercado_liga-1h39g7w",
+      "fecha": "2026-12-10T18:10:27.209Z",
+      "jornada": 10,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Golem",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Casinos Azulona CF"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
+      },
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "titular": "Movimiento en el Casinos Azulona CF: llega Golem (Roca/Tierra, media 69)",
+      "subtitulo": "Un rival menos dormido en el mercado.",
+      "cuerpo": [
+        "El Casinos Azulona CF ha cerrado la llegada de Golem (Roca/Tierra, media 69), en una operación de €1,6M. Seadra sale del club.",
+        "Seguiremos informando."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261210-mercado_liga-z8ncs2",
       "fecha": "2026-12-10T18:10:15.547Z",
