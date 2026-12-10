@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:50:07.331Z",
+  "actualizado": "2026-12-10T17:50:16.234Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -215,12 +215,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Squirtle_gavi",
+      "especie": "Alakazam",
       "estado": "ok",
-      "media": 76,
-      "nombre": "Squirtle_gavi",
+      "media": 75,
+      "nombre": "Alakazam",
       "posicion": "DC",
-      "rareza": "común",
+      "rareza": "épico",
       "shiny": false,
       "titular": true
     },
@@ -232,6 +232,17 @@
       "nombre": "Blastoise",
       "posicion": "DFC",
       "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Squirtle_gavi",
+      "estado": "ok",
+      "media": 76,
+      "nombre": "Squirtle_gavi",
+      "posicion": "DC",
+      "rareza": "común",
       "shiny": false,
       "titular": false
     },
@@ -303,12 +314,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Alakazam",
+      "especie": "Absol_lucasetos",
       "estado": "ok",
-      "media": 75,
-      "nombre": "Alakazam",
+      "media": 69,
+      "nombre": "Absol_lucasetos",
       "posicion": "DC",
-      "rareza": "épico",
+      "rareza": "común",
       "shiny": false,
       "titular": false
     }
@@ -333,6 +344,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Absol_lucasetos!"
+    },
     {
       "jornada": 8,
       "tipo": "fichaje",
@@ -402,11 +418,6 @@
       "jornada": 7,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @jiggly_canta_goles: «¿Vender a Golem? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
-    },
-    {
-      "jornada": 7,
-      "tipo": "evolucion",
-      "texto": "Ditto ha evolucionado a Venusaur"
     }
   ],
   "liga": {
