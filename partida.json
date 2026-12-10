@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:04:57.988Z",
+  "actualizado": "2026-12-10T13:05:20.333Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -275,12 +275,23 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Weezing",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Weezing",
+      "posicion": "MCD",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
     "dinero": 11.226,
-    "sobres": 2
+    "sobres": 0
   },
   "tramas": [
     {
@@ -297,6 +308,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Weezing!"
+    },
     {
       "jornada": 5,
       "tipo": "previa",
@@ -366,11 +382,6 @@
       "jornada": 3,
       "tipo": "otro",
       "texto": "arc · love"
-    },
-    {
-      "jornada": 3,
-      "tipo": "otro",
-      "texto": "Golduck pierde el Tera. El orbe vuelve al inventario"
     }
   ],
   "liga": {
