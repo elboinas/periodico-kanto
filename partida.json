@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:26:07.920Z",
+  "actualizado": "2026-12-10T17:26:15.430Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -292,17 +292,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Golem",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Golem",
-      "posicion": "LD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Ninetales",
       "estado": "ok",
       "media": 67,
@@ -326,7 +315,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 11.022,
+    "dinero": 11.322,
     "sobres": 0
   },
   "tramas": [
