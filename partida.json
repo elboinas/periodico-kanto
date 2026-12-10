@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:29:23.569Z",
+  "actualizado": "2026-12-10T18:29:30.856Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -352,6 +352,11 @@
   "historial": [
     {
       "jornada": 10,
+      "tipo": "otro",
+      "texto": "inj"
+    },
+    {
+      "jornada": 10,
       "tipo": "resultado",
       "texto": "Victoria 1-0 contra Juventudes Paleta CF en la jornada 10"
     },
@@ -419,11 +424,6 @@
       "jornada": 9,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Beedrill"
-    },
-    {
-      "jornada": 9,
-      "tipo": "mercado",
-      "texto": "Alerta de mercado: Poliwrath"
     }
   ],
   "liga": {
@@ -1351,25 +1351,6 @@
       "texto": "Athletic Arena ficha a Chansey (Normal, media 82) por €16,6M. Venusaur sale del club."
     },
     {
-      "id": "f-1-casinosazulonacf-golem-16m",
-      "tipo": "alta",
-      "propio": false,
-      "club": "Casinos Azulona CF",
-      "jugador": "Golem",
-      "especie": "Golem",
-      "precio": "€1,6M",
-      "shiny": false,
-      "posicion": null,
-      "media": null,
-      "rareza": null,
-      "tipos": null,
-      "sale": null,
-      "puja": false,
-      "temporada": 1,
-      "jornada": 3,
-      "texto": "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
-    },
-    {
       "id": "f-1-islacanelabalonpie-primeape-520k",
       "tipo": "alta",
       "propio": false,
@@ -1558,6 +1539,63 @@
       "temporada": 1,
       "jornada": 6,
       "texto": "Atlético Ciudad Verde ficha a Rapidash (Fuego, media 67) por €1,1M. Beedrill sale del club."
+    },
+    {
+      "id": "f-1-deportivolavanda-gengar-520k",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Deportivo Lavanda",
+      "jugador": "Gengar",
+      "especie": "Gengar",
+      "precio": "€520K",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 7,
+      "texto": "Deportivo Lavanda ficha a Gengar (Fantasma/Veneno, media 63) por €520K. Gengar sale del club."
+    },
+    {
+      "id": "f-1-athleticarena-chansey-166m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Athletic Arena",
+      "jugador": "Chansey",
+      "especie": "Chansey",
+      "precio": "€16,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 7,
+      "texto": "Athletic Arena ficha a Chansey (Normal, media 82) por €16,6M. Venusaur sale del club."
+    },
+    {
+      "id": "f-1-casinosazulonacf-golem-16m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Casinos Azulona CF",
+      "jugador": "Golem",
+      "especie": "Golem",
+      "precio": "€1,6M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 3,
+      "texto": "Casinos Azulona CF ficha a Golem (Roca/Tierra, media 69) por €1,6M. Seadra sale del club."
     },
     {
       "id": "f-1-clubescarcha-lickitung-540k",

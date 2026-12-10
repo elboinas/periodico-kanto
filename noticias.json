@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:29:23.566Z",
+  "actualizado": "2026-12-10T18:29:30.853Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1d4fhrl",
+      "fecha": "2026-12-10T18:29:11.764Z",
+      "jornada": 10,
+      "seccion": "rumores",
+      "titular": "Breve: inj",
+      "subtitulo": "La noticia, al instante.",
+      "cuerpo": [
+        "Seguiremos ampliando la información en próximas ediciones.",
+        "Habrá más detalles en la próxima edición."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "otro",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "inj"
+      }
+    },
     {
       "id": "nk-20261210-1wz3972",
       "fecha": "2026-12-10T18:29:11.736Z",
