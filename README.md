@@ -1,8 +1,62 @@
 # El Periódico de Kanto
 
-Diario deportivo retro-editorial **atado a mi propia partida** de **PokéSoccer** (`pokesoccer.com`): cada cosa que pasa en mi save se convierte en una noticia con continuidad (clasificación, racha, enfermería, tramas abiertas), escrita por Claude desde Artifex.
-Web estática (HTML + CSS + JS puros) alojada en GitHub Pages. Sin frameworks ni proceso de build.
+Un **periódico deportivo retro que se escribe solo con tu partida de [PokéSoccer](https://pokesoccer.com)**. Juegas, y en uno o dos minutos aparecen en tu web la crónica del partido, tus fichajes, la clasificación completa, los resultados y fichajes del resto de la liga y lo que dice la afición en «La Grada». Cada noticia sale con un estilo distinto: crónica, opinión, las claves, declaraciones, última hora, en datos…
 
+Es gratis: funciona con GitHub Pages y GitHub Actions, sin servidores propios. Cada persona tiene **su propio periódico**, en su propia cuenta.
+
+> **Proyecto de fans, sin ánimo de lucro.** No está afiliado a PokéSoccer, Nintendo, Game Freak, Creatures ni The Pokémon Company. Los nombres de Pokémon son marcas de sus dueños. El script solo **lee** tu partida en tu navegador; nunca la modifica.
+
+## Crea tu propio periódico (unos 10 minutos)
+
+Necesitas una cuenta de GitHub (gratis) y un navegador de escritorio con extensiones (Chrome, Brave, Edge o Firefox).
+
+### 1. Copia la plantilla
+1. Arriba en esta página, pulsa el botón verde **«Use this template» → «Create a new repository»**.
+2. Ponle un nombre (por ejemplo `periodico-kanto`), déjalo en **Public** y pulsa **«Create repository»**.
+
+### 2. Activa la web (GitHub Pages)
+1. En tu repositorio nuevo: **Settings → Pages**.
+2. En **Build and deployment → Source**, elige **«GitHub Actions»**.
+3. Ve a la pestaña **Actions**. Si GitHub pregunta, pulsa **«I understand my workflows, go ahead and enable them»**.
+4. Entra en **«Publicar en El Periódico de Kanto» → «Run workflow»**, deja el texto vacío y pulsa el botón verde **«Run workflow»**.
+5. En uno o dos minutos tu periódico estará en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/`. Verás una portada de bienvenida con estos mismos pasos.
+
+### 3. Crea tu token de GitHub
+El token deja que el script publique en **tu** periódico. Solo sirve para ese repositorio.
+1. Abre <https://github.com/settings/personal-access-tokens/new>.
+2. **Token name:** `periodico-kanto`. **Expiration:** la que quieras (cuando caduque, crea otro).
+3. **Repository access:** «Only select repositories» → elige tu repositorio del periódico.
+4. **Permissions → Repository permissions → Contents:** «Read and write».
+5. Pulsa **«Generate token»** y copia el código (empieza por `github_pat_`).
+
+> Trátalo como una contraseña: no lo compartas, no lo pegues en chats ni lo enseñes en capturas. Si se te escapa, en esa misma página pulsa «Regenerate token».
+
+### 4. Instala el script en tu navegador
+1. Instala la extensión **[Tampermonkey](https://www.tampermonkey.net/)**.
+2. En la página de extensiones del navegador (`chrome://extensions`, `brave://extensions`…), abre **Detalles** de Tampermonkey y activa **«Permitir scripts de usuario»** (si no aparece, activa antes el **Modo de desarrollador**).
+3. Abre `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/herramientas/pokesoccer-kanto.user.js` y pulsa **«Instalar»**. Ese script ya viene configurado para tu periódico.
+4. Ve a **pokesoccer.com**, pulsa el icono de Tampermonkey → **«Kanto: pegar token de GitHub»**, pega tu token y acepta.
+
+### 5. Juega
+Mientras tengas pokesoccer.com abierto, cada partido, fichaje, sobre o mensaje de la afición se publica solo. Abajo a la izquierda del juego verás **«📰 Enviado al periódico»**.
+
+### Problemas típicos
+| Lo que ves | Qué hacer |
+|---|---|
+| No sale ningún aviso del script en el juego | En el menú de Tampermonkey, arriba, tiene que poner **✓ Habilitado**, y el script tener el interruptor en verde. Revisa también «Permitir scripts de usuario» (algunas actualizaciones del navegador lo apagan). |
+| «GitHub no acepta el token» | Está mal copiado, caducado o no tiene «Contents: Read and write» en tu repositorio. Crea otro y vuelve a pegarlo. |
+| «No sé cuál es tu periódico» | Menú de Tampermonkey → «Kanto: cambiar el repositorio del periódico» → escribe `tu-usuario/nombre-del-repo`. |
+| El club sale con otro nombre | Edita `club.nombre_fijo` en `partida.json` desde GitHub (por ejemplo `"nombre_fijo": "Atlético Pradera"`). |
+| Jugaste con el script apagado | Al volver a abrir el juego, el script compara con lo publicado y recupera el último partido. |
+
+### Mantenerlo al día
+Las mejoras se publican en el repositorio original. Para traerlas a tu copia, sustituye los archivos de código (`*.js`, `index.html`, `styles.css`, `herramientas/`, `scripts/`, `.github/`) por los nuevos. **No toques** `partida.json` ni `noticias.json`: son tu partida.
+
+---
+
+## Detalles técnicos
+
+```
 ```
 periodico-kanto/
 ├── index.html                  ← la web
@@ -22,10 +76,9 @@ periodico-kanto/
     ├── captura.js              ← panel del bookmarklet (Enviar aviso · Reporte de partido · La Grada · Sincronizar)
     └── pokesoccer-kanto.user.js ← captura automática (Tampermonkey)
 ```
+```
 
-> `partida.json` y `noticias.json` ya traen **datos reales de mi partida** (Aletico Paniagua, temporada 1, jornada 1). Para cambiar el nombre del club que usa el periódico, edita `club.nombre_fijo` en `partida.json`.
-
-**Qué se actualiza solo en la web:** la tabla de clasificación completa (Pos, Equipo, PJ, PG, PE, PP, GF, GC, DG, PTS y forma), los resultados de la jornada de todos los equipos, el calendario de la próxima, los fichajes (nuestros y del resto de la liga) y «La Grada», con el termómetro de la afición y sus mensajes más compartidos. Los formatos y ejemplos de cada evento están en [artifex/payloads-ejemplo.md](artifex/payloads-ejemplo.md).
+Al publicar, la Action escribe en `partida.json` el repositorio dueño de los datos (`"repo"`). Si alguien crea una copia desde la plantilla, la web lo detecta y muestra una portada de bienvenida en vez de la partida original, y la primera publicación de la copia empieza un periódico vacío. El script de Tampermonkey se personaliza en el despliegue (`__REPO__` y `__PAGINAS__` se sustituyen por el repositorio y la dirección de cada copia).
 
 ## 0. Cómo se ata el periódico a tu partida
 

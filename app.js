@@ -111,7 +111,41 @@
   /* ------------------------------------------------------------------ */
 
   function cargar() {
-    return Promise.all([cargarPartida(), cargarNoticias()]).then(pintar);
+    return Promise.all([cargarPartida(), cargarNoticias()]).then(function () {
+      if (esCopiaNueva()) {
+        // Copia recién creada desde la plantilla: no mostramos la partida de otra persona
+        estado.partida = { ejemplo: true, club: { nombre: 'Tu club' }, temporada: 1, jornada: 0, clasificacion: {}, liga: { tabla: [], equipos: [] }, fichajes: [], aficion: { mensajes: [] } };
+        estado.publicadas = [bienvenida()];
+      }
+    }).then(pintar);
+  }
+
+  // partida.json guarda en "repo" de quién es. Si esta web está en otro repositorio de GitHub,
+  // es una copia de la plantilla que aún no ha recibido su primera partida.
+  function esCopiaNueva() {
+    var p = estado.partida;
+    if (!p || !p.repo || !/\.github\.io$/.test(location.hostname)) return false;
+    return String(p.repo).toLowerCase() !== repoDeLaWeb().toLowerCase();
+  }
+
+  function bienvenida() {
+    var repo = repoDeLaWeb();
+    return {
+      id: 'nk-bienvenida', fecha: new Date().toISOString(), jornada: 1, seccion: 'portada', urgencia: 'alta',
+      tipo_evento: 'otro', tipo_elemental: 'normal', formato: 'flash', antetitulo: 'Primera edición',
+      titular: '¡Tu periódico ya está en marcha!',
+      subtitulo: 'Falta un paso: conectar tu partida de PokéSoccer para que empiece a escribir sobre tu club.',
+      cuerpo: [
+        'Esta web es tu copia de El Periódico de Kanto. En cuanto juegues con el script instalado, esta portada se sustituirá por las noticias de tu temporada.',
+        '1. Instala la extensión Tampermonkey en tu navegador y activa «Permitir scripts de usuario» en los detalles de la extensión.',
+        '2. Abre ' + location.origin + location.pathname.replace(/[^/]*$/, '') + 'herramientas/pokesoccer-kanto.user.js y pulsa «Instalar».',
+        '3. Crea un token de GitHub (fine-grained) solo para el repositorio ' + repo + ', con permiso «Contents: Read and write».',
+        '4. En pokesoccer.com, abre el menú de Tampermonkey → «Kanto: pegar token de GitHub» y pégalo.',
+        'La guía completa, con capturas, está en el README del repositorio.'
+      ],
+      etiquetas: ['Bienvenida'], firma: 'La Redacción',
+      fuente: { origen: 'plantilla', via: 'plantilla', texto_crudo: '' }
+    };
   }
 
   function cargarPartida() {
@@ -582,16 +616,23 @@
   var LS_TOKEN = 'kanto.token';
   function leerToken() { try { return localStorage.getItem(LS_TOKEN) || ''; } catch (e) { return ''; } }
 
-  function repoPeriodico() {
-    if (cfg.repo) return cfg.repo;
+  // usuario.github.io/repo → "usuario/repo" (cada copia de la plantilla publica en su propio repositorio)
+  function repoDeLaWeb() {
     var dueno = location.hostname.split('.')[0];
     var repo = location.pathname.split('/').filter(Boolean)[0];
-    return /\.github\.io$/.test(location.hostname) && repo ? dueno + '/' + repo : 'elboinas/periodico-kanto';
+    if (!/\.github\.io$/.test(location.hostname)) return '';
+    return repo && !/\.html?$/.test(repo) ? dueno + '/' + repo : dueno + '/' + location.hostname;
+  }
+
+  function repoPeriodico() {
+    if (cfg.repo) return cfg.repo;
+    return repoDeLaWeb() || (estado.partida && estado.partida.repo) || '';
   }
 
   function publicarGitHub(carga) {
     var token = leerToken();
     if (!token) return Promise.reject(new Error('Falta el token de GitHub (Redacción rápida → Configuración).'));
+    if (!repoPeriodico()) return Promise.reject(new Error('No sé en qué repositorio publicar: abre el periódico desde su dirección de GitHub Pages.'));
     var c = { evento: carga.evento };
     if (carga.partida) c.partida = carga.partida;
     return fetch('https://api.github.com/repos/' + repoPeriodico() + '/dispatches', {

@@ -107,7 +107,7 @@
   }
 
   function fusionarFichajes(p, lista) {
-    var nuestros = [p.club && p.club.nombre, p.club && p.club.nombre_fijo, 'aletico paniagua'].filter(Boolean).map(norm);
+    var nuestros = [p.club && p.club.nombre, p.club && p.club.nombre_fijo, p.club && p.club.nombre_juego].filter(Boolean).map(norm);
     var esNuestro = function (club) { return !!club && nuestros.indexOf(norm(club)) !== -1; };
     var previos = (p.fichajes || [])
       // limpia restos del formato antiguo del feed ("Weepinbell (Planta…)", "€5,5M. Dragonite sale…", club null)
@@ -185,6 +185,17 @@
       if (p.ejemplo) { p.ultimo_partido = null; p.racha = base.racha; p.historial = []; p.tramas = []; }
       // club.nombre_fijo (editable a mano en partida.json) manda sobre el nombre que traiga el juego
       var nombreFijo = p.club && p.club.nombre_fijo;
+      // El juego guarda el nombre en minúsculas ("los rayos fc"): la primera vez se le dan mayúsculas
+      if (!nombreFijo && s.club && s.club.nombre && s.club.nombre === s.club.nombre.toLowerCase()) {
+        nombreFijo = s.club.nombre.replace(/\S+/g, function (w, i) {
+          if (/^(fc|cf|cd|sd|ud|ac|sc)$/.test(w)) return w.toUpperCase();
+          if (i > 0 && /^(de|del|la|el|los|las|y)$/.test(w)) return w;
+          return w.charAt(0).toUpperCase() + w.slice(1);
+        });
+        if (p.club) p.club.nombre_fijo = nombreFijo;
+      }
+      // Cómo escribe el juego el nombre del club (para reconocer sus fichajes y ventas en el feed)
+      var nombreJuego = (s.club && s.club.nombre) || (p.club && p.club.nombre_juego) || null;
       if (s.club && nombreFijo) {
         // El juego puede llamar al club de otra forma ("aletico paniagua") en la tabla, el calendario
         // y los fichajes, aunque el bookmarklet ya haya corregido club.nombre: se cambian todas.
@@ -196,6 +207,7 @@
       }
       ['club', 'temporada', 'jornada', 'proximo_rival', 'clasificacion', 'rivales_directos', 'plantilla', 'economia']
         .forEach(function (k) { if (s[k] !== undefined) p[k] = s[k]; });
+      if (p.club && nombreJuego) p.club.nombre_juego = nombreJuego;
       if (Array.isArray(s.enfermeria)) p.enfermeria = s.enfermeria;
       if (s.liga) fusionarLiga(p, s.liga);
       if (Array.isArray(s.fichajes_juego)) fusionarFichajes(p, s.fichajes_juego);
