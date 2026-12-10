@@ -1,7 +1,42 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:23:29.676Z",
+  "actualizado": "2026-12-10T17:23:37.290Z",
   "noticias": [
+    {
+      "id": "nk-20261210-yz755c",
+      "fecha": "2026-12-10T17:23:29.743Z",
+      "jornada": 7,
+      "seccion": "portada",
+      "titular": "Así es Venusaur, la nueva versión de Ditto",
+      "subtitulo": "El club presenta a un jugador renovado, más fuerte y con hambre de títulos.",
+      "cuerpo": [
+        "▸ Nombre: Venusaur.",
+        "▸ Tipo: Planta.",
+        "▸ Antes: Ditto.",
+        "Qué aporta. La evolución de Ditto en Venusaur supone un salto cualitativo para el equipo, que aportará el carácter del tipo Planta a la plantilla.",
+        "Venusaur se suma a un vestuario en el que ya brillan Arcanine, Blastoise y Capitán Charizar."
+      ],
+      "pokemon_protagonista": "Venusaur",
+      "tipo_elemental": "planta",
+      "urgencia": "alta",
+      "tipo_evento": "evolucion",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Planta",
+        "Venusaur"
+      ],
+      "formato": "perfil",
+      "antetitulo": "Perfil",
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Ditto ha evolucionado a Venusaur"
+      }
+    },
     {
       "id": "nk-20261210-1tuf4i0",
       "fecha": "2026-12-10T17:23:25.733Z",

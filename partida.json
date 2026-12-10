@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:23:29.678Z",
+  "actualizado": "2026-12-10T17:23:37.294Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -127,10 +127,10 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ditto",
+      "especie": "Blastoise",
       "estado": "ok",
       "media": 77,
-      "nombre": "Ditto",
+      "nombre": "Blastoise",
       "posicion": "DFC",
       "rareza": "inicial",
       "shiny": false,
@@ -182,12 +182,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ditto",
+      "especie": "Venusaur",
       "estado": "ok",
       "media": 66,
-      "nombre": "Ditto",
-      "posicion": "LIB",
-      "rareza": "común",
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
       "shiny": true,
       "titular": true
     },
@@ -358,6 +358,11 @@
     {
       "jornada": 7,
       "tipo": "evolucion",
+      "texto": "Ditto ha evolucionado a Venusaur"
+    },
+    {
+      "jornada": 7,
+      "tipo": "evolucion",
       "texto": "Blastoise ha evolucionado a Ditto"
     },
     {
@@ -424,11 +429,6 @@
       "jornada": 6,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Gyarados"
-    },
-    {
-      "jornada": 6,
-      "tipo": "sobre",
-      "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
     }
   ],
   "liga": {
