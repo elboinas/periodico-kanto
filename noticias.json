@@ -1,7 +1,40 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:22:10.025Z",
+  "actualizado": "2026-12-10T17:22:15.043Z",
   "noticias": [
+    {
+      "id": "nk-20261210-tixrcr",
+      "fecha": "2026-12-10T17:21:47.749Z",
+      "jornada": 7,
+      "seccion": "cronicas",
+      "titular": "Reparto de puntos: 2-2",
+      "subtitulo": "La opinión de nuestro columnista desde el palco de prensa.",
+      "cuerpo": [
+        "Ni euforia ni drama: el 2-2 merece una lectura fría.",
+        "Fue un partido de alternativas en el que ninguno de los dos conjuntos logró imponerse con claridad.",
+        "El Aletico Paniagua suma 9 puntos y ocupa la 8ª plaza. Próxima parada: Deportivo Lavanda.",
+        "El punto suma, pero el equipo tiene que exigirse más."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "resultado",
+      "marcador": "2-2",
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Normal"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Columna · Desde el córner",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "note · Capitán Charizar te envía el informe del partido (2-2)"
+      }
+    },
     {
       "id": "nk-20261210-1tiz00i",
       "fecha": "2026-12-10T17:21:41.768Z",

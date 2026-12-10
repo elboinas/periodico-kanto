@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:22:10.027Z",
+  "actualizado": "2026-12-10T17:22:15.047Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -16,21 +16,21 @@
   "jornada": 8,
   "proximo_rival": "Deportivo Lavanda",
   "ultimo_partido": {
-    "jornada": 5,
-    "rival": "Casinos Azulona CF",
-    "marcador": "3-2",
-    "resultado": "V",
+    "jornada": 7,
+    "rival": null,
+    "marcador": "2-2",
+    "resultado": "E",
     "supertecnica": null
   },
   "racha": {
-    "actual": "V",
-    "n": 2,
+    "actual": "E",
+    "n": 1,
     "ultimos": [
+      "E",
       "V",
       "V",
       "E",
-      "D",
-      "E"
+      "D"
     ]
   },
   "clasificacion": {
@@ -335,6 +335,11 @@
   "historial": [
     {
       "jornada": 7,
+      "tipo": "resultado",
+      "texto": "note · Capitán Charizar te envía el informe del partido (2-2)"
+    },
+    {
+      "jornada": 7,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Ditto (variocolor)!"
     },
@@ -402,11 +407,6 @@
       "jornada": 5,
       "tipo": "otro",
       "texto": "note · Capitán Charizard, mejor jugador del partido"
-    },
-    {
-      "jornada": 5,
-      "tipo": "aficion",
-      "texto": "6 mensaje(s) nuevo(s) de la afición: @oddish_curva_sur: «8º. Ni fu ni fa, pero vamos por buen camino.» · @zorua_misterioso: «Odiar es fácil. Volver a llenar un estadio que estaba en ruinas, no tanto.»"
     }
   ],
   "liga": {
