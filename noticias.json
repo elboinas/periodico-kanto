@@ -1,7 +1,43 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:09:15.674Z",
+  "actualizado": "2026-12-10T18:10:15.547Z",
   "noticias": [
+    {
+      "id": "nk-20261210-mercado_liga-z8ncs2",
+      "fecha": "2026-12-10T18:10:15.547Z",
+      "jornada": 10,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Blastoise",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Isla Canela Balonpié",
+        "Fucsia CF",
+        "Inter Orquídea",
+        "Azafrán FC"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Isla Canela Balonpié ficha a Primeape (Lucha, media 63) por €520K. Mr. Mime sale del club. | Fucsia CF ficha a Tentacruel (Agua/Veneno, media 75) por €4,6M. Poliwrath sale del club. | Inter Orquídea ficha a Blastoise (Agua, media 82) por €16,6M. Nidoqueen sale del club. | Azafrán FC ficha a Sandslash (Tierra, media 74) por €3,9M. Sandslash sale del club. | Isla Canela Balonpié ficha a Chansey (Normal, media 63) por €520K. Primeape sale del club. | Casinos Azulona CF ficha a Hitmonlee (Lucha, media 69) por €1,6M. Golem sale del club. | Club Pradera ficha a Marowak (Tierra, media 74) por €3,9M. Farfetch'd sale del club. | Deportivo Lavanda ficha a Gengar (Fantasma/Veneno, media 67) por €1,1M. Alakazam sale del club. | Fucsia CF ficha a Hitmonchan (Lucha, media 74) por €3,9M. Tentacruel sale del club. | Atlético Ciudad Verde ficha a Rapidash (Fuego, media 67) por €1,1M. Beedrill sale del club."
+      },
+      "formato": "claves",
+      "antetitulo": "Las claves",
+      "titular": "Los rivales se arman: el Isla Canela Balonpié y el Fucsia CF y 6 más fichan",
+      "subtitulo": "Quién llega, a dónde y por cuánto: el mercado de la jornada, al detalle.",
+      "cuerpo": [
+        "Tres apuntes del mercado de la liga.",
+        "1. La operación más cara: Blastoise (Agua, media 82) al Inter Orquídea por €16,6M. Nidoqueen sale del club.",
+        "2. Nadie quiere quedarse atrás: 8 clubes han movido ficha.",
+        "3. El más activo: el Isla Canela Balonpié, con 2 incorporaciones."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261210-o7p68e",
       "fecha": "2026-12-10T18:09:06.327Z",
