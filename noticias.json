@@ -1,7 +1,40 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:04:56.509Z",
+  "actualizado": "2026-12-10T17:05:01.041Z",
   "noticias": [
+    {
+      "id": "nk-20261210-w0ny6u",
+      "fecha": "2026-12-10T17:04:45.792Z",
+      "jornada": 6,
+      "seccion": "rumores",
+      "titular": "Alerta de mercado: Venusaur",
+      "subtitulo": "Los ojeadores toman nota y la dirección deportiva estudia sus opciones.",
+      "cuerpo": [
+        "El mercado de PokéSoccer nunca duerme. El último aviso decía así: «Alerta de mercado: Venusaur».",
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando de cualquier movimiento en esta sección."
+      ],
+      "pokemon_protagonista": "Venusaur",
+      "tipo_elemental": "planta",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Planta",
+        "Venusaur"
+      ],
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Alerta de mercado: Venusaur"
+      }
+    },
     {
       "id": "nk-20261210-1q70mx5",
       "fecha": "2026-12-10T17:04:45.804Z",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:04:56.511Z",
+  "actualizado": "2026-12-10T17:05:01.043Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -325,6 +325,11 @@
     {
       "jornada": 6,
       "tipo": "mercado",
+      "texto": "Alerta de mercado: Venusaur"
+    },
+    {
+      "jornada": 6,
+      "tipo": "mercado",
       "texto": "Alerta de mercado: Gyarados"
     },
     {
@@ -391,11 +396,6 @@
       "jornada": 4,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @diglett_bajo_el_cesped: «Vendido Dugtrio. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
-    },
-    {
-      "jornada": 4,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Raichu!"
     }
   ],
   "liga": {
