@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:22:29.238Z",
+  "actualizado": "2026-12-10T17:22:36.192Z",
   "noticias": [
+    {
+      "id": "nk-20261210-jkt3vo",
+      "fecha": "2026-12-10T17:22:03.749Z",
+      "jornada": 7,
+      "seccion": "mercado",
+      "titular": "Así es Raticate, el nuevo fichaje",
+      "subtitulo": "La afición ya sueña con ver a Raticate sobre el césped en la próxima jornada.",
+      "cuerpo": [
+        "▸ Nombre: Raticate.",
+        "▸ Tipo: Normal.",
+        "Qué aporta. Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Normal a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Raticate se suma a un vestuario en el que ya brillan Arcanine, Blastoise y Venusaur."
+      ],
+      "pokemon_protagonista": "Raticate",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal",
+        "Raticate"
+      ],
+      "formato": "perfil",
+      "antetitulo": "Perfil",
+      "firma": "Enviado especial · Estadio Azulona",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Raticate!"
+      }
+    },
     {
       "id": "nk-20261210-183z6j4",
       "fecha": "2026-12-10T17:22:01.740Z",
