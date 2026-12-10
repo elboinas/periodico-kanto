@@ -164,21 +164,35 @@
 
   /* ---------- Fichajes: el propio juego los anuncia en su feed de noticias (d.news) ---------- */
   function fichajesJuego(d) {
+    // Formatos del feed:
+    //   "Club X ficha a Weepinbell (Planta/Veneno, media 76) por €5,5M. Dragonite sale del club."
+    //   "Club X se lleva a Butterfree en la puja por €500K."
+    //   "Club X vende a Golduck por €540K."
+    //   "El mercado se renueva…" / "Nadie pujó por…"  → no son fichajes: se ignoran
     return (Array.isArray(d.news) ? d.news : []).slice(-40).map(function (n) {
-      var t = String(n.text || '');
-      var m = /^(.*?)\s+ficha a\s+(.+?)(?:\s+por\s+(.+?))?\.?$/i.exec(t);
+      var t = String(n.text || '').trim();
+      var m = /^(.+?)\s+(ficha a|se lleva a|vende a)\s+(.+?)(?:\s+\(([^)]*)\))?(?:\s+en la puja)?(?:\s+por\s+(€\s?[\d.,]+\s?[KkMm]?|[\d.,]+\s?[KkMm]?€?))?\.?(?:\s+(.+?)\s+sale del club\.?)?\s*$/i.exec(t);
+      if (!m) return null;
+      var extra = m[4] || '';
+      var media = /media\s+(\d+)/i.exec(extra);
+      var tipos = extra.split(',')[0];
       return {
         texto: t,
+        tipo: /vende/i.test(m[2]) ? 'baja' : 'alta',
+        puja: /puja/i.test(t),
         propio: n.kind === 'me',
-        club: m ? m[1] : null,
-        jugador: m ? m[2] : (n.sp ? nombre(n.sp) : null),
-        especie: n.sp ? nombre(n.sp) : null,
-        precio: m && m[3] ? m[3].replace(/\.$/, '') : null,
+        club: m[1],
+        jugador: m[3],
+        especie: n.sp ? nombre(n.sp) : m[3],
+        tipos: tipos && !/media/i.test(tipos) ? tipos.trim() : null,
+        media_juego: media ? +media[1] : null,
+        precio: m[5] ? m[5].replace(/\s/g, '') : null,
+        sale: m[6] || null,
         shiny: !!n.sh,
         temporada: n.s || null,
         jornada: n.r != null ? n.r + 1 : null
       };
-    });
+    }).filter(Boolean);
   }
 
   /* ---------- Mensajes de la afición (d.posts: la red social del juego) ---------- */

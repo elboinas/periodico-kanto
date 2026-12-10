@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      3.4.0
+// @version      3.5.0
 // @require      https://elboinas.github.io/periodico-kanto/herramientas/instantanea.js
 // @description  Detecta lo que pasa en tu partida de PokéSoccer (resultados, fichajes, sobres, evoluciones, correo, mercado) y lo envía a Artifex.
 // @match        https://pokesoccer.com/*
@@ -205,33 +205,24 @@
         });
       }
     });
-    if ((b.packs || 0) > (a.packs || 0)) {
-      ev.push({ tipo: 'sobre', texto: 'Has conseguido ' + (b.packs - a.packs) + ' sobre(s) nuevo(s) para abrir', jornada: jornada });
-    }
+    // (ganar un sobre sin abrirlo no es noticia: la noticia es lo que sale al abrirlo)
 
     // 5) Correo del club
-    var ma = (a.mail || []).map(function (m) { return JSON.stringify(m); });
+    // Se identifica cada correo por su id o su texto: al leerlo cambia su estado y
+    // antes parecía "nuevo". Los informes de partido y las notas cortas no son noticia
+    // (el resultado ya sale de la clasificación).
+    var claveMail = function (m) { return m && m.id != null ? 'id:' + m.id : 'tx:' + textoDe(m); };
+    var ma = {};
+    (a.mail || []).forEach(function (m) { ma[claveMail(m)] = true; });
     (b.mail || []).forEach(function (m) {
-      if (ma.indexOf(JSON.stringify(m)) === -1) {
-        var t = textoDe(m);
-        if (t) ev.push({ tipo: null, texto: t.slice(0, 600), jornada: jornada });
-      }
+      if (ma[claveMail(m)]) return;
+      var t = textoDe(m).trim();
+      if (t.length < 25 || /informe del partido|te escribe|^note\b|thanks|gracias/i.test(t)) return;
+      ev.push({ tipo: null, texto: t.slice(0, 600), jornada: jornada });
     });
 
-    // 6) Mercado
-    var oa = ((a.mkt && a.mkt.offers) || []).map(function (o) { return JSON.stringify(o); });
-    ((b.mkt && b.mkt.offers) || []).forEach(function (o) {
-      if (oa.indexOf(JSON.stringify(o)) === -1) {
-        var sp = o && (o.sp || (o.p && o.p.sp) || (o.player && o.player.sp));
-        var precio = o && (o.price || o.precio || o.coste || o.cost);
-        ev.push({
-          tipo: 'mercado',
-          texto: 'Alerta de mercado: ' + (sp ? nombre(sp) : textoDe(o) || 'nueva oferta') + (precio ? ' por ' + precio + ' monedas' : ''),
-          datos: sp ? { pokemon: nombre(sp) } : undefined,
-          jornada: jornada
-        });
-      }
-    });
+    // 6) Mercado: el juego lo renueva con 10 jugadores de golpe; no es noticia.
+    //    Las compras y ventas reales ya llegan por el feed de noticias (punto 8) y la plantilla (punto 4).
 
     // 7) Mensajes de la afición (red social del juego: d.posts) → columna "La Grada"
     var pa7 = {};
@@ -348,7 +339,8 @@
       if (!t || t === ultimoToast || toast.style.opacity === '0') return;
       ultimoToast = t;
       // Solo avisos con pinta de noticia (evita "Guardado", etc.)
-      if (/fich|sobre|victori|derrot|empat|gol|supert|lesi|evolu|nivel|mercado|oferta|racha|campe|ascen|l[ií]der/i.test(t)) {
+      // Los partidos y fichajes ya se detectan en el guardado: del aviso solo interesa lo demás
+      if (/sobre|supert|lesi|evolu|nivel|racha|campe|ascen|l[ií]der|vendido/i.test(t) && !/informe|guardad|copiad/i.test(t)) {
         publicar({ tipo: null, texto: t, jornada: null, origenAviso: 'toast' });
       }
     }).observe(toast, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['style', 'class'] });
