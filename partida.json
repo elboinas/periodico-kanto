@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:50:48.242Z",
+  "actualizado": "2026-12-10T17:50:52.594Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -300,6 +300,17 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Umbreon_celeste",
+      "estado": "ok",
+      "media": 80,
+      "nombre": "SERENA",
+      "posicion": "LD",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
@@ -322,6 +333,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Umbreon_celeste!"
+    },
     {
       "jornada": 8,
       "tipo": "aficion",
@@ -391,11 +407,6 @@
       "jornada": 8,
       "tipo": "aficion",
       "texto": "5 mensaje(s) nuevo(s) de la afición: @zorua_misterioso: «Caterpie, si tanto odias al club, ¿por qué ves todos los partidos? 👀» · @caterpie_dice_la_verdad: «El rival jugaba con los ojos cerrados. 4-0,"
-    },
-    {
-      "jornada": 8,
-      "tipo": "sobre",
-      "texto": "Has conseguido 1 sobre(s) nuevo(s) para abrir"
     }
   ],
   "liga": {

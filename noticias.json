@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T17:50:16.232Z",
+  "actualizado": "2026-12-10T17:50:52.591Z",
   "noticias": [
+    {
+      "id": "nk-20261210-xvdu1e",
+      "fecha": "2026-12-10T17:50:41.800Z",
+      "jornada": 8,
+      "seccion": "mercado",
+      "titular": "Así es Umbreon_celeste, el nuevo fichaje",
+      "subtitulo": "El cuerpo técnico celebra una incorporación que aporta el músculo de tipo Normal al once titular.",
+      "cuerpo": [
+        "▸ Nombre: Umbreon_celeste.",
+        "▸ Tipo: Normal.",
+        "Qué aporta. Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado. La pretemporada exprés empieza esta misma semana.",
+        "Umbreon_celeste se suma a un vestuario en el que ya brillan Venusaur, Folana y Arcanine."
+      ],
+      "pokemon_protagonista": "Umbreon_celeste",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal",
+        "Umbreon_celeste"
+      ],
+      "formato": "perfil",
+      "antetitulo": "Perfil",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Umbreon_celeste!"
+      }
+    },
     {
       "id": "nk-20261210-1rkcipz",
       "fecha": "2026-12-10T17:50:05.749Z",
