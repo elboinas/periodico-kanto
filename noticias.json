@@ -1,7 +1,140 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-09T19:19:06.671Z",
+  "actualizado": "2026-12-10T13:04:57.986Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j5",
+      "fecha": "2026-12-10T13:04:57.986Z",
+      "jornada": 5,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "planta",
+      "urgencia": "media",
+      "pokemon_protagonista": "Arcanine",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Casinos Azulona CF",
+      "etiquetas": [
+        "Previa",
+        "Jornada 5",
+        "Casinos Azulona CF",
+        "Arcanine",
+        "Venusaur"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 5 (temporada 1): Casinos Azulona CF"
+      },
+      "titular": "Previa J5: Aletico Paniagua – Casinos Azulona CF, duelo de máxima igualdad",
+      "subtitulo": "En casa y con Arcanine y Venusaur como estandartes, ante un rival de media 76 y tipo Planta y Hada.",
+      "cuerpo": [
+        "Llega la jornada 5 y el Aletico Paniagua abre las puertas de su estadio al Casinos Azulona CF. Los nuestros son 10º con 5 puntos, y el rival, 13º con 2.",
+        "El Casinos Azulona CF es un bloque de tipo Planta y Hada que forma con un 4-3-3 y una media de 76, 6 puntos por encima de nuestro once titular (70).",
+        "La responsabilidad recae sobre Arcanine (MCO, 78) y Venusaur (DFC, 77). La enfermería está vacía: el míster tiene a todos disponibles.",
+        "La afición espera señales. El partido puede inclinar la balanza hacia un lado u otro.",
+        "En el resto de la jornada destacan el Inter Orquídea – Atlético Ciudad Verde y el Athletic Arena – Fucsia CF."
+      ],
+      "firma": "Redacción · Pueblo Paleta"
+    },
+    {
+      "id": "nk-20261210-jornada_liga-pyxllj",
+      "fecha": "2026-12-10T13:04:57.986Z",
+      "jornada": 4,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 4",
+        "Real Unión Islas Naranja"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Casinos Azulona CF 1-1 Athletic Arena | Atlético Ciudad Verde 2-0 Club Escarcha | Fucsia CF 2-1 Club Pradera | Deportivo Lavanda 0-4 Real Unión Islas Naranja | Isla Canela Balonpié 1-4 Unión Celeste | Juventudes Paleta CF 3-1 Ciudad Plateada CF | SS Carmín 3-2 Azafrán FC"
+      },
+      "titular": "Jornada 4: el Real Unión Islas Naranja arrolla al Deportivo Lavanda (4-0)",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 12 puntos; el Isla Canela Balonpié cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 4: Casinos Azulona CF 1-1 Athletic Arena; Atlético Ciudad Verde 2-0 Club Escarcha; Fucsia CF 2-1 Club Pradera; Deportivo Lavanda 0-4 Real Unión Islas Naranja; Isla Canela Balonpié 1-4 Unión Celeste; Juventudes Paleta CF 3-1 Ciudad Plateada CF; SS Carmín 3-2 Azafrán FC.",
+        "El golpe de la jornada lo dio el Real Unión Islas Naranja, que no dejó opción al Deportivo Lavanda. Hubo 1 empate en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Real Unión Islas Naranja suma 12 puntos (4V 0E 0D, +16 de diferencia de goles). Abajo, el Isla Canela Balonpié es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261210-mercado_liga-6czvc5",
+      "fecha": "2026-12-10T13:04:57.986Z",
+      "jornada": 5,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Sandslash",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Azafrán FC",
+        "Isla Canela Balonpié",
+        "Casinos Azulona CF",
+        "Club Pradera"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Azafrán FC ficha a Sandslash (Tierra, media 74) por €3,9M. Sandslash sale del club. | Isla Canela Balonpié ficha a Chansey (Normal, media 63) por €520K. Primeape sale del club. | Casinos Azulona CF ficha a Hitmonlee (Lucha, media 69) por €1,6M. Golem sale del club. | Club Pradera ficha a Marowak (Tierra, media 74) por €3,9M. Farfetch'd sale del club. | Casinos Azulona CF se lleva a Butterfree en la puja por €500K."
+      },
+      "titular": "Mercado de la liga: 5 fichajes en 5 clubes",
+      "subtitulo": "Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.",
+      "cuerpo": [
+        "El mercado no descansa. El Azafrán FC incorpora a Sandslash (Tierra, media 74) (€3,9M. Sandslash sale del club). El Isla Canela Balonpié incorpora a Chansey (Normal, media 63) (€520K. Primeape sale del club). El Casinos Azulona CF incorpora a Hitmonlee (Lucha, media 69) (€1,6M. Golem sale del club). El Club Pradera incorpora a Marowak (Tierra, media 74) (€3,9M. Farfetch'd sale del club). El Un rival incorpora a Butterfree.",
+        "Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.",
+        "Seguiremos de cerca el mercado del resto de la liga en esta misma sección."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
+    {
+      "id": "nk-20261210-aficion-43yqmw",
+      "fecha": "2026-12-10T13:04:57.986Z",
+      "jornada": 5,
+      "seccion": "grada",
+      "tipo_evento": "aficion",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Grada",
+        "Afición",
+        "@spearow_critico",
+        "@pika_pika_gol"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "@spearow_critico: Camiseta de Alakazam comprada. No hay más que hablar. | @pika_pika_gol: ¡QUÉ PARTIDO! 1-0. El míster elptoboinas sabe lo que hace."
+      },
+      "titular": "Voz del estadio: fiesta en las redes del Aletico Paniagua",
+      "subtitulo": "2 mensajes de aficionados y más de 320 «me gusta»: así está el ánimo en la grada.",
+      "cuerpo": [
+        "El mensaje más compartido de la jornada lo firma @spearow_critico, que resumía así el sentir de buena parte de la grada: «Camiseta de Alakazam comprada. No hay más que hablar.» Más de 160 aficionados le dieron la razón.",
+        "No fue una voz aislada. @pika_pika_gol escribía «¡QUÉ PARTIDO! 1-0. El míster elptoboinas sabe lo que hace.».",
+        "Hacía tiempo que no se respiraba algo así. La grada ya se ha subido al tren y no piensa bajarse.",
+        "Esta columna recoge cada semana la voz de la afición. Si tienes algo que decirle al club, el estadio te escucha."
+      ],
+      "firma": "Voz del Estadio"
+    },
     {
       "id": "nk-20261209-17pwzpg",
       "fecha": "2026-12-09T19:18:38.051Z",
