@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:29:41.167Z",
+  "actualizado": "2026-12-10T18:29:44.935Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -352,6 +352,11 @@
   "historial": [
     {
       "jornada": 10,
+      "tipo": "racha",
+      "texto": "Racha de 3 victorias seguidas"
+    },
+    {
+      "jornada": 10,
       "tipo": "otro",
       "texto": "arc · traitor · start"
     },
@@ -419,11 +424,6 @@
       "jornada": 9,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Cloyster"
-    },
-    {
-      "jornada": 9,
-      "tipo": "mercado",
-      "texto": "Alerta de mercado: Magneton"
     }
   ],
   "liga": {

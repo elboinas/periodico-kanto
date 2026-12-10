@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:29:41.165Z",
+  "actualizado": "2026-12-10T18:29:44.932Z",
   "noticias": [
+    {
+      "id": "nk-20261210-12x4bti",
+      "fecha": "2026-12-10T18:29:11.753Z",
+      "jornada": 10,
+      "seccion": "portada",
+      "titular": "La racha, en números",
+      "subtitulo": "Todo lo que hay que saber, de un vistazo.",
+      "cuerpo": [
+        "▸ Jornada: 10.",
+        "▸ Clasificación: 6º con 18 puntos.",
+        "▸ Próximo rival: SS Carmín."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "alta",
+      "tipo_evento": "racha",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Portada",
+        "Normal"
+      ],
+      "formato": "datos",
+      "antetitulo": "En datos",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Racha de 3 victorias seguidas"
+      }
+    },
     {
       "id": "nk-20261210-rzx43x",
       "fecha": "2026-12-10T18:29:11.771Z",
