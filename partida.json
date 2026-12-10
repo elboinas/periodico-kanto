@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10T13:05:26.929Z",
+  "actualizado": "2026-12-10T13:05:34.127Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -297,6 +297,28 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Raichu",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Raichu",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Vileplume",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Vileplume",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
@@ -319,6 +341,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 4,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Vileplume!"
+    },
     {
       "jornada": 4,
       "tipo": "fichaje",
@@ -388,11 +415,6 @@
       "jornada": 3,
       "tipo": "otro",
       "texto": "arc · zorua"
-    },
-    {
-      "jornada": 3,
-      "tipo": "resultado",
-      "texto": "Empate 1-1 contra Athletic Arena en la jornada 3"
     }
   ],
   "liga": {

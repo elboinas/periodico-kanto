@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T13:05:26.926Z",
+  "actualizado": "2026-12-10T13:05:34.124Z",
   "noticias": [
+    {
+      "id": "nk-20261210-1x9mmns",
+      "fecha": "2026-12-10T13:05:19.732Z",
+      "jornada": 4,
+      "seccion": "mercado",
+      "titular": "¡Bombazo! Vileplume ya es nuevo jugador del club",
+      "subtitulo": "La dirección deportiva cierra la operación en un tiempo récord.",
+      "cuerpo": [
+        "La noticia corrió como la pólvora por los pasillos del estadio: Vileplume es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «¡Has fichado a Vileplume!».",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Planta a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Vileplume se suma a un vestuario en el que ya brillan Arcanine, Venusaur y Capitán Charizard.",
+        "En la grada, las bufandas ya llevan su nombre. Queda por ver si Vileplume responde a las expectativas cuando ruede el balón."
+      ],
+      "pokemon_protagonista": "Vileplume",
+      "tipo_elemental": "planta",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Planta",
+        "Vileplume"
+      ],
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Vileplume!"
+      }
+    },
     {
       "id": "nk-20261210-v9191g",
       "fecha": "2026-12-10T13:05:17.735Z",
