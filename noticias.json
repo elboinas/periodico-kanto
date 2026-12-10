@@ -1,7 +1,38 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T16:45:45.182Z",
+  "actualizado": "2026-12-10T16:45:49.648Z",
   "noticias": [
+    {
+      "id": "nk-20261210-nz0c4e",
+      "fecha": "2026-12-10T16:45:39.770Z",
+      "jornada": 5,
+      "seccion": "rumores",
+      "titular": "Mercado: arc · clause · Los clausulazos",
+      "subtitulo": "La noticia, al instante.",
+      "cuerpo": [
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Mesa de Mercado · Ciudad Carmín",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "arc · clause · Los clausulazos"
+      }
+    },
     {
       "id": "nk-20261210-kfbodv",
       "fecha": "2026-12-10T16:45:39.764Z",
