@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:29:35.488Z",
+  "actualizado": "2026-12-10T18:29:41.167Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -353,6 +353,11 @@
     {
       "jornada": 10,
       "tipo": "otro",
+      "texto": "arc · traitor · start"
+    },
+    {
+      "jornada": 10,
+      "tipo": "otro",
       "texto": "arc · zorua"
     },
     {
@@ -419,11 +424,6 @@
       "jornada": 9,
       "tipo": "mercado",
       "texto": "Alerta de mercado: Magneton"
-    },
-    {
-      "jornada": 9,
-      "tipo": "mercado",
-      "texto": "Alerta de mercado: Parasect"
     }
   ],
   "liga": {
