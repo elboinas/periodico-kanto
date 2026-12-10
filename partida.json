@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:22:36.195Z",
+  "actualizado": "2026-12-10T17:22:51.069Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -140,7 +140,7 @@
       "baja_jornadas": null,
       "especie": "Venusaur",
       "estado": "ok",
-      "media": 77,
+      "media": 80,
       "nombre": "Venusaur",
       "posicion": "DFC",
       "rareza": "inicial",
@@ -182,13 +182,13 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ninetales",
+      "especie": "Blastoise",
       "estado": "ok",
-      "media": 67,
-      "nombre": "Ninetales",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
+      "media": 66,
+      "nombre": "Blastoise",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": true,
       "titular": true
     },
     {
@@ -303,23 +303,12 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Ditto",
+      "especie": "Ninetales",
       "estado": "ok",
-      "media": 66,
-      "nombre": "Ditto",
-      "posicion": "LIB",
+      "media": 67,
+      "nombre": "Ninetales",
+      "posicion": "MC",
       "rareza": "común",
-      "shiny": true,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Venusaur",
-      "estado": "ok",
-      "media": 80,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
       "shiny": false,
       "titular": false
     },
@@ -366,6 +355,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 7,
+      "tipo": "evolucion",
+      "texto": "Ditto ha evolucionado a Blastoise"
+    },
     {
       "jornada": 7,
       "tipo": "fichaje",
@@ -435,11 +429,6 @@
       "jornada": 5,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Si se ha vendido a Charizard será por algo. Confío en el míster.»"
-    },
-    {
-      "jornada": 5,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Golem!"
     }
   ],
   "liga": {
