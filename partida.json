@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:46:34.578Z",
+  "actualizado": "2026-12-10T17:49:17.676Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -314,17 +314,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Tangela",
-      "estado": "ok",
-      "media": 60,
-      "nombre": "Tangela",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Magneton",
       "estado": "ok",
       "media": 66,
@@ -337,7 +326,7 @@
   ],
   "enfermeria": [],
   "economia": {
-    "dinero": 19.2915,
+    "dinero": 19.5915,
     "sobres": 0
   },
   "tramas": [
@@ -355,6 +344,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @venonat_ojos_al_balon: «Si se ha vendido a Tangela será por algo. Confío en el míster.»"
+    },
     {
       "jornada": 8,
       "tipo": "fichaje",
@@ -424,11 +418,6 @@
       "jornada": 7,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Raticate!"
-    },
-    {
-      "jornada": 7,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Charizard!"
     }
   ],
   "liga": {
