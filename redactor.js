@@ -332,7 +332,9 @@
         'La dirección deportiva cierra la operación en un tiempo récord.'
       ],
       cuerpo: [
-        'La noticia corrió como la pólvora por los pasillos del estadio: {P} es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «{CRUDO}».',
+        ['La noticia corrió como la pólvora por los pasillos del estadio: {P} es, desde hoy, jugador de pleno derecho de nuestro equipo. El aviso oficial no dejaba lugar a dudas: «{CRUDO}».',
+          'Ya es oficial: {P} firma por el club. La operación se cerró con discreción y el anuncio pilló por sorpresa a media ciudad.',
+          'Se acabaron los rumores. {P} se pone nuestra camiseta y la secretaría técnica respira tranquila tras semanas de negociaciones.'],
         'Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado{TIPOFRASE}. La pretemporada exprés empieza esta misma semana.',
         'En la grada, las bufandas ya llevan su nombre. Queda por ver si {P} responde a las expectativas cuando ruede el balón.'
       ]
@@ -385,7 +387,7 @@
         derrota: ['El míster pide calma: «Esto es muy largo».', 'Toca levantarse: la próxima jornada no espera a nadie.']
       },
       cuerpo: [
-        '{PITIDO} El acta oficial lo recogía así: «{CRUDO}».',
+        ['{PITIDO} El acta oficial lo recogía así: «{CRUDO}».', '{PITIDO}', '{PITIDO} Noventa minutos que dieron para mucho más de lo que dice el marcador.'],
         '{TECNICAPARRAFO}',
         '{CIERRE}'
       ]
@@ -524,6 +526,188 @@
     'Corresponsal · Ciudad Celeste',
     'Mesa de Mercado · Ciudad Carmín'
   ];
+
+  /* ------------------------------------------------------------------ */
+  /*  Géneros periodísticos: para que no todas las noticias sean iguales */
+  /* ------------------------------------------------------------------ */
+  var NOMBRE_FORMATO = {
+    cronica: 'Crónica', claves: 'Las claves', opinion: 'Opinión', flash: 'Última hora',
+    datos: 'En datos', perfil: 'Perfil', declaraciones: 'Declaraciones'
+  };
+  var FORMATOS_POR_TIPO = {
+    resultado: ['cronica', 'claves', 'opinion', 'flash', 'datos', 'declaraciones'],
+    fichaje: ['cronica', 'perfil', 'opinion', 'flash', 'declaraciones'],
+    sobre: ['cronica', 'flash', 'opinion'],
+    evolucion: ['cronica', 'perfil', 'declaraciones', 'flash'],
+    nivel: ['cronica', 'flash', 'declaraciones'],
+    lesion: ['cronica', 'flash', 'declaraciones'],
+    gol_supertecnica: ['cronica', 'opinion', 'flash'],
+    racha: ['cronica', 'opinion', 'datos'],
+    mercado: ['cronica', 'flash'],
+    otro: ['cronica', 'flash']
+  };
+
+  // Elige el género sin repetir los de las últimas noticias publicadas.
+  function elegirFormato(tipo, semilla, recientes) {
+    var lista = FORMATOS_POR_TIPO[tipo] || ['cronica'];
+    var evitar = (recientes || []).slice(0, 2);
+    var libres = lista.filter(function (f) { return evitar.indexOf(f) === -1; });
+    return elegir(libres.length ? libres : lista, semilla >>> 11);
+  }
+
+  function e(lista, s, k) { return lista[(s >>> (k || 0)) % lista.length]; }
+  function sinComillas(t) { return String(t || '').replace(/[«»"]/g, ''); }
+  function precioDe(crudo) { var m = /por\s+(€\s?[\d.,]+\s?[KkMm]?|[\d.,]+\s?(?:€|[KkMm]€?))/.exec(crudo); return m ? m[1].replace(/\s/g, '') : null; }
+  function cifraClub(ctx) {
+    if (!ctx || !ctx.posicion) return null;
+    return ctx.posicion + 'º con ' + ctx.puntos + (ctx.puntos === 1 ? ' punto' : ' puntos');
+  }
+
+  var FORMATOS = {
+    // Tres ideas numeradas
+    claves: function (o) {
+      var v = o.v;
+      if (o.tipo !== 'resultado') return null;
+      var c1 = {
+        victoria: 'El resultado. Un ' + v.M + ' que vale tres puntos y, sobre todo, confianza.',
+        goleada: 'El resultado. Un ' + v.M + ' sin discusión: el equipo fue superior de principio a fin.',
+        empate: 'El resultado. Un ' + v.M + ' que deja al equipo con la sensación de que pudo ser más.',
+        derrota: 'El resultado. Un ' + v.M + ' que duele y obliga a revisar muchas cosas.'
+      }[o.desenlace] || 'El resultado. ' + v.M + '.';
+      return {
+        titular: e(['Las claves del ' + v.M + o.v.CONTRA, 'Tres ideas para entender el ' + v.M + o.v.CONTRA, o.v.M + o.v.CONTRA + ': el partido en tres claves'], o.semilla, 2),
+        cuerpo: [
+          e(['Lo que nos dejó la jornada ' + o.jornada + ', punto por punto.', 'Más allá del marcador, el partido dejó tres lecturas.', 'Tres apuntes rápidos tras el pitido final.'], o.semilla, 4),
+          '1. ' + c1,
+          '2. El protagonista. ' + v.TECNICAPARRAFO,
+          '3. Lo que viene. ' + (o.extra || v.CIERRE)
+        ]
+      };
+    },
+
+    // Columna en primera persona
+    opinion: function (o) {
+      var v = o.v, s = o.semilla;
+      var arranque = {
+        victoria: ['Lo diré sin rodeos: este equipo empieza a parecerse al que soñamos en verano.', 'No me pidan mesura. Un ' + v.M + v.CONTRA + ' se celebra, y se celebra fuerte.'],
+        goleada: ['Hay tardes que justifican un abono entero. La de hoy fue una de ellas.', 'Llevo años en esta tribuna y pocas veces he escrito una columna tan fácil.'],
+        empate: ['Un empate es un examen aprobado a medias, y eso es exactamente lo que vimos.', 'Ni euforia ni drama: el ' + v.M + v.CONTRA + ' merece una lectura fría.'],
+        derrota: ['Hay derrotas que enseñan y derrotas que preocupan. La de hoy pertenece a las dos categorías.', 'Escribo esta columna con el ' + v.M + ' todavía clavado en el estómago.']
+      };
+      var porTipo = {
+        resultado: arranque[o.desenlace],
+        fichaje: ['Me gusta el fichaje de ' + v.P + ', y les explico por qué.', 'Cada verano llegan nombres. Pocos llegan con el aura de ' + v.P + '.'],
+        sobre: ['Confieso que los sobres me generan la misma ansiedad que un penalti en el minuto 90.', 'Abrir un sobre es lo más parecido a la lotería que tiene este deporte.'],
+        gol_supertecnica: ['He visto muchos goles desde esta tribuna. Como el de hoy, pocos.', 'Si alguien duda de por qué amamos este deporte, que vea la jugada de ' + v.HEROE + '.'],
+        racha: ['Prohibido soñar, dicen. Yo hace tiempo que me salté esa norma.', 'Los números no mienten, y los de este equipo empiezan a dar vértigo.']
+      }[o.tipo];
+      if (!porTipo) return null;
+      var cierre = {
+        victoria: 'Que nadie se equivoque: esto no ha hecho más que empezar.',
+        goleada: 'Guarden este partido. Dentro de unos meses querrán recordarlo.',
+        empate: 'El punto suma, pero el equipo tiene que exigirse más.',
+        derrota: 'Toca autocrítica, y toca ya. La temporada no espera a nadie.'
+      }[o.desenlace] || e(['Veremos si el tiempo me da la razón.', 'Esta columna estará vigilante.', 'Ojalá me equivoque; sospecho que no.'], s, 6);
+      var medio = o.tipo === 'resultado' ? v.TECNICAPARRAFO : (o.clasico[1] || o.clasico[0]);
+      return {
+        subtitulo: e(['La opinión de nuestro columnista desde el palco de prensa.', 'Columna de El Palco: análisis sin filtros.', 'Lo que piensa la tribuna de prensa, sin anestesia.'], s, 3),
+        cuerpo: [e(porTipo, s, 4), medio, o.extra, cierre],
+        firma: e(['Columna · El Palco', 'Opinión · Tribuna de prensa', 'Columna · Desde el córner'], s, 8)
+      };
+    },
+
+    // Breve, directo
+    flash: function (o) {
+      var v = o.v, s = o.semilla;
+      var res = sinComillas(v.RESUMEN);
+      var t = {
+        resultado: 'Final: ' + v.M + v.CONTRA,
+        fichaje: 'Última hora: ' + v.P + ' ficha por el club',
+        sobre: 'Última hora: ' + (o.poke ? 'sale ' + v.P + ' del sobre' : 'apertura de sobres en el club'),
+        evolucion: 'Última hora: ' + v.DE + ' evoluciona a ' + v.A,
+        nivel: 'Última hora: ' + v.P + ' sube de nivel' + v.NIVELX,
+        lesion: 'Última hora: ' + v.P + ', lesionado',
+        gol_supertecnica: 'Última hora: golazo de ' + v.HEROE,
+        mercado: 'Mercado: ' + res,
+        otro: 'Breve: ' + res
+      }[o.tipo];
+      if (!t) return null;
+      var linea = o.tipo === 'resultado' ? v.PITIDO : (o.clasico[1] || o.clasico[0]);
+      return {
+        titular: t,
+        subtitulo: e(['Lo contamos en dos líneas.', 'La noticia, al instante.', 'Breve desde la redacción.'], s, 3),
+        cuerpo: [linea, o.extra, e(['Ampliaremos.', 'Seguiremos informando.', 'Habrá más detalles en la próxima edición.'], s, 5)]
+      };
+    },
+
+    // Los números
+    datos: function (o) {
+      var v = o.v, ctx = o.ctx || {};
+      if (o.tipo !== 'resultado' && o.tipo !== 'racha') return null;
+      var lineas = [];
+      if (v.M) lineas.push('▸ Resultado: ' + v.M + (o.rival ? ' ante ' + o.rival : '') + '.');
+      lineas.push('▸ Jornada: ' + o.jornada + '.');
+      if (cifraClub(ctx)) lineas.push('▸ Clasificación: ' + cifraClub(ctx) + '.');
+      if (o.poke) lineas.push('▸ Nombre propio: ' + o.poke.nombre + '.');
+      if (v.TEC && v.TEC !== 'la supertécnica') lineas.push('▸ Supertécnica: «' + v.TEC + '».');
+      if (ctx.proximo_rival) lineas.push('▸ Próximo rival: ' + ctx.proximo_rival + '.');
+      return {
+        titular: o.tipo === 'resultado' ? 'El ' + v.M + v.CONTRA + ', en números' : 'La racha, en números',
+        subtitulo: 'Todo lo que hay que saber, de un vistazo.',
+        cuerpo: lineas.concat([v.CIERRE || null])
+      };
+    },
+
+    // Ficha del jugador
+    perfil: function (o) {
+      var v = o.v;
+      if (!o.poke) return null;
+      var precio = precioDe(o.crudo);
+      return {
+        titular: e(['Así es ' + v.P + ', ' + (o.tipo === 'evolucion' ? 'la nueva versión de ' + v.DE : 'el nuevo fichaje'), 'Perfil: ' + v.P + ', ' + (o.tipo === 'evolucion' ? 'evolución confirmada' : 'nuevo inquilino del vestuario'), 'Quién es ' + v.P + ' y qué aporta al equipo'], o.semilla, 2),
+        cuerpo: [
+          '▸ Nombre: ' + v.P + '.',
+          '▸ Tipo: ' + o.tipoNombre + '.',
+          precio ? '▸ Coste de la operación: ' + precio + '.' : null,
+          o.tipo === 'evolucion' ? '▸ Antes: ' + v.DE + '.' : null,
+          'Qué aporta. ' + (o.clasico[1] || 'Un perfil distinto para una plantilla que necesitaba alternativas.'),
+          o.extra
+        ]
+      };
+    },
+
+    // Declaraciones (inventadas en tono de rueda de prensa, atribuidas al cuerpo técnico)
+    declaraciones: function (o) {
+      var v = o.v, s = o.semilla;
+      var mister = (o.ctx && o.ctx.manager) ? 'el míster ' + o.ctx.manager : 'el míster';
+      var frases = {
+        resultado: {
+          victoria: ['«El equipo ha hecho lo que habíamos trabajado durante la semana»', '«Tres puntos importantes, pero no nos volvemos locos»'],
+          goleada: ['«Hoy ha salido todo, y eso no pasa siempre: hay que disfrutarlo»', '«Estoy orgulloso del grupo; han jugado de memoria»'],
+          empate: ['«Nos llevamos un punto, pero merecimos algo más»', '«Hay que ser más contundentes en las áreas»'],
+          derrota: ['«La responsabilidad es mía, el grupo lo ha dado todo»', '«Hay que levantarse rápido; esto es muy largo»']
+        }[o.desenlace],
+        fichaje: ['«' + v.P + ' es un jugador que seguíamos desde hace tiempo»', '«Llega para competir y para hacernos mejores»'],
+        evolucion: ['«El salto de ' + v.DE + ' nos da otra dimensión»', '«Es el fruto del trabajo diario en la ciudad deportiva»'],
+        nivel: ['«' + v.P + ' está creciendo a un ritmo espectacular»', '«Entrena como nadie y eso se nota»'],
+        lesion: ['«Es un golpe, pero tenemos plantilla para competir»', '«Esperamos recuperar a ' + v.P + ' cuanto antes»']
+      }[o.tipo];
+      if (!frases) return null;
+      var cita = e(frases, s, 4);
+      return {
+        titular: o.tipo === 'resultado'
+          ? cita.replace(/[«»]/g, '').replace(/^./, function (c) { return c.toUpperCase(); }) + ', dice ' + mister + ' tras el ' + v.M
+          : mister.replace(/^el/, 'El') + ', sobre ' + v.P + ': ' + cita,
+        subtitulo: 'Lo que se dijo en la sala de prensa tras ' + (o.tipo === 'resultado' ? 'el ' + v.M + v.CONTRA : 'la noticia del día') + '.',
+        cuerpo: [
+          'Comparecencia breve y sin rodeos. Preguntado por ' + (o.tipo === 'resultado' ? 'el partido' : 'la actualidad del club') + ', ' + mister + ' fue claro: ' + cita + '.',
+          o.tipo === 'resultado' ? v.TECNICAPARRAFO : (o.clasico[1] || null),
+          'Sobre lo que viene, ' + mister + ' no quiso mojarse: ' + e(['«Partido a partido»', '«Ahora toca descansar y pensar en el siguiente»', '«No miro la clasificación, miro al grupo»'], s, 6) + '.',
+          o.extra
+        ]
+      };
+    }
+  };
 
   /* ------------------------------------------------------------------ */
   /*  Función principal                                                  */
@@ -666,9 +850,26 @@
     if (!poke && tipoEvento !== 'resultado') titular = titular.replace(/^La nueva estrella/, Pmay);
     var subtitulo = capitalizar(rellenar(elegir(subLista, semilla >>> 3), v));
     if (!subtitulo) subtitulo = 'La redacción de Kanto recoge el último aviso llegado desde el campo.';
-    var cuerpo = pl.cuerpo.map(function (p) { return capitalizar(rellenar(p, v)); }).filter(Boolean);
+    var cuerpo = pl.cuerpo.map(function (p, i) { return capitalizar(rellenar(Array.isArray(p) ? elegir(p, semilla >>> (7 + i)) : p, v)); }).filter(Boolean);
     var extra = parrafoContexto(opciones.partida, tipoEvento, poke ? poke.nombre : null);
     if (extra) cuerpo.splice(cuerpo.length - 1, 0, extra);
+
+    // Género periodístico: crónica, claves, opinión, última hora, en datos, perfil…
+    var firma = elegir(FIRMAS, semilla >>> 5);
+    var formato = elegirFormato(tipoEvento, semilla, opciones.recientes);
+    if (formato !== 'cronica') {
+      var alt = FORMATOS[formato]({
+        tipo: tipoEvento, desenlace: desenlace, v: v, poke: poke, rival: rival, jornada: jornada,
+        extra: extra, ctx: opciones.partida || null, crudo: crudo, semilla: semilla, tipoNombre: tipoNombre,
+        clasico: cuerpo
+      });
+      if (alt) {
+        if (alt.titular) titular = capitalizar(alt.titular);
+        if (alt.subtitulo) subtitulo = capitalizar(alt.subtitulo);
+        if (alt.cuerpo) cuerpo = alt.cuerpo.filter(Boolean).map(capitalizar);
+        if (alt.firma) firma = alt.firma;
+      } else formato = 'cronica';
+    }
 
     var etiquetas = [SECCIONES[seccion].nombre, tipoNombre];
     if (poke) etiquetas.push(poke.nombre);
@@ -691,7 +892,9 @@
       supertecnica: tecnica || null,
       rival: rival || null,
       etiquetas: etiquetas,
-      firma: elegir(FIRMAS, semilla >>> 5),
+      formato: formato,
+      antetitulo: NOMBRE_FORMATO[formato],
+      firma: firma,
       fuente: {
         origen: evento.origen || 'pokesoccer.com',
         via: evento.via || 'desconocida',

@@ -395,13 +395,18 @@
     return '<article class="portada__noticia" tabindex="0" data-id="' + esc(n.id) + '">' +
       '<div>' +
         htmlEtiquetas(n) +
-        '<h2 class="portada__titular">' + esc(n.titular) + '</h2>' +
+        htmlAntetitulo(n) + '<h2 class="portada__titular">' + esc(n.titular) + '</h2>' +
         '<p class="portada__subtitulo">' + esc(n.subtitulo) + '</p>' +
         '<div class="portada__entradilla">' + p.map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') + '</div>' +
         '<p class="firma">' + esc(n.firma || 'Redacción') + ' · Sigue leyendo →</p>' +
       '</div>' +
       htmlFoto(n) +
     '</article>';
+  }
+
+  // Género de la pieza (Opinión, Las claves, Última hora…) encima del titular
+  function htmlAntetitulo(n) {
+    return n.antetitulo && n.formato !== 'cronica' ? '<p class="antetitulo antetitulo--' + esc(n.formato || '') + '">' + esc(n.antetitulo) + '</p>' : '';
   }
 
   function htmlTarjeta(n) {
@@ -411,7 +416,7 @@
       '" tabindex="0" data-id="' + esc(n.id) + '">' +
       htmlEtiquetas(n) +
       (n.marcador ? '<span class="tarjeta__marcador">' + esc(n.marcador) + '</span>' : '') +
-      '<h3 class="tarjeta__titular">' + esc(n.titular) + '</h3>' +
+      htmlAntetitulo(n) + '<h3 class="tarjeta__titular">' + esc(n.titular) + '</h3>' +
       '<p class="tarjeta__subtitulo">' + esc(n.subtitulo) + '</p>' +
       '<p class="tarjeta__extracto">' + esc(extracto) + '</p>' +
       '<div class="tarjeta__pie"><span class="firma">' + esc(n.firma || 'Redacción') + '</span></div>' +
@@ -434,7 +439,7 @@
     ].filter(function (f) { return f[1] != null && f[1] !== ''; });
 
     return htmlEtiquetas(n) +
-      '<h2 class="lector__titular" id="lector-titular">' + esc(n.titular) + '</h2>' +
+      htmlAntetitulo(n) + '<h2 class="lector__titular" id="lector-titular">' + esc(n.titular) + '</h2>' +
       '<p class="lector__subtitulo">' + esc(n.subtitulo) + '</p>' +
       htmlFoto(n) +
       '<div class="lector__cuerpo">' + cuerpoParrafos(n).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('') + '</div>' +

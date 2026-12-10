@@ -765,3 +765,18 @@ dialog::backdrop { background: rgba(27,26,23,.6); backdrop-filter: blur(2px); }
   .mesa__tabla { grid-row: auto; }
   .mesa__jornada { margin-top: 14px; }
 }
+
+/* Antetítulo: género de la pieza (Opinión, Las claves, Última hora…) */
+.antetitulo {
+  margin: 0 0 .2rem;
+  font: 700 .72rem/1.2 var(--fuente-sans, system-ui, sans-serif);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--rojo, #c8102e);
+}
+.antetitulo--opinion { font-style: italic; color: #5a3e8c; }
+.antetitulo--flash::before { content: "● "; animation: parpadeo 1.2s steps(2, start) infinite; }
+.antetitulo--datos, .antetitulo--claves { color: #1d5a8c; }
+.antetitulo--declaraciones::before { content: "“ "; }
+@keyframes parpadeo { to { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .antetitulo--flash::before { animation: none; } }

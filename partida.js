@@ -98,21 +98,38 @@
     return 'f-' + (f.temporada || 0) + '-' + (f.propio ? 'nos' : limpio(f.club)) + '-' + limpio(f.jugador || f.especie) + '-' + limpio(f.precio);
   }
 
+  function limpiarFichaje(f) {
+    if (!f || !f.jugador) return f;
+    return Object.assign({}, f, {
+      jugador: String(f.jugador).replace(/\s*\(.*$/, ''),
+      precio: f.precio ? String(f.precio).replace(/\.\s.*$/, '').replace(/\.$/, '') : f.precio
+    });
+  }
+
   function fusionarFichajes(p, lista) {
-    var previos = (p.fichajes || []).map(function (f) { return Object.assign({}, f, { id: idDe(f) }); })
+    var nuestros = [p.club && p.club.nombre, p.club && p.club.nombre_fijo, 'aletico paniagua'].filter(Boolean).map(norm);
+    var esNuestro = function (club) { return !!club && nuestros.indexOf(norm(club)) !== -1; };
+    var previos = (p.fichajes || [])
+      // limpia restos del formato antiguo del feed ("Weepinbell (Planta…)", "€5,5M. Dragonite sale…", club null)
+      .filter(function (f) { return f.club && f.jugador; })
+      .map(limpiarFichaje)
+      .map(function (f) { return Object.assign({}, f, { id: idDe(f) }); })
       .filter(function (f, i, a) { return a.findIndex(function (g) { return g.id === f.id; }) === i; });
     var ids = {};
     previos.forEach(function (f) { ids[f.id] = true; });
     var nuevos = [];
     lista.forEach(function (f) {
+      if (!f || !f.jugador || !f.club) return;
+      f = Object.assign({}, f, { propio: !!f.propio || esNuestro(f.club) });
       var id = idDe(f);
       if (ids[id]) return;
       ids[id] = true;
       var j = f.propio ? buscarJugador(p, f.especie || f.jugador) : null;
       nuevos.push({
-        id: id, tipo: 'alta', propio: !!f.propio, club: f.propio ? p.club.nombre : f.club,
+        id: id, tipo: f.tipo === 'baja' ? 'baja' : 'alta', propio: f.propio, club: f.propio ? p.club.nombre : f.club,
         jugador: f.jugador, especie: f.especie, precio: f.precio, shiny: !!f.shiny,
-        posicion: j ? j.posicion : null, media: j ? j.media : null, rareza: j ? j.rareza : null,
+        posicion: j ? j.posicion : null, media: j ? j.media : (f.media_juego || null), rareza: j ? j.rareza : null,
+        tipos: f.tipos || null, sale: f.sale || null, puja: !!f.puja,
         temporada: f.temporada, jornada: f.jornada, texto: f.texto
       });
     });
@@ -138,7 +155,7 @@
   function novedades(antes, despues) {
     antes = antes || {};
     var ra = antes.liga && antes.liga.resultados, rd = despues.liga && despues.liga.resultados;
-    var idsF = {}; (antes.fichajes || []).forEach(function (f) { idsF[idDe(f)] = true; });
+    var idsF = {}; (antes.fichajes || []).forEach(function (f) { idsF[idDe(f)] = true; idsF[idDe(limpiarFichaje(f))] = true; });
     var idsM = {}; ((antes.aficion && antes.aficion.mensajes) || []).forEach(function (m) { idsM[m.id] = true; });
     return {
       resultados: rd && (!ra || ra.jornada !== rd.jornada) ? rd : null,

@@ -133,24 +133,70 @@
   /*  Mercado de la liga: fichajes de los demás clubes                   */
   /* ------------------------------------------------------------------ */
   function mercadoLiga(fichajes, partida, ahora) {
-    var ajenos = (fichajes || []).filter(function (f) { return f && !f.propio; });
+    var ajenos = (fichajes || []).filter(function (f) { return f && !f.propio && f.club && f.jugador && f.tipo !== 'baja'; });
     if (!ajenos.length) return null;
     var porClub = {};
-    ajenos.forEach(function (f) { (porClub[f.club || 'Un rival'] = porClub[f.club || 'Un rival'] || []).push(f); });
+    ajenos.forEach(function (f) { (porClub[f.club] = porClub[f.club] || []).push(f); });
     var clubes = Object.keys(porClub);
-    var top = ajenos.filter(function (f) { return f.precio; })[0] || ajenos[0];
-    var n = base('mercado', 'mercado_liga', ajenos.map(function (f) { return f.id || f.texto; }).join('|'), partida, ahora);
-    n.titular = ajenos.length === 1
-      ? 'El ' + top.club + ' se mueve: ficha a ' + top.jugador + (top.precio ? ' por ' + top.precio : '')
-      : 'Mercado de la liga: ' + ajenos.length + ' fichajes en ' + clubes.length + (clubes.length === 1 ? ' club' : ' clubes');
-    n.subtitulo = 'Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.';
-    n.cuerpo = [
-      'El mercado no descansa. ' + clubes.map(function (c) {
-        return 'El ' + c + ' incorpora a ' + listaY(porClub[c].map(function (f) { return f.jugador + (f.precio ? ' (' + f.precio + ')' : ''); }));
-      }).join('. ') + '.',
-      'Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.',
-      'Seguiremos de cerca el mercado del resto de la liga en esta misma sección.'
-    ];
+    var valor = function (f) { var m = /([\d.,]+)\s*([KkMm])?/.exec(String(f.precio || '')); if (!m) return 0; var x = parseFloat(m[1].replace(/\./g, '').replace(',', '.')); return x * (/m/i.test(m[2] || '') ? 1e6 : /k/i.test(m[2] || '') ? 1e3 : 1); };
+    var top = ajenos.slice().sort(function (a, b) { return valor(b) - valor(a) || (b.media || 0) - (a.media || 0); })[0];
+    var clave = ajenos.map(function (f) { return f.id || f.texto; }).join('|');
+    var s = hash(clave);
+    var n = base('mercado', 'mercado_liga', clave, partida, ahora);
+    var desc = function (f) { return f.jugador + (f.tipos ? ', de tipo ' + f.tipos.toLowerCase() : '') + (f.media ? ' y media ' + f.media : ''); };
+    var formato = ajenos.length === 1 ? 'flash' : elegir(['cronica', 'datos', 'claves'], s);
+    n.formato = formato;
+    n.antetitulo = { cronica: 'Crónica', datos: 'En datos', claves: 'Las claves', flash: 'Última hora' }[formato];
+
+    if (ajenos.length === 1) {
+      n.titular = elegir([
+        'El ' + top.club + ' se refuerza con ' + top.jugador + (top.precio ? ' por ' + top.precio : ''),
+        top.jugador + ' cambia de aires: firma por el ' + top.club,
+        'Movimiento en el ' + top.club + ': llega ' + top.jugador
+      ], s);
+      n.subtitulo = top.sale ? 'A cambio, ' + top.sale + ' abandona la disciplina del club.' : (top.puja ? 'Operación cerrada en la puja del mercado.' : 'Un rival menos dormido en el mercado.');
+      n.cuerpo = [
+        'El ' + top.club + ' ha cerrado la llegada de ' + desc(top) + (top.precio ? ', en una operación de ' + top.precio : '') + '.',
+        top.sale ? 'Para hacer sitio, ' + top.sale + ' deja el club.' : null,
+        'Seguiremos informando.'
+      ].filter(Boolean);
+    } else {
+      n.titular = elegir([
+        'Mercado de la liga: ' + ajenos.length + ' fichajes en ' + clubes.length + (clubes.length === 1 ? ' club' : ' clubes'),
+        top.jugador + (top.precio ? ' (' + top.precio + ')' : '') + ' encabeza un mercado movido en la liga',
+        'Los rivales se arman: ' + listaY(clubes.slice(0, 2).map(function (c) { return 'el ' + c; })) + (clubes.length > 2 ? ' y ' + (clubes.length - 2) + ' más' : '') + ' fichan',
+        'Baile de fichajes: ' + ajenos.length + ' caras nuevas en la liga'
+      ], s);
+      n.subtitulo = elegir([
+        'Los rivales también refuerzan sus plantillas. Repasamos los movimientos del resto de la competición.',
+        'La operación más cara: ' + top.jugador + ' al ' + top.club + (top.precio ? ' por ' + top.precio : '') + '.',
+        'Quién llega, a dónde y por cuánto: el mercado de la jornada, al detalle.'
+      ], s.slice(1) || s);
+      if (formato === 'datos') {
+        n.cuerpo = ajenos.slice(0, 8).map(function (f) {
+          return '▸ ' + f.club + ': ' + f.jugador + (f.tipos ? ' (' + f.tipos + (f.media ? ', ' + f.media : '') + ')' : '') + (f.precio ? ' — ' + f.precio : '') + (f.sale ? '. Sale ' + f.sale : '') + '.';
+        }).concat(['Cada refuerzo rival es un partido más difícil en el calendario.']);
+      } else if (formato === 'claves') {
+        var caro = top, mejor = ajenos.slice().sort(function (a, b) { return (b.media || 0) - (a.media || 0); })[0];
+        var activo = clubes.slice().sort(function (a, b) { return porClub[b].length - porClub[a].length; })[0];
+        n.cuerpo = [
+          'Tres apuntes del mercado de la liga.',
+          '1. La operación más cara: ' + caro.jugador + ' al ' + caro.club + (caro.precio ? ' por ' + caro.precio : '') + '.',
+          mejor && mejor.media ? '2. El de más calidad: ' + mejor.jugador + ', media ' + mejor.media + ', para el ' + mejor.club + '.' : '2. Nadie quiere quedarse atrás: ' + clubes.length + ' clubes han movido ficha.',
+          '3. El más activo: el ' + activo + ', con ' + porClub[activo].length + (porClub[activo].length === 1 ? ' incorporación.' : ' incorporaciones.')
+        ];
+      } else {
+        n.cuerpo = [
+          'El mercado no descansa. ' + clubes.map(function (c) {
+            return 'El ' + c + ' incorpora a ' + listaY(porClub[c].map(function (f) { return f.jugador + (f.precio ? ' (' + f.precio + ')' : ''); }));
+          }).join('. ') + '.',
+          elegir(['Movimientos que obligan a tomar nota: cada refuerzo rival es un partido más difícil en el calendario.',
+            'Nadie se queda quieto. La liga se encarece y la exigencia sube jornada a jornada.',
+            'En las oficinas del club se toma nota: los rivales no esperan.'], s),
+          'Seguiremos de cerca el mercado del resto de la liga en esta misma sección.'
+        ];
+      }
+    }
     n.pokemon_protagonista = top.especie || top.jugador || null;
     n.etiquetas = ['Mercado de la liga'].concat(clubes.slice(0, 4));
     n.firma = 'Sección de Mercado · Ciudad Azulona';
@@ -215,6 +261,31 @@
         entregada: 'La grada está entregada y promete llevar en volandas al equipo.' }[term] : null,
       ajenos.length ? 'En el resto de la jornada destacan el ' + ajenos.slice(0, 2).map(function (m) { return m[0] + ' – ' + m[1]; }).join(' y el ') + '.' : null
     ].filter(Boolean);
+    // Variedad: según la jornada, la previa sale como crónica, en claves o como apuesta de la redacción
+    var sp = hash('previa' + j + rival);
+    var fmt = elegir(['cronica', 'claves', 'pronostico'], sp);
+    n.formato = fmt;
+    n.antetitulo = { cronica: 'Previa', claves: 'Las claves', pronostico: 'El pronóstico' }[fmt];
+    if (fmt === 'claves') {
+      n.titular = elegir(['Tres claves para el ' + club + ' – ' + rival, 'Lo que hay que saber antes del ' + club + ' – ' + rival, 'Jornada ' + j + ': el duelo ante el ' + rival + ', en tres claves'], sp);
+      n.cuerpo = [
+        '1. El rival. ' + (info.media ? 'Bloque de tipo ' + (tipos || 'variado') + ', ' + (info.formacion || 'dibujo clásico') + ' y media ' + info.media + (dif != null ? (dif > 0 ? ': ' + dif + ' puntos más que nuestro once.' : dif < 0 ? ': ' + (-dif) + ' puntos menos que nuestro once.' : ': igualdad total.') : '.') : 'Un rival por descubrir.'),
+        '2. Nuestros hombres. ' + (estrellas.length ? estrellas.map(function (x) { return x.nombre + ' (' + x.media + ')'; }).join(' y ') + ' tiran del carro. ' : '') + (bajas.length ? 'Baja de ' + listaY(bajas) + '.' : 'Sin bajas.'),
+        '3. El ambiente. ' + ({ indignada: 'Grada indignada: hace falta una reacción.', 'escéptica': 'Grada escéptica: toca convencer.', expectante: 'Grada expectante: el partido puede marcar el rumbo.', entregada: 'Grada entregada: el estadio empujará.' }[term] || (local ? 'Se juega en casa.' : 'Se juega fuera.'))
+      ];
+    } else if (fmt === 'pronostico') {
+      var fav = dif == null ? null : dif >= 5 ? 'rival' : dif <= -5 ? 'nos' : 'igual';
+      var apuesta = fav === 'rival' ? (local ? '1-1' : '1-2') : fav === 'nos' ? (local ? '2-0' : '2-1') : '1-1';
+      n.titular = elegir(['La redacción se moja: ' + club + ' ' + apuesta + ' ' + rival, 'Nuestro pronóstico para la jornada ' + j + ': ' + apuesta + ' ante el ' + rival, '¿Qué pasará ante el ' + rival + '? La redacción apuesta por un ' + apuesta], sp);
+      n.subtitulo = fav === 'rival' ? 'Los números dicen que el rival es favorito; el corazón, que no está todo dicho.'
+        : fav === 'nos' ? 'Toca ganar: los números están de nuestro lado.' : 'Partido de moneda al aire.';
+      n.cuerpo = [
+        'Cada semana, la redacción se juega su prestigio con un pronóstico. Esta vez apostamos por un ' + apuesta + '.',
+        n.cuerpo[1] || null,
+        estrellas.length ? 'Si hay que señalar a alguien, ojo a ' + estrellas[0].nombre + ': cuando aparece, el equipo es otro.' : null,
+        'El lunes, en estas mismas páginas, comprobaremos si acertamos.'
+      ].filter(Boolean);
+    }
     n.etiquetas = ['Previa', 'Jornada ' + j, rival].concat(estrellas.map(function (x) { return x.nombre; }));
     n.firma = 'Redacción · Pueblo Paleta';
     n.fuente.texto_crudo = 'Previa automática de la jornada ' + j;
