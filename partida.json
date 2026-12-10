@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:29:48.791Z",
+  "actualizado": "2026-12-10T18:29:54.141Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -351,6 +351,11 @@
   ],
   "historial": [
     {
+      "jornada": 11,
+      "tipo": "previa",
+      "texto": "Previa de la jornada 11 (temporada 1): SS Carmín"
+    },
+    {
       "jornada": 10,
       "tipo": "racha",
       "texto": "Racha de 3 victorias seguidas"
@@ -419,11 +424,6 @@
       "jornada": 10,
       "tipo": "previa",
       "texto": "Previa de la jornada 10 (temporada 1): Juventudes Paleta CF"
-    },
-    {
-      "jornada": 9,
-      "tipo": "mercado",
-      "texto": "Alerta de mercado: Cloyster"
     }
   ],
   "liga": {

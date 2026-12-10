@@ -1,7 +1,43 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:29:44.932Z",
+  "actualizado": "2026-12-10T18:29:54.138Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j11",
+      "fecha": "2026-12-10T18:29:54.137Z",
+      "jornada": 11,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "electrico",
+      "urgencia": "media",
+      "pokemon_protagonista": "FRIGOADRI",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "SS Carmín",
+      "etiquetas": [
+        "Previa",
+        "Jornada 11",
+        "SS Carmín",
+        "FRIGOADRI",
+        "SERENA"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 11 (temporada 1): SS Carmín"
+      },
+      "titular": "¿Qué pasará ante el SS Carmín? La redacción apuesta por un 1-1",
+      "subtitulo": "Los números dicen que el rival es favorito; el corazón, que no está todo dicho.",
+      "cuerpo": [
+        "Cada semana, la redacción se juega su prestigio con un pronóstico. Esta vez apostamos por un 1-1.",
+        "El SS Carmín es un bloque de tipo Eléctrico y Normal que forma con un 3-5-2 y una media de 90, 14 puntos por encima de nuestro once titular (76).",
+        "Si hay que señalar a alguien, ojo a FRIGOADRI: cuando aparece, el equipo es otro.",
+        "El lunes, en estas mismas páginas, comprobaremos si acertamos."
+      ],
+      "formato": "pronostico",
+      "antetitulo": "El pronóstico",
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261210-12x4bti",
       "fecha": "2026-12-10T18:29:11.753Z",
