@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T18:05:15.801Z",
+  "actualizado": "2026-12-10T18:05:19.956Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -334,6 +334,11 @@
   ],
   "historial": [
     {
+      "jornada": 9,
+      "tipo": "aficion",
+      "texto": "6 mensaje(s) nuevo(s) de la afición: @zorua_misterioso: «Caterpie, te reto: un partido en la grada con nosotros y luego me cuentas.» · @caterpie_dice_la_verdad: «El rival jugaba con los ojos cerrados."
+    },
+    {
       "jornada": 10,
       "tipo": "previa",
       "texto": "Previa de la jornada 10 (temporada 1): Juventudes Paleta CF"
@@ -402,11 +407,6 @@
       "jornada": 8,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @vulpix_6colas: «Tenía la camiseta de Onix… ¿ahora qué hago con ella?»"
-    },
-    {
-      "jornada": 8,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Absol_lucasetos!"
     }
   ],
   "liga": {
