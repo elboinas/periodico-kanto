@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-10T17:46:00.697Z",
+  "actualizado": "2026-12-10T17:46:05.233Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -311,12 +311,45 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Blastoise",
+      "estado": "ok",
+      "media": 77,
+      "nombre": "Blastoise",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Tangela",
+      "estado": "ok",
+      "media": 60,
+      "nombre": "Tangela",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Magneton",
+      "estado": "ok",
+      "media": 66,
+      "nombre": "Magneton",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [],
   "economia": {
     "dinero": 12.59,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -333,6 +366,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 8,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Magneton!"
+    },
     {
       "jornada": 8,
       "tipo": "resultado",
@@ -402,11 +440,6 @@
       "jornada": 7,
       "tipo": "otro",
       "texto": "note · Capitán Charizar, mejor jugador del partido"
-    },
-    {
-      "jornada": 7,
-      "tipo": "resultado",
-      "texto": "note · Capitán Charizar te envía el informe del partido (2-2)"
     }
   ],
   "liga": {
