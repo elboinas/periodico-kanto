@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:44:46.219Z",
+  "actualizado": "2026-12-14T20:44:51.384Z",
   "noticias": [
+    {
+      "id": "nk-20261214-1gstrhw",
+      "fecha": "2026-12-14T20:44:54.161Z",
+      "jornada": 13,
+      "seccion": "rumores",
+      "titular": "Rumores en las oficinas: politoed vendido: +€1,6M",
+      "subtitulo": "El teléfono de la secretaría técnica no deja de sonar.",
+      "cuerpo": [
+        "El mercado de PokéSoccer nunca duerme. El último aviso decía así: «Politoed vendido: +€1,6M».",
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando de cualquier movimiento en esta sección."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Normal"
+      ],
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Politoed vendido: +€1,6M"
+      }
+    },
     {
       "id": "nk-20261214-1i3u1x1",
       "fecha": "2026-12-14T20:44:41.130Z",
