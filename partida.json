@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:44:07.818Z",
+  "actualizado": "2026-12-14T20:44:15.796Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -373,6 +373,11 @@
   ],
   "historial": [
     {
+      "jornada": 13,
+      "tipo": "previa",
+      "texto": "Previa de la jornada 13 (temporada 1): Ciudad Plateada CF"
+    },
+    {
       "jornada": 12,
       "tipo": "aficion",
       "texto": "5 mensaje(s) nuevo(s) de la afición: @oddish_curva_sur: «Ya hay pancartas de Alakazam y Exeggutor en la grada 😂» · @zorua_misterioso: «@caterpie_dice_la_verdad otra vez tú… ¿no te cansas de odiar? No"
@@ -441,11 +446,6 @@
       "jornada": 11,
       "tipo": "previa",
       "texto": "Previa de la jornada 11 (temporada 1): SS Carmín"
-    },
-    {
-      "jornada": 10,
-      "tipo": "racha",
-      "texto": "Racha de 3 victorias seguidas"
     }
   ],
   "liga": {

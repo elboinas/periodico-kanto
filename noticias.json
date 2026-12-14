@@ -1,7 +1,44 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:44:02.689Z",
+  "actualizado": "2026-12-14T20:44:15.794Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j13",
+      "fecha": "2026-12-14T20:44:15.794Z",
+      "jornada": 13,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "roca",
+      "urgencia": "media",
+      "pokemon_protagonista": "FRIGOADRI",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Ciudad Plateada CF",
+      "etiquetas": [
+        "Previa",
+        "Jornada 13",
+        "Ciudad Plateada CF",
+        "FRIGOADRI",
+        "SERENA"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 13 (temporada 1): Ciudad Plateada CF"
+      },
+      "titular": "Previa J13: el Aletico Paniagua se mide a un Ciudad Plateada CF que parte como favorito",
+      "subtitulo": "En casa y con FRIGOADRI y SERENA como estandartes, ante un rival de media 88 y tipo Roca y Tierra.",
+      "cuerpo": [
+        "Llega la jornada 13 y el Aletico Paniagua abre las puertas de su estadio al Ciudad Plateada CF. Los nuestros son 6º con 21 puntos, y el rival, 11º con 10.",
+        "El Ciudad Plateada CF es un bloque de tipo Roca y Tierra que forma con un 4-2-3-1 y una media de 88, 13 puntos por encima de nuestro once titular (75).",
+        "La responsabilidad recae sobre FRIGOADRI (DFC, 90) y SERENA (LD, 80). El míster no podrá contar con Venusaur, en la enfermería.",
+        "La afición espera señales. El partido puede inclinar la balanza hacia un lado u otro.",
+        "En el resto de la jornada destacan el Azafrán FC – Unión Celeste y el SS Carmín – Real Unión Islas Naranja."
+      ],
+      "formato": "cronica",
+      "antetitulo": "Previa",
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261214-1sufygs",
       "fecha": "2026-12-14T20:44:07.107Z",
