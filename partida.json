@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:28:23.277Z",
+  "actualizado": "2026-12-14T20:28:28.858Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -16,21 +16,21 @@
   "jornada": 12,
   "proximo_rival": "Azafrán FC",
   "ultimo_partido": {
-    "jornada": 10,
-    "rival": "Juventudes Paleta CF",
-    "marcador": "1-0",
-    "resultado": "V",
+    "jornada": 11,
+    "rival": "SS Carmín",
+    "marcador": "0-1",
+    "resultado": "D",
     "supertecnica": null
   },
   "racha": {
-    "actual": "V",
-    "n": 4,
+    "actual": "D",
+    "n": 1,
     "ultimos": [
+      "D",
       "V",
       "V",
       "V",
-      "V",
-      "E"
+      "V"
     ]
   },
   "clasificacion": {
@@ -348,19 +348,24 @@
       "origen": "ia"
     },
     {
-      "id": "racha-victorias",
-      "texto": "Racha de 4 victorias seguidas",
-      "estado": "abierta",
-      "origen": "auto"
-    },
-    {
       "id": "lesion-venusaur",
       "texto": "Venusaur en la enfermería (16 jornadas)",
       "estado": "abierta",
       "origen": "auto"
+    },
+    {
+      "id": "racha-victorias",
+      "texto": "Racha de 4 victorias seguidas",
+      "estado": "cerrada",
+      "origen": "auto"
     }
   ],
   "historial": [
+    {
+      "jornada": 11,
+      "tipo": "resultado",
+      "texto": "Derrota 0-1 contra SS Carmín en la jornada 11"
+    },
     {
       "jornada": 11,
       "tipo": "aficion",
@@ -430,11 +435,6 @@
       "jornada": 10,
       "tipo": "resultado",
       "texto": "Victoria 1-0 contra Juventudes Paleta CF en la jornada 10"
-    },
-    {
-      "jornada": 9,
-      "tipo": "evolucion",
-      "texto": "Ditto ha evolucionado a Gardevoir_folana"
     }
   ],
   "liga": {

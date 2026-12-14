@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:28:16.457Z",
+  "actualizado": "2026-12-14T20:28:28.855Z",
   "noticias": [
+    {
+      "id": "nk-20261214-dm4cs5",
+      "fecha": "2026-12-14T20:28:19.113Z",
+      "jornada": 11,
+      "seccion": "cronicas",
+      "titular": "Golpe de realidad: 0-1 ante SS Carmín",
+      "subtitulo": "La opinión de nuestro columnista desde el palco de prensa.",
+      "cuerpo": [
+        "Escribo esta columna con el 0-1 todavía clavado en el estómago.",
+        "Al equipo le faltó chispa en los metros finales y el rival supo aprovechar cada una de sus ocasiones.",
+        "El Aletico Paniagua suma 18 puntos y ocupa la 7ª plaza. Próxima parada: Azafrán FC.",
+        "Toca autocrítica, y toca ya. La temporada no espera a nadie."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "0-1",
+      "supertecnica": null,
+      "rival": "SS Carmín",
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Normal",
+        "SS Carmín"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Opinión · Tribuna de prensa",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Derrota 0-1 contra SS Carmín en la jornada 11"
+      }
+    },
     {
       "id": "nk-20261214-jornada_liga-kc0392",
       "fecha": "2026-12-14T20:28:16.454Z",
