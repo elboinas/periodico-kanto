@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:13:46.245Z",
+  "actualizado": "2026-12-14T20:13:53.896Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -314,17 +314,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Venusaur",
-      "estado": "ok",
-      "media": 72,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Arbok",
       "estado": "ok",
       "media": 66,
@@ -342,7 +331,7 @@
     }
   ],
   "economia": {
-    "dinero": 34.48,
+    "dinero": 36.79,
     "sobres": 0
   },
   "tramas": [
