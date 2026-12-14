@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:44:02.692Z",
+  "actualizado": "2026-12-14T20:44:07.818Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -374,6 +374,11 @@
   "historial": [
     {
       "jornada": 12,
+      "tipo": "aficion",
+      "texto": "5 mensaje(s) nuevo(s) de la afición: @oddish_curva_sur: «Ya hay pancartas de Alakazam y Exeggutor en la grada 😂» · @zorua_misterioso: «@caterpie_dice_la_verdad otra vez tú… ¿no te cansas de odiar? No"
+    },
+    {
+      "jornada": 12,
       "tipo": "resultado",
       "texto": "Victoria 1-0 contra Azafrán FC en la jornada 12"
     },
@@ -441,11 +446,6 @@
       "jornada": 10,
       "tipo": "racha",
       "texto": "Racha de 3 victorias seguidas"
-    },
-    {
-      "jornada": 10,
-      "tipo": "otro",
-      "texto": "arc · traitor · start"
     }
   ],
   "liga": {
