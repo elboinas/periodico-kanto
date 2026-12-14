@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:45:19.277Z",
+  "actualizado": "2026-12-14T20:45:27.806Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -336,28 +336,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Politoed",
-      "estado": "ok",
-      "media": 72,
-      "nombre": "Politoed",
-      "posicion": "MCO",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Venusaur",
-      "estado": "ok",
-      "media": 75,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Lickitung",
       "estado": "ok",
       "media": 65,
@@ -375,7 +353,7 @@
     }
   ],
   "economia": {
-    "dinero": 37.6,
+    "dinero": 41.974,
     "sobres": 0
   },
   "tramas": [
@@ -405,6 +383,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 12,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @jiggly_canta_goles: «¿Vender a Venusaur? Espero que no sea como con la antigua directiva, que malvendía a todos.»"
+    },
     {
       "jornada": 12,
       "tipo": "fichaje",
@@ -474,11 +457,6 @@
       "jornada": 11,
       "tipo": "mercado",
       "texto": "Venusaur vendido: +€2,3M"
-    },
-    {
-      "jornada": 10,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @venonat_ojos_al_balon: «Vendido Venusaur. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
     }
   ],
   "liga": {
