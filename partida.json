@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:13:20.034Z",
+  "actualizado": "2026-12-14T20:13:41.870Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -314,17 +314,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Venusaur",
-      "estado": "ok",
-      "media": 72,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Arbok",
       "estado": "ok",
       "media": 66,
@@ -342,7 +331,7 @@
     }
   ],
   "economia": {
-    "dinero": 34.48,
+    "dinero": 36.79,
     "sobres": 0
   },
   "tramas": [
@@ -372,6 +361,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 10,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @venonat_ojos_al_balon: «Vendido Venusaur. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
+    },
     {
       "jornada": 10,
       "tipo": "aficion",
@@ -436,11 +430,6 @@
       "jornada": 9,
       "tipo": "evolucion",
       "texto": "Gardevoir_folana ha evolucionado a Ditto"
-    },
-    {
-      "jornada": 9,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Venomoth!"
     },
     {
       "jornada": 9,
@@ -1144,6 +1133,25 @@
     }
   },
   "fichajes": [
+    {
+      "id": "f-1-interorquidea-blastoise-138m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Inter Orquídea",
+      "jugador": "Blastoise",
+      "especie": "Blastoise",
+      "precio": "€13,8M",
+      "shiny": false,
+      "posicion": null,
+      "media": 81,
+      "rareza": null,
+      "tipos": "Agua",
+      "sale": "Muk",
+      "puja": false,
+      "temporada": 1,
+      "jornada": 8,
+      "texto": "Inter Orquídea ficha a Blastoise (Agua, media 81) por €13,8M. Muk sale del club."
+    },
     {
       "id": "f-1-atleticociudadverde-seaking-750k",
       "tipo": "alta",

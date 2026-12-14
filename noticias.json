@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:13:13.668Z",
+  "actualizado": "2026-12-14T20:13:41.867Z",
   "noticias": [
+    {
+      "id": "nk-20261214-mercado_liga-q40v79",
+      "fecha": "2026-12-14T20:13:41.863Z",
+      "jornada": 11,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Blastoise",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Inter Orquídea"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Inter Orquídea ficha a Blastoise (Agua, media 81) por €13,8M. Muk sale del club."
+      },
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "titular": "El Inter Orquídea se refuerza con Blastoise por €13,8M",
+      "subtitulo": "A cambio, Muk abandona la disciplina del club.",
+      "cuerpo": [
+        "El Inter Orquídea ha cerrado la llegada de Blastoise, de tipo agua y media 81, en una operación de €13,8M.",
+        "Para hacer sitio, Muk deja el club.",
+        "Seguiremos informando."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261214-aficion-jmjxqo",
       "fecha": "2026-12-14T20:13:13.668Z",
