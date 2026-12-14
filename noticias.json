@@ -1,7 +1,39 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:13:41.867Z",
+  "actualizado": "2026-12-14T20:13:46.243Z",
   "noticias": [
+    {
+      "id": "nk-20261214-cyvbq2",
+      "fecha": "2026-12-14T20:13:06.435Z",
+      "jornada": 11,
+      "seccion": "rumores",
+      "titular": "Mercado: Venusaur vendido: +€2,3M",
+      "subtitulo": "Lo contamos en dos líneas.",
+      "cuerpo": [
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Ampliaremos."
+      ],
+      "pokemon_protagonista": "Venusaur",
+      "tipo_elemental": "planta",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Planta",
+        "Venusaur"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Redacción · Ciudad Verde",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Venusaur vendido: +€2,3M"
+      }
+    },
     {
       "id": "nk-20261214-mercado_liga-q40v79",
       "fecha": "2026-12-14T20:13:41.863Z",
