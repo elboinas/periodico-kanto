@@ -1,7 +1,73 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-10T18:30:32.577Z",
+  "actualizado": "2026-12-14T20:13:05.743Z",
   "noticias": [
+    {
+      "id": "nk-20261214-9ykza2",
+      "fecha": "2026-12-14T20:13:04.561Z",
+      "jornada": 11,
+      "seccion": "rumores",
+      "titular": "Rumores en las oficinas: Blastoise vendido: +€1,3M",
+      "subtitulo": "Los ojeadores toman nota y la dirección deportiva estudia sus opciones.",
+      "cuerpo": [
+        "El mercado de PokéSoccer nunca duerme. El último aviso decía así: «Blastoise vendido: +€1,3M».",
+        "Desde la redacción recomendamos prudencia: no todo lo que brilla es un crack.",
+        "Seguiremos informando de cualquier movimiento en esta sección."
+      ],
+      "pokemon_protagonista": "Blastoise",
+      "tipo_elemental": "agua",
+      "urgencia": "baja",
+      "tipo_evento": "mercado",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Rumores",
+        "Agua",
+        "Blastoise"
+      ],
+      "formato": "cronica",
+      "antetitulo": "Crónica",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Blastoise vendido: +€1,3M"
+      }
+    },
+    {
+      "id": "nk-20261214-mercado_liga-o747b7",
+      "fecha": "2026-12-14T20:13:05.743Z",
+      "jornada": 11,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Tentacruel",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Deportivo Lavanda",
+        "Real Unión Islas Naranja"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Deportivo Lavanda se lleva a Electabuzz en la puja por €410K. | Real Unión Islas Naranja ficha a Tentacruel (Agua/Veneno, media 97) por €255M. Poliwrath sale del club."
+      },
+      "formato": "datos",
+      "antetitulo": "En datos",
+      "titular": "Baile de fichajes: 2 caras nuevas en la liga",
+      "subtitulo": "La operación más cara: Tentacruel al Real Unión Islas Naranja por €255M.",
+      "cuerpo": [
+        "▸ Deportivo Lavanda: Electabuzz — €410K.",
+        "▸ Real Unión Islas Naranja: Tentacruel (Agua/Veneno, 97) — €255M. Sale Poliwrath.",
+        "Cada refuerzo rival es un partido más difícil en el calendario."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261210-4p9173",
       "fecha": "2026-12-10T18:30:13.790Z",
