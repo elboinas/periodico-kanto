@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:28:36.388Z",
+  "actualizado": "2026-12-14T20:29:48.956Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -322,6 +322,17 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Ninetales",
+      "estado": "ok",
+      "media": 70,
+      "nombre": "Ninetales",
+      "posicion": "MC",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [
@@ -331,8 +342,8 @@
     }
   ],
   "economia": {
-    "dinero": 37.23,
-    "sobres": 1
+    "dinero": 37.43,
+    "sobres": 0
   },
   "tramas": [
     {
@@ -361,6 +372,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 11,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Ninetales!"
+    },
     {
       "jornada": 12,
       "tipo": "previa",
@@ -430,11 +446,6 @@
       "jornada": 10,
       "tipo": "otro",
       "texto": "arc · zorua"
-    },
-    {
-      "jornada": 10,
-      "tipo": "otro",
-      "texto": "inj"
     }
   ],
   "liga": {
