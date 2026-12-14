@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:45:02.975Z",
+  "actualizado": "2026-12-14T20:45:09.523Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -397,6 +397,11 @@
     {
       "jornada": 13,
       "tipo": "mercado",
+      "texto": "Venusaur vendido: +€2,8M"
+    },
+    {
+      "jornada": 13,
+      "tipo": "mercado",
       "texto": "Politoed vendido: +€1,6M"
     },
     {
@@ -463,11 +468,6 @@
       "jornada": 11,
       "tipo": "mercado",
       "texto": "Blastoise vendido: +€1,3M"
-    },
-    {
-      "jornada": 10,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Venusaur!"
     }
   ],
   "liga": {
