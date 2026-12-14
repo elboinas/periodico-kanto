@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:44:22.089Z",
+  "actualizado": "2026-12-14T20:44:39.073Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -333,6 +333,39 @@
       "rareza": "común",
       "shiny": false,
       "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Politoed",
+      "estado": "ok",
+      "media": 72,
+      "nombre": "Politoed",
+      "posicion": "MCO",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Venusaur",
+      "estado": "ok",
+      "media": 75,
+      "nombre": "Venusaur",
+      "posicion": "DFC",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
+      "especie": "Lickitung",
+      "estado": "ok",
+      "media": 65,
+      "nombre": "Lickitung",
+      "posicion": "LI",
+      "rareza": "común",
+      "shiny": false,
+      "titular": false
     }
   ],
   "enfermeria": [
@@ -343,7 +376,7 @@
   ],
   "economia": {
     "dinero": 37.6,
-    "sobres": 1
+    "sobres": 0
   },
   "tramas": [
     {
@@ -372,6 +405,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 12,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Venusaur!"
+    },
     {
       "jornada": 13,
       "tipo": "previa",
@@ -441,11 +479,6 @@
       "jornada": 10,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Blastoise!"
-    },
-    {
-      "jornada": 11,
-      "tipo": "previa",
-      "texto": "Previa de la jornada 11 (temporada 1): SS Carmín"
     }
   ],
   "liga": {

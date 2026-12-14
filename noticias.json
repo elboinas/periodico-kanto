@@ -1,7 +1,40 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:44:15.794Z",
+  "actualizado": "2026-12-14T20:44:39.069Z",
   "noticias": [
+    {
+      "id": "nk-20261214-14588n",
+      "fecha": "2026-12-14T20:44:43.144Z",
+      "jornada": 12,
+      "seccion": "mercado",
+      "titular": "Última hora: Venusaur ficha por el club",
+      "subtitulo": "Breve desde la redacción.",
+      "cuerpo": [
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado, que aportará el carácter del tipo Planta a la plantilla. La pretemporada exprés empieza esta misma semana.",
+        "Venusaur se suma a un vestuario en el que ya brillan FRIGOADRI, SERENA y Folana.",
+        "Ampliaremos."
+      ],
+      "pokemon_protagonista": "Venusaur",
+      "tipo_elemental": "planta",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Planta",
+        "Venusaur"
+      ],
+      "formato": "flash",
+      "antetitulo": "Última hora",
+      "firma": "Corresponsal · Ciudad Celeste",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Venusaur!"
+      }
+    },
     {
       "id": "nk-previa-t1-j13",
       "fecha": "2026-12-14T20:44:15.794Z",
