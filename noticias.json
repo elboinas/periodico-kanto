@@ -1,7 +1,111 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:29:48.954Z",
+  "actualizado": "2026-12-14T20:44:02.689Z",
   "noticias": [
+    {
+      "id": "nk-20261214-1sufygs",
+      "fecha": "2026-12-14T20:44:07.107Z",
+      "jornada": 12,
+      "seccion": "cronicas",
+      "titular": "Tres puntos importantes, pero no nos volvemos locos, dice el míster elptoboinas tras el 1-0",
+      "subtitulo": "Lo que se dijo en la sala de prensa tras el 1-0 ante Azafrán FC.",
+      "cuerpo": [
+        "Comparecencia breve y sin rodeos. Preguntado por el partido, el míster elptoboinas fue claro: «Tres puntos importantes, pero no nos volvemos locos».",
+        "El equipo mostró oficio, orden y colmillo en los momentos decisivos.",
+        "Sobre lo que viene, el míster elptoboinas no quiso mojarse: «Ahora toca descansar y pensar en el siguiente».",
+        "El Aletico Paniagua suma 21 puntos y ocupa la 6ª plaza. Próxima parada: Ciudad Plateada CF."
+      ],
+      "pokemon_protagonista": null,
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "resultado",
+      "marcador": "1-0",
+      "supertecnica": null,
+      "rival": "Azafrán FC",
+      "etiquetas": [
+        "Crónicas de Partido",
+        "Normal",
+        "Azafrán FC"
+      ],
+      "formato": "declaraciones",
+      "antetitulo": "Declaraciones",
+      "firma": "Sección de Deportes · Pueblo Paleta",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Victoria 1-0 contra Azafrán FC en la jornada 12"
+      }
+    },
+    {
+      "id": "nk-20261214-jornada_liga-10heqi2",
+      "fecha": "2026-12-14T20:44:02.689Z",
+      "jornada": 12,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 12",
+        "Real Unión Islas Naranja"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Ciudad Plateada CF 0-0 SS Carmín | Unión Celeste 2-0 Juventudes Paleta CF | Real Unión Islas Naranja 3-0 Isla Canela Balonpié | Club Pradera 1-1 Deportivo Lavanda | Club Escarcha 1-1 Fucsia CF | Athletic Arena 1-1 Atlético Ciudad Verde | Inter Orquídea 2-0 Casinos Azulona CF"
+      },
+      "titular": "Jornada 12: el Real Unión Islas Naranja arrolla al Isla Canela Balonpié (3-0)",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 34 puntos; el Isla Canela Balonpié cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 12: Ciudad Plateada CF 0-0 SS Carmín; Unión Celeste 2-0 Juventudes Paleta CF; Real Unión Islas Naranja 3-0 Isla Canela Balonpié; Club Pradera 1-1 Deportivo Lavanda; Club Escarcha 1-1 Fucsia CF; Athletic Arena 1-1 Atlético Ciudad Verde; Inter Orquídea 2-0 Casinos Azulona CF.",
+        "El golpe de la jornada lo dio el Real Unión Islas Naranja, que no dejó opción al Isla Canela Balonpié. Hubo 4 empates en una jornada muy igualada en la zona media.",
+        "En la cabeza, el Real Unión Islas Naranja suma 34 puntos (11V 1E 0D, +31 de diferencia de goles). Abajo, el Isla Canela Balonpié es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261214-mercado_liga-1adxxi1",
+      "fecha": "2026-12-14T20:44:02.689Z",
+      "jornada": 13,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Vileplume",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Atlético Ciudad Verde",
+        "Inter Orquídea",
+        "Casinos Azulona CF",
+        "Azafrán FC"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Atlético Ciudad Verde ficha a Rapidash (Fuego, media 65) por €750K. Seaking sale del club. | Inter Orquídea ficha a Vileplume (Planta/Veneno, media 82) por €16,6M. Hypno sale del club. | Casinos Azulona CF se lleva a Primeape en la puja por €2,0M. | Atlético Ciudad Verde se lleva a Raticate en la puja por €830K. | Azafrán FC se lleva a Raichu en la puja por €400K."
+      },
+      "formato": "datos",
+      "antetitulo": "En datos",
+      "titular": "Vileplume (€16,6M) encabeza un mercado movido en la liga",
+      "subtitulo": "La operación más cara: Vileplume al Inter Orquídea por €16,6M.",
+      "cuerpo": [
+        "▸ Atlético Ciudad Verde: Rapidash (Fuego, 65) — €750K. Sale Seaking.",
+        "▸ Inter Orquídea: Vileplume (Planta/Veneno, 82) — €16,6M. Sale Hypno.",
+        "▸ Casinos Azulona CF: Primeape — €2,0M.",
+        "▸ Atlético Ciudad Verde: Raticate — €830K.",
+        "▸ Azafrán FC: Raichu — €400K.",
+        "Cada refuerzo rival es un partido más difícil en el calendario."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261214-16ethz5",
       "fecha": "2026-12-14T20:29:47.125Z",
