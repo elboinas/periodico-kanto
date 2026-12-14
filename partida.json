@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:45:27.806Z",
+  "actualizado": "2026-12-14T20:46:26.555Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -226,17 +226,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Weezing",
-      "estado": "ok",
-      "media": 65,
-      "nombre": "Weezing",
-      "posicion": "MCD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Squirtle_gavi",
       "estado": "ok",
       "media": 76,
@@ -253,39 +242,6 @@
       "media": 69,
       "nombre": "Absol_lucasetos",
       "posicion": "DC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Raichu",
-      "estado": "ok",
-      "media": 65,
-      "nombre": "Raichu",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Hypno",
-      "estado": "ok",
-      "media": 64,
-      "nombre": "Hypno",
-      "posicion": "MC",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Magneton",
-      "estado": "ok",
-      "media": 64,
-      "nombre": "Magneton",
-      "posicion": "MC",
       "rareza": "común",
       "shiny": false,
       "titular": false
@@ -314,17 +270,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Arbok",
-      "estado": "ok",
-      "media": 66,
-      "nombre": "Arbok",
-      "posicion": "LD",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Ninetales",
       "estado": "ok",
       "media": 70,
@@ -336,11 +281,11 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Lickitung",
+      "especie": "Sneasel_barrio",
       "estado": "ok",
-      "media": 65,
-      "nombre": "Lickitung",
-      "posicion": "LI",
+      "media": 73,
+      "nombre": "Sneasel_barrio",
+      "posicion": "EI",
       "rareza": "común",
       "shiny": false,
       "titular": false
@@ -353,7 +298,7 @@
     }
   ],
   "economia": {
-    "dinero": 41.974,
+    "dinero": 44.767,
     "sobres": 0
   },
   "tramas": [
@@ -383,6 +328,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 12,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Sneasel_barrio!"
+    },
     {
       "jornada": 12,
       "tipo": "aficion",
@@ -452,11 +402,6 @@
       "jornada": 11,
       "tipo": "aficion",
       "texto": "3 mensaje(s) nuevo(s) de la afición: @pika_pika_gol: «Las celebraciones de gol de Alakazam y Exeggutor ya no engañan a nadie.» · @rattata_top_aficion: «El césped parece un campo de patatas. Así no hay"
-    },
-    {
-      "jornada": 11,
-      "tipo": "mercado",
-      "texto": "Venusaur vendido: +€2,3M"
     }
   ],
   "liga": {
