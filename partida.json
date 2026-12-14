@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:13:05.747Z",
+  "actualizado": "2026-12-14T20:13:13.670Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -314,17 +314,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Blastoise",
-      "estado": "ok",
-      "media": 70,
-      "nombre": "Blastoise",
-      "posicion": "DFC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Venusaur",
       "estado": "ok",
       "media": 72,
@@ -353,7 +342,7 @@
     }
   ],
   "economia": {
-    "dinero": 33.142,
+    "dinero": 34.48,
     "sobres": 0
   },
   "tramas": [
@@ -383,6 +372,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 10,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @sandshrew_desde_siempre: «Adiós, Blastoise. Siempre serás de los nuestros.»"
+    },
     {
       "jornada": 11,
       "tipo": "mercado",
@@ -452,11 +446,6 @@
       "jornada": 9,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Venomoth!"
-    },
-    {
-      "jornada": 9,
-      "tipo": "mercado",
-      "texto": "Alerta de mercado: Mrmime"
     }
   ],
   "liga": {
@@ -1155,6 +1144,25 @@
     }
   },
   "fichajes": [
+    {
+      "id": "f-1-atleticociudadverde-seaking-750k",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Atlético Ciudad Verde",
+      "jugador": "Seaking",
+      "especie": "Seaking",
+      "precio": "€750K",
+      "shiny": false,
+      "posicion": null,
+      "media": 65,
+      "rareza": null,
+      "tipos": "Agua",
+      "sale": "Rapidash",
+      "puja": false,
+      "temporada": 1,
+      "jornada": 8,
+      "texto": "Atlético Ciudad Verde ficha a Seaking (Agua, media 65) por €750K. Rapidash sale del club."
+    },
     {
       "id": "f-1-deportivolavanda-electabuzz-410k",
       "tipo": "alta",
