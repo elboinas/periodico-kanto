@@ -1,7 +1,42 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:28:28.855Z",
+  "actualizado": "2026-12-14T20:28:36.386Z",
   "noticias": [
+    {
+      "id": "nk-previa-t1-j12",
+      "fecha": "2026-12-14T20:28:36.385Z",
+      "jornada": 12,
+      "seccion": "cronicas",
+      "tipo_evento": "previa",
+      "tipo_elemental": "psiquico",
+      "urgencia": "media",
+      "pokemon_protagonista": "FRIGOADRI",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": "Azafrán FC",
+      "etiquetas": [
+        "Previa",
+        "Jornada 12",
+        "Azafrán FC",
+        "FRIGOADRI",
+        "SERENA"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "Previa de la jornada 12 (temporada 1): Azafrán FC"
+      },
+      "titular": "Lo que hay que saber antes del Aletico Paniagua – Azafrán FC",
+      "subtitulo": "A domicilio y con FRIGOADRI y SERENA como estandartes, ante un rival de media 86 y tipo Psíquico y Fantasma.",
+      "cuerpo": [
+        "1. El rival. Bloque de tipo Psíquico y Fantasma, 4-3-3 y media 86: 11 puntos más que nuestro once.",
+        "2. Nuestros hombres. FRIGOADRI (90) y SERENA (80) tiran del carro. Baja de Venusaur.",
+        "3. El ambiente. Grada expectante: el partido puede marcar el rumbo."
+      ],
+      "formato": "claves",
+      "antetitulo": "Las claves",
+      "firma": "Redacción · Pueblo Paleta"
+    },
     {
       "id": "nk-20261214-dm4cs5",
       "fecha": "2026-12-14T20:28:19.113Z",

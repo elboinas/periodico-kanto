@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:28:28.858Z",
+  "actualizado": "2026-12-14T20:28:36.388Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -362,6 +362,11 @@
   ],
   "historial": [
     {
+      "jornada": 12,
+      "tipo": "previa",
+      "texto": "Previa de la jornada 12 (temporada 1): Azafrán FC"
+    },
+    {
       "jornada": 11,
       "tipo": "resultado",
       "texto": "Derrota 0-1 contra SS Carmín en la jornada 11"
@@ -430,11 +435,6 @@
       "jornada": 10,
       "tipo": "otro",
       "texto": "inj"
-    },
-    {
-      "jornada": 10,
-      "tipo": "resultado",
-      "texto": "Victoria 1-0 contra Juventudes Paleta CF en la jornada 10"
     }
   ],
   "liga": {
