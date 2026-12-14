@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:45:09.523Z",
+  "actualizado": "2026-12-14T20:45:15.415Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -395,6 +395,11 @@
   ],
   "historial": [
     {
+      "jornada": 12,
+      "tipo": "aficion",
+      "texto": "1 mensaje(s) nuevo(s) de la afición: @mankey_furioso: «Gracias por los momentos, Politoed. Suerte en tu nuevo club.»"
+    },
+    {
       "jornada": 13,
       "tipo": "mercado",
       "texto": "Venusaur vendido: +€2,8M"
@@ -463,11 +468,6 @@
       "jornada": 10,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @sandshrew_desde_siempre: «Adiós, Blastoise. Siempre serás de los nuestros.»"
-    },
-    {
-      "jornada": 11,
-      "tipo": "mercado",
-      "texto": "Blastoise vendido: +€1,3M"
     }
   ],
   "liga": {
