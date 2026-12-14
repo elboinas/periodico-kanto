@@ -9,6 +9,7 @@
  *     "noticia": { titular, subtitulo, cuerpo[], seccion, ... }  ← opcional: la redacta la IA de Artifex
  *     "tramas":  [ { id, texto, estado } ]                        ← opcional: también de la IA
  *   }
+ * Con varios avisos a la vez: "eventos": [ … ] (el userscript los agrupa en un solo envío).
  * También acepta el formato antiguo (el evento suelto en el primer nivel) y TEXTO/JORNADA
  * para la prueba manual desde la pestaña Actions.
  *
@@ -45,6 +46,23 @@ if (process.env.TEXTO) {
     texto_crudo: process.env.TEXTO, jornada: process.env.JORNADA || null } };
 }
 if (carga && !carga.evento && carga.texto_crudo) carga = { evento: carga }; // formato antiguo
+
+// Varios avisos en un solo envío: se redactan uno a uno, en orden, dentro de la misma ejecución
+if (carga && Array.isArray(carga.eventos) && carga.eventos.length) {
+  var lote = carga.eventos.slice(0, 20), bien = 0;
+  var hayFichaje = lote.some(function (e) { return e && e.tipo === 'fichaje'; });
+  lote.forEach(function (e) {
+    try {
+      require('child_process').execFileSync(process.execPath, [__filename], {
+        stdio: 'inherit',
+        env: Object.assign({}, process.env, { TEXTO: '', EVENTO: JSON.stringify({ evento: e, partida: carga.partida, con_fichaje: hayFichaje }) })
+      });
+      bien++;
+    } catch (err) { console.log('::warning::Un aviso del lote no se pudo publicar: ' + err.message); }
+  });
+  if (!bien) fallar('No se pudo publicar ningún aviso del lote.');
+  process.exit(0);
+}
 
 var evento = carga && carga.evento;
 if (!evento || typeof evento.texto_crudo !== 'string' || !evento.texto_crudo.trim()) fallar('El evento no trae "texto_crudo".');
@@ -122,7 +140,7 @@ var rivales = nov.fichajes.filter(function (f) { return !f.propio; });
 if (rivales.length && !cubre('mercado')) extras.push(Cronista.mercadoLiga(rivales, previa));
 if (nov.mensajes.length && !cubre('grada')) extras.push(Cronista.grada(nov.mensajes, previa));
 // Fichajes propios que no llegaron como evento (p. ej. con "Sincronizar")
-if (evento.tipo !== 'fichaje') nov.fichajes.filter(function (f) { return f.propio && f.tipo !== 'baja'; }).slice(0, 2).forEach(function (f) {
+if (evento.tipo !== 'fichaje' && !carga.con_fichaje) nov.fichajes.filter(function (f) { return f.propio && f.tipo !== 'baja'; }).slice(0, 2).forEach(function (f) {
   extras.push(Redactor.redactar({ texto_crudo: '¡Has fichado a ' + f.jugador + (f.precio ? ' por ' + f.precio : '') + '!', tipo: 'fichaje', capturado: evento.capturado, jornada: f.jornada },
     { jornadaPorDefecto: jornadaDefecto, partida: ctx, recientes: recientes }));
 });
