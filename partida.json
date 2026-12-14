@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:44:51.388Z",
+  "actualizado": "2026-12-14T20:44:58.834Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -336,28 +336,6 @@
     },
     {
       "baja_jornadas": null,
-      "especie": "Politoed",
-      "estado": "ok",
-      "media": 72,
-      "nombre": "Politoed",
-      "posicion": "MCO",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Venusaur",
-      "estado": "ok",
-      "media": 75,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
       "especie": "Lickitung",
       "estado": "ok",
       "media": 65,
@@ -375,7 +353,7 @@
     }
   ],
   "economia": {
-    "dinero": 37.6,
+    "dinero": 41.974,
     "sobres": 0
   },
   "tramas": [
@@ -1177,6 +1155,44 @@
     }
   },
   "fichajes": [
+    {
+      "id": "f-1-nos-tangela-300k",
+      "tipo": "baja",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Tangela",
+      "especie": "Tangela",
+      "precio": "€300K",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 9,
+      "texto": "Aletico Paniagua vende a Tangela por €300K."
+    },
+    {
+      "id": "f-1-nos-magneton-642k",
+      "tipo": "baja",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Magneton",
+      "especie": "Magneton",
+      "precio": "€642K",
+      "shiny": false,
+      "posicion": "MC",
+      "media": 64,
+      "rareza": "común",
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 9,
+      "texto": "Aletico Paniagua vende a Magneton por €642K."
+    },
     {
       "id": "f-1-atleticociudadverde-rapidash-750k",
       "tipo": "alta",
