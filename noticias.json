@@ -1,7 +1,75 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:13:46.243Z",
+  "actualizado": "2026-12-14T20:28:16.457Z",
   "noticias": [
+    {
+      "id": "nk-20261214-jornada_liga-kc0392",
+      "fecha": "2026-12-14T20:28:16.454Z",
+      "jornada": 11,
+      "seccion": "liga",
+      "tipo_evento": "jornada_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": null,
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "La Liga",
+        "Jornada 11",
+        "Inter Orquídea"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Juventudes Paleta CF 2-1 Azafrán FC | Isla Canela Balonpié 0-2 Ciudad Plateada CF | Deportivo Lavanda 0-1 Unión Celeste | Fucsia CF 0-2 Real Unión Islas Naranja | Atlético Ciudad Verde 1-2 Club Pradera | Casinos Azulona CF 0-2 Club Escarcha | Inter Orquídea 5-0 Athletic Arena"
+      },
+      "titular": "Jornada 11: el Inter Orquídea arrolla al Athletic Arena (5-0)",
+      "subtitulo": "El Real Unión Islas Naranja es el líder con 31 puntos; el Isla Canela Balonpié cierra la clasificación.",
+      "cuerpo": [
+        "Mientras todas las miradas estaban puestas en nuestro partido, el resto de la liga no se tomó descanso. Los resultados de la jornada 11: Juventudes Paleta CF 2-1 Azafrán FC; Isla Canela Balonpié 0-2 Ciudad Plateada CF; Deportivo Lavanda 0-1 Unión Celeste; Fucsia CF 0-2 Real Unión Islas Naranja; Atlético Ciudad Verde 1-2 Club Pradera; Casinos Azulona CF 0-2 Club Escarcha; Inter Orquídea 5-0 Athletic Arena.",
+        "El golpe de la jornada lo dio el Inter Orquídea, que no dejó opción al Athletic Arena. No hubo ni un solo empate: jornada de todo o nada.",
+        "En la cabeza, el Real Unión Islas Naranja suma 31 puntos (10V 1E 0D, +28 de diferencia de goles). Abajo, el Isla Canela Balonpié es colista con 0 puntos.",
+        "Para el Aletico Paniagua, cada resultado ajeno cuenta: la tabla completa, actualizada, está en la columna de clasificación."
+      ],
+      "firma": "Sección de Liga · Meseta Añil"
+    },
+    {
+      "id": "nk-20261214-mercado_liga-nchjez",
+      "fecha": "2026-12-14T20:28:16.454Z",
+      "jornada": 12,
+      "seccion": "mercado",
+      "tipo_evento": "mercado_liga",
+      "tipo_elemental": "normal",
+      "urgencia": "baja",
+      "pokemon_protagonista": "Dodrio",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado de la liga",
+        "Inter Orquídea",
+        "Juventudes Paleta CF",
+        "Azafrán FC",
+        "Isla Canela Balonpié"
+      ],
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "cronista",
+        "texto_crudo": "Inter Orquídea se lleva a Exeggutor en la puja por €1,4M. | Juventudes Paleta CF se lleva a Rhydon en la puja por €1,3M. | Azafrán FC ficha a Dodrio (Normal/Volador, media 70) por €1,9M. Sandslash sale del club. | Isla Canela Balonpié ficha a Nidoking (Veneno/Tierra, media 63) por €520K. Chansey sale del club."
+      },
+      "formato": "claves",
+      "antetitulo": "Las claves",
+      "titular": "Baile de fichajes: 4 caras nuevas en la liga",
+      "subtitulo": "Quién llega, a dónde y por cuánto: el mercado de la jornada, al detalle.",
+      "cuerpo": [
+        "Tres apuntes del mercado de la liga.",
+        "1. La operación más cara: Dodrio al Azafrán FC por €1,9M.",
+        "2. El de más calidad: Dodrio, media 70, para el Azafrán FC.",
+        "3. El más activo: el Inter Orquídea, con 1 incorporación."
+      ],
+      "firma": "Sección de Mercado · Ciudad Azulona"
+    },
     {
       "id": "nk-20261214-cyvbq2",
       "fecha": "2026-12-14T20:13:06.435Z",

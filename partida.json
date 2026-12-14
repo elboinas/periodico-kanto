@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:13:53.896Z",
+  "actualizado": "2026-12-14T20:28:16.459Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -13,8 +13,8 @@
     "nombre_juego": "atletico paniagua"
   },
   "temporada": 1,
-  "jornada": 11,
-  "proximo_rival": "SS Carmín",
+  "jornada": 12,
+  "proximo_rival": "Azafrán FC",
   "ultimo_partido": {
     "jornada": 10,
     "rival": "Juventudes Paleta CF",
@@ -37,41 +37,41 @@
     "e": 3,
     "equipos": 16,
     "g": 5,
-    "gc": 12,
+    "gc": 13,
     "gf": 15,
-    "p": 2,
-    "pj": 10,
-    "posicion": 6,
+    "p": 3,
+    "pj": 11,
+    "posicion": 7,
     "puntos": 18,
     "top": [
       {
         "equipo": "Real Unión Islas Naranja",
         "pos": 1,
-        "pts": 28,
+        "pts": 31,
         "yo": false
       },
       {
         "equipo": "Unión Celeste",
         "pos": 2,
-        "pts": 28,
+        "pts": 31,
         "yo": false
       },
       {
         "equipo": "SS Carmín",
         "pos": 3,
-        "pts": 25,
-        "yo": false
-      },
-      {
-        "equipo": "Azafrán FC",
-        "pos": 4,
-        "pts": 20,
+        "pts": 28,
         "yo": false
       },
       {
         "equipo": "Juventudes Paleta CF",
+        "pos": 4,
+        "pts": 22,
+        "yo": false
+      },
+      {
+        "equipo": "Azafrán FC",
         "pos": 5,
-        "pts": 19,
+        "pts": 20,
         "yo": false
       }
     ]
@@ -80,26 +80,26 @@
     {
       "diferencia": 2,
       "equipo": "Azafrán FC",
-      "posicion": 4,
+      "posicion": 5,
       "puntos": 20
     },
     {
       "diferencia": 1,
-      "equipo": "Juventudes Paleta CF",
-      "posicion": 5,
+      "equipo": "Inter Orquídea",
+      "posicion": 6,
       "puntos": 19
     },
     {
-      "diferencia": -2,
-      "equipo": "Inter Orquídea",
-      "posicion": 7,
-      "puntos": 16
-    },
-    {
-      "diferencia": -6,
+      "diferencia": -3,
       "equipo": "Club Escarcha",
       "posicion": 8,
-      "puntos": 12
+      "puntos": 15
+    },
+    {
+      "diferencia": -5,
+      "equipo": "Club Pradera",
+      "posicion": 9,
+      "puntos": 13
     }
   ],
   "plantilla": [
@@ -331,8 +331,8 @@
     }
   ],
   "economia": {
-    "dinero": 36.79,
-    "sobres": 0
+    "dinero": 37.23,
+    "sobres": 1
   },
   "tramas": [
     {
@@ -361,6 +361,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 11,
+      "tipo": "aficion",
+      "texto": "3 mensaje(s) nuevo(s) de la afición: @pika_pika_gol: «Las celebraciones de gol de Alakazam y Exeggutor ya no engañan a nadie.» · @rattata_top_aficion: «El césped parece un campo de patatas. Así no hay"
+    },
     {
       "jornada": 11,
       "tipo": "mercado",
@@ -430,285 +435,280 @@
       "jornada": 9,
       "tipo": "evolucion",
       "texto": "Ditto ha evolucionado a Gardevoir_folana"
-    },
-    {
-      "jornada": 9,
-      "tipo": "evolucion",
-      "texto": "Gardevoir_folana ha evolucionado a Ditto"
     }
   ],
   "liga": {
     "tabla": [
       {
-        "dg": 26,
+        "dg": 28,
         "equipo": "Real Unión Islas Naranja",
         "gc": 3,
-        "gf": 29,
+        "gf": 31,
         "pe": 1,
-        "pg": 9,
-        "pj": 10,
+        "pg": 10,
+        "pj": 11,
         "pos": 1,
         "pp": 0,
-        "pts": 28,
+        "pts": 31,
         "yo": false,
         "forma": [
           "V",
           "V",
           "V",
-          "E",
-          "V"
+          "V",
+          "E"
         ]
       },
       {
-        "dg": 24,
+        "dg": 25,
         "equipo": "Unión Celeste",
         "gc": 9,
-        "gf": 33,
+        "gf": 34,
         "pe": 1,
-        "pg": 9,
-        "pj": 10,
+        "pg": 10,
+        "pj": 11,
         "pos": 2,
         "pp": 0,
+        "pts": 31,
+        "yo": false,
+        "forma": [
+          "V",
+          "V",
+          "V",
+          "V",
+          "E"
+        ]
+      },
+      {
+        "dg": 12,
+        "equipo": "SS Carmín",
+        "gc": 7,
+        "gf": 19,
+        "pe": 1,
+        "pg": 9,
+        "pj": 11,
+        "pos": 3,
+        "pp": 1,
         "pts": 28,
         "yo": false,
         "forma": [
           "V",
           "V",
           "V",
-          "E",
-          "V"
-        ]
-      },
-      {
-        "dg": 11,
-        "equipo": "SS Carmín",
-        "gc": 7,
-        "gf": 18,
-        "pe": 1,
-        "pg": 8,
-        "pj": 10,
-        "pos": 3,
-        "pp": 1,
-        "pts": 25,
-        "yo": false,
-        "forma": [
-          "V",
-          "V",
-          "V",
           "V",
           "V"
         ]
       },
       {
         "dg": 11,
-        "equipo": "Azafrán FC",
+        "equipo": "Juventudes Paleta CF",
         "gc": 9,
         "gf": 20,
-        "pe": 2,
-        "pg": 6,
-        "pj": 10,
+        "pe": 1,
+        "pg": 7,
+        "pj": 11,
         "pos": 4,
-        "pp": 2,
-        "pts": 20,
+        "pp": 3,
+        "pts": 22,
         "yo": false,
         "forma": [
           "V",
+          "D",
           "V",
-          "E",
-          "E",
-          "D"
+          "V",
+          "V"
         ]
       },
       {
         "dg": 10,
-        "equipo": "Juventudes Paleta CF",
-        "gc": 8,
-        "gf": 18,
-        "pe": 1,
+        "equipo": "Azafrán FC",
+        "gc": 11,
+        "gf": 21,
+        "pe": 2,
         "pg": 6,
-        "pj": 10,
+        "pj": 11,
         "pos": 5,
         "pp": 3,
+        "pts": 20,
+        "yo": false,
+        "forma": [
+          "D",
+          "V",
+          "V",
+          "E",
+          "E"
+        ]
+      },
+      {
+        "dg": 2,
+        "equipo": "Inter Orquídea",
+        "gc": 17,
+        "gf": 19,
+        "pe": 1,
+        "pg": 6,
+        "pj": 11,
+        "pos": 6,
+        "pp": 4,
         "pts": 19,
         "yo": false,
         "forma": [
+          "V",
+          "V",
           "D",
-          "V",
-          "V",
-          "V",
-          "E"
+          "E",
+          "D"
         ]
       },
       {
-        "dg": 3,
+        "dg": 2,
         "equipo": "Aletico Paniagua",
-        "gc": 12,
+        "gc": 13,
         "gf": 15,
         "pe": 3,
         "pg": 5,
-        "pj": 10,
-        "pos": 6,
-        "pp": 2,
+        "pj": 11,
+        "pos": 7,
+        "pp": 3,
         "pts": 18,
         "yo": true,
         "forma": [
-          "V",
-          "V",
-          "V",
-          "E",
-          "D"
-        ]
-      },
-      {
-        "dg": -3,
-        "equipo": "Inter Orquídea",
-        "gc": 17,
-        "gf": 14,
-        "pe": 1,
-        "pg": 5,
-        "pj": 10,
-        "pos": 7,
-        "pp": 4,
-        "pts": 16,
-        "yo": false,
-        "forma": [
-          "V",
           "D",
-          "E",
-          "D",
-          "V"
-        ]
-      },
-      {
-        "dg": 4,
-        "equipo": "Club Escarcha",
-        "gc": 11,
-        "gf": 15,
-        "pe": 3,
-        "pg": 3,
-        "pj": 10,
-        "pos": 8,
-        "pp": 4,
-        "pts": 12,
-        "yo": false,
-        "forma": [
           "V",
-          "E",
-          "D",
-          "E",
+          "V",
+          "V",
           "E"
         ]
       },
       {
-        "dg": -10,
+        "dg": 6,
+        "equipo": "Club Escarcha",
+        "gc": 11,
+        "gf": 17,
+        "pe": 3,
+        "pg": 4,
+        "pj": 11,
+        "pos": 8,
+        "pp": 4,
+        "pts": 15,
+        "yo": false,
+        "forma": [
+          "V",
+          "V",
+          "E",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "dg": 1,
+        "equipo": "Club Pradera",
+        "gc": 13,
+        "gf": 14,
+        "pe": 4,
+        "pg": 3,
+        "pj": 11,
+        "pos": 9,
+        "pp": 4,
+        "pts": 13,
+        "yo": false,
+        "forma": [
+          "V",
+          "D",
+          "E",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "dg": -12,
         "equipo": "Fucsia CF",
-        "gc": 24,
+        "gc": 26,
         "gf": 14,
         "pe": 2,
         "pg": 3,
-        "pj": 10,
-        "pos": 9,
-        "pp": 5,
+        "pj": 11,
+        "pos": 10,
+        "pp": 6,
         "pts": 11,
         "yo": false,
         "forma": [
+          "D",
           "E",
           "D",
           "V",
-          "E",
-          "V"
+          "E"
         ]
       },
       {
-        "dg": 0,
-        "equipo": "Club Pradera",
-        "gc": 12,
-        "gf": 12,
-        "pe": 4,
+        "dg": -4,
+        "equipo": "Ciudad Plateada CF",
+        "gc": 14,
+        "gf": 10,
+        "pe": 3,
         "pg": 2,
-        "pj": 10,
-        "pos": 10,
-        "pp": 4,
-        "pts": 10,
+        "pj": 11,
+        "pos": 11,
+        "pp": 6,
+        "pts": 9,
         "yo": false,
         "forma": [
-          "D",
+          "V",
           "E",
           "D",
-          "E",
-          "D"
+          "V",
+          "E"
         ]
       },
       {
-        "dg": -14,
+        "dg": -15,
         "equipo": "Deportivo Lavanda",
-        "gc": 21,
+        "gc": 22,
         "gf": 7,
         "pe": 0,
         "pg": 3,
-        "pj": 10,
-        "pos": 11,
-        "pp": 7,
+        "pj": 11,
+        "pos": 12,
+        "pp": 8,
         "pts": 9,
         "yo": false,
         "forma": [
           "D",
           "D",
           "D",
-          "V",
-          "D"
+          "D",
+          "V"
         ]
       },
       {
-        "dg": -10,
+        "dg": -12,
         "equipo": "Casinos Azulona CF",
-        "gc": 20,
+        "gc": 22,
         "gf": 10,
         "pe": 2,
         "pg": 2,
-        "pj": 10,
-        "pos": 12,
-        "pp": 6,
-        "pts": 8,
-        "yo": false,
-        "forma": [
-          "D",
-          "V",
-          "D",
-          "V",
-          "D"
-        ]
-      },
-      {
-        "dg": -10,
-        "equipo": "Athletic Arena",
-        "gc": 16,
-        "gf": 6,
-        "pe": 2,
-        "pg": 2,
-        "pj": 10,
+        "pj": 11,
         "pos": 13,
-        "pp": 6,
+        "pp": 7,
         "pts": 8,
         "yo": false,
         "forma": [
           "D",
           "D",
-          "D",
+          "V",
           "D",
           "V"
         ]
       },
       {
-        "dg": -17,
-        "equipo": "Atlético Ciudad Verde",
-        "gc": 23,
+        "dg": -15,
+        "equipo": "Athletic Arena",
+        "gc": 21,
         "gf": 6,
         "pe": 2,
         "pg": 2,
-        "pj": 10,
+        "pj": 11,
         "pos": 14,
-        "pp": 6,
+        "pp": 7,
         "pts": 8,
         "yo": false,
         "forma": [
@@ -716,39 +716,39 @@
           "D",
           "D",
           "D",
-          "V"
-        ]
-      },
-      {
-        "dg": -6,
-        "equipo": "Ciudad Plateada CF",
-        "gc": 14,
-        "gf": 8,
-        "pe": 3,
-        "pg": 1,
-        "pj": 10,
-        "pos": 15,
-        "pp": 6,
-        "pts": 6,
-        "yo": false,
-        "forma": [
-          "E",
-          "D",
-          "V",
-          "E",
           "D"
         ]
       },
       {
-        "dg": -19,
+        "dg": -18,
+        "equipo": "Atlético Ciudad Verde",
+        "gc": 25,
+        "gf": 7,
+        "pe": 2,
+        "pg": 2,
+        "pj": 11,
+        "pos": 15,
+        "pp": 7,
+        "pts": 8,
+        "yo": false,
+        "forma": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ]
+      },
+      {
+        "dg": -21,
         "equipo": "Isla Canela Balonpié",
-        "gc": 22,
+        "gc": 24,
         "gf": 3,
         "pe": 0,
         "pg": 0,
-        "pj": 10,
+        "pj": 11,
         "pos": 16,
-        "pp": 10,
+        "pp": 11,
         "pts": 0,
         "yo": false,
         "forma": [
@@ -875,7 +875,7 @@
         "color": "#d97706",
         "elite": false,
         "formacion": "4-3-3",
-        "media": 76,
+        "media": 75,
         "nombre": "Casinos Azulona CF",
         "tipos": [
           "Planta",
@@ -928,128 +928,128 @@
       }
     ],
     "resultados": {
-      "jornada": 10,
+      "jornada": 11,
       "partidos": [
         {
-          "local": "Juventudes Paleta CF",
-          "visitante": "Aletico Paniagua",
+          "local": "Aletico Paniagua",
+          "visitante": "SS Carmín",
           "goles_local": 0,
           "goles_visitante": 1
         },
         {
-          "local": "SS Carmín",
-          "visitante": "Isla Canela Balonpié",
-          "goles_local": 1,
-          "goles_visitante": 0
-        },
-        {
-          "local": "Azafrán FC",
-          "visitante": "Deportivo Lavanda",
-          "goles_local": 3,
-          "goles_visitante": 0
-        },
-        {
-          "local": "Ciudad Plateada CF",
-          "visitante": "Fucsia CF",
-          "goles_local": 1,
+          "local": "Juventudes Paleta CF",
+          "visitante": "Azafrán FC",
+          "goles_local": 2,
           "goles_visitante": 1
         },
         {
-          "local": "Unión Celeste",
-          "visitante": "Atlético Ciudad Verde",
-          "goles_local": 5,
-          "goles_visitante": 0
+          "local": "Isla Canela Balonpié",
+          "visitante": "Ciudad Plateada CF",
+          "goles_local": 0,
+          "goles_visitante": 2
         },
         {
-          "local": "Real Unión Islas Naranja",
-          "visitante": "Casinos Azulona CF",
-          "goles_local": 4,
-          "goles_visitante": 0
+          "local": "Deportivo Lavanda",
+          "visitante": "Unión Celeste",
+          "goles_local": 0,
+          "goles_visitante": 1
         },
         {
-          "local": "Club Pradera",
-          "visitante": "Inter Orquídea",
-          "goles_local": 2,
-          "goles_visitante": 3
+          "local": "Fucsia CF",
+          "visitante": "Real Unión Islas Naranja",
+          "goles_local": 0,
+          "goles_visitante": 2
         },
         {
-          "local": "Club Escarcha",
-          "visitante": "Athletic Arena",
+          "local": "Atlético Ciudad Verde",
+          "visitante": "Club Pradera",
           "goles_local": 1,
+          "goles_visitante": 2
+        },
+        {
+          "local": "Casinos Azulona CF",
+          "visitante": "Club Escarcha",
+          "goles_local": 0,
+          "goles_visitante": 2
+        },
+        {
+          "local": "Inter Orquídea",
+          "visitante": "Athletic Arena",
+          "goles_local": 5,
           "goles_visitante": 0
         }
       ]
     },
     "forma": {
       "Aletico Paniagua": [
+        "D",
         "V",
         "V",
         "V",
-        "E",
-        "D"
+        "E"
       ],
       "Club Pradera": [
+        "V",
         "D",
         "E",
         "D",
-        "E",
-        "D"
+        "E"
       ],
       "Real Unión Islas Naranja": [
         "V",
         "V",
         "V",
-        "E",
-        "V"
+        "V",
+        "E"
       ],
       "Club Escarcha": [
         "V",
+        "V",
         "E",
         "D",
-        "E",
         "E"
       ],
       "Unión Celeste": [
         "V",
         "V",
         "V",
-        "E",
-        "V"
+        "V",
+        "E"
       ],
       "Athletic Arena": [
         "D",
         "D",
         "D",
         "D",
-        "V"
+        "D"
       ],
       "Ciudad Plateada CF": [
+        "V",
         "E",
         "D",
         "V",
-        "E",
-        "D"
+        "E"
       ],
       "Inter Orquídea": [
         "V",
-        "D",
-        "E",
-        "D",
-        "V"
-      ],
-      "Azafrán FC": [
         "V",
-        "V",
-        "E",
+        "D",
         "E",
         "D"
+      ],
+      "Azafrán FC": [
+        "D",
+        "V",
+        "V",
+        "E",
+        "E"
       ],
       "Casinos Azulona CF": [
         "D",
-        "V",
         "D",
         "V",
-        "D"
+        "D",
+        "V"
       ],
       "SS Carmín": [
         "V",
@@ -1063,21 +1063,21 @@
         "D",
         "D",
         "D",
-        "V"
+        "D"
       ],
       "Juventudes Paleta CF": [
+        "V",
         "D",
         "V",
         "V",
-        "V",
-        "E"
+        "V"
       ],
       "Fucsia CF": [
+        "D",
         "E",
         "D",
         "V",
-        "E",
-        "V"
+        "E"
       ],
       "Isla Canela Balonpié": [
         "D",
@@ -1090,49 +1090,163 @@
         "D",
         "D",
         "D",
-        "V",
-        "D"
+        "D",
+        "V"
       ]
     },
     "siguiente": {
-      "jornada": 11,
+      "jornada": 12,
       "partidos": [
         [
-          "Aletico Paniagua",
+          "Azafrán FC",
+          "Aletico Paniagua"
+        ],
+        [
+          "Ciudad Plateada CF",
           "SS Carmín"
         ],
         [
-          "Juventudes Paleta CF",
-          "Azafrán FC"
+          "Unión Celeste",
+          "Juventudes Paleta CF"
         ],
         [
-          "Isla Canela Balonpié",
-          "Ciudad Plateada CF"
+          "Real Unión Islas Naranja",
+          "Isla Canela Balonpié"
         ],
         [
-          "Deportivo Lavanda",
-          "Unión Celeste"
+          "Club Pradera",
+          "Deportivo Lavanda"
         ],
         [
-          "Fucsia CF",
-          "Real Unión Islas Naranja"
+          "Club Escarcha",
+          "Fucsia CF"
         ],
         [
-          "Atlético Ciudad Verde",
-          "Club Pradera"
-        ],
-        [
-          "Casinos Azulona CF",
-          "Club Escarcha"
+          "Athletic Arena",
+          "Atlético Ciudad Verde"
         ],
         [
           "Inter Orquídea",
-          "Athletic Arena"
+          "Casinos Azulona CF"
         ]
       ]
     }
   },
   "fichajes": [
+    {
+      "id": "f-1-interorquidea-exeggutor-14m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Inter Orquídea",
+      "jugador": "Exeggutor",
+      "especie": "Exeggutor",
+      "precio": "€1,4M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": true,
+      "temporada": 1,
+      "jornada": 8,
+      "texto": "Inter Orquídea se lleva a Exeggutor en la puja por €1,4M."
+    },
+    {
+      "id": "f-1-juventudespaletacf-rhydon-13m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Juventudes Paleta CF",
+      "jugador": "Rhydon",
+      "especie": "Rhydon",
+      "precio": "€1,3M",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": true,
+      "temporada": 1,
+      "jornada": 8,
+      "texto": "Juventudes Paleta CF se lleva a Rhydon en la puja por €1,3M."
+    },
+    {
+      "id": "f-1-nos-charizard-28m",
+      "tipo": "baja",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Charizard",
+      "especie": "Charizard",
+      "precio": "€2,8M",
+      "shiny": false,
+      "posicion": "DC",
+      "media": 75,
+      "rareza": "inicial",
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 8,
+      "texto": "aletico paniagua vende a Charizard por €2,8M."
+    },
+    {
+      "id": "f-1-nos-golem-300k",
+      "tipo": "baja",
+      "propio": true,
+      "club": "Aletico Paniagua",
+      "jugador": "Golem",
+      "especie": "Golem",
+      "precio": "€300K",
+      "shiny": false,
+      "posicion": null,
+      "media": null,
+      "rareza": null,
+      "tipos": null,
+      "sale": null,
+      "puja": false,
+      "temporada": 1,
+      "jornada": 8,
+      "texto": "Aletico Paniagua vende a Golem por €300K."
+    },
+    {
+      "id": "f-1-azafranfc-dodrio-19m",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Azafrán FC",
+      "jugador": "Dodrio",
+      "especie": "Dodrio",
+      "precio": "€1,9M",
+      "shiny": false,
+      "posicion": null,
+      "media": 70,
+      "rareza": null,
+      "tipos": "Normal/Volador",
+      "sale": "Sandslash",
+      "puja": false,
+      "temporada": 1,
+      "jornada": 9,
+      "texto": "Azafrán FC ficha a Dodrio (Normal/Volador, media 70) por €1,9M. Sandslash sale del club."
+    },
+    {
+      "id": "f-1-islacanelabalonpie-nidoking-520k",
+      "tipo": "alta",
+      "propio": false,
+      "club": "Isla Canela Balonpié",
+      "jugador": "Nidoking",
+      "especie": "Nidoking",
+      "precio": "€520K",
+      "shiny": false,
+      "posicion": null,
+      "media": 63,
+      "rareza": null,
+      "tipos": "Veneno/Tierra",
+      "sale": "Chansey",
+      "puja": false,
+      "temporada": 1,
+      "jornada": 9,
+      "texto": "Isla Canela Balonpié ficha a Nidoking (Veneno/Tierra, media 63) por €520K. Chansey sale del club."
+    },
     {
       "id": "f-1-interorquidea-blastoise-138m",
       "tipo": "alta",
