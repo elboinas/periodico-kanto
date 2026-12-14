@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:45:15.415Z",
+  "actualizado": "2026-12-14T20:45:19.277Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -336,6 +336,17 @@
     },
     {
       "baja_jornadas": null,
+      "especie": "Politoed",
+      "estado": "ok",
+      "media": 72,
+      "nombre": "Politoed",
+      "posicion": "MCO",
+      "rareza": "inicial",
+      "shiny": false,
+      "titular": false
+    },
+    {
+      "baja_jornadas": null,
       "especie": "Venusaur",
       "estado": "ok",
       "media": 75,
@@ -364,7 +375,7 @@
     }
   ],
   "economia": {
-    "dinero": 39.202,
+    "dinero": 37.6,
     "sobres": 0
   },
   "tramas": [
@@ -394,6 +405,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 12,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Lickitung!"
+    },
     {
       "jornada": 12,
       "tipo": "aficion",
@@ -463,11 +479,6 @@
       "jornada": 10,
       "tipo": "aficion",
       "texto": "1 mensaje(s) nuevo(s) de la afición: @venonat_ojos_al_balon: «Vendido Venusaur. Espero que ese dinero vaya al estadio o a un buen fichaje.»"
-    },
-    {
-      "jornada": 10,
-      "tipo": "aficion",
-      "texto": "1 mensaje(s) nuevo(s) de la afición: @sandshrew_desde_siempre: «Adiós, Blastoise. Siempre serás de los nuestros.»"
     }
   ],
   "liga": {
