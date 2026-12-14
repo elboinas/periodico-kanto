@@ -12,7 +12,8 @@
   var CLAVE = /^pokesoccer_v\d+$/;
 
   function nombre(sp) {
-    return String(sp || '').split('-').map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('-');
+    // "aggron_frigoadri" = Aggron con un aspecto especial: el sufijo no es parte del nombre
+    return String(sp || '').split('_')[0].split('-').map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('-');
   }
 
   // El guardado activo: la clave pokesoccer_vN modificada más recientemente (_t).

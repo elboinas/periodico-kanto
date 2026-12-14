@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokéSoccer → El Periódico de Kanto
 // @namespace    periodico-kanto
-// @version      3.6.0
+// @version      3.7.0
 // @require      __PAGINAS__/herramientas/instantanea.js
 // @downloadURL  __PAGINAS__/herramientas/pokesoccer-kanto.user.js
 // @updateURL    __PAGINAS__/herramientas/pokesoccer-kanto.user.js
@@ -61,6 +61,7 @@
     cfg.token = t.trim();
     GM_setValue('token', cfg.token);
     pastilla(cfg.token ? 'Token guardado: publicaré directamente en GitHub' : 'Token borrado');
+    if (cfg.token && cola().length) programar(1000);
   });
   GM_registerMenuCommand('Kanto: cambiar el repositorio del periódico', function () {
     var r = prompt('Repositorio de GitHub de tu periódico (usuario/repositorio). Vacío = el de esta instalación:', cfg.repo);
@@ -89,8 +90,18 @@
   /*  Utilidades sobre el guardado                                       */
   /* ------------------------------------------------------------------ */
 
+  function especie(sp) { return String(sp || '').split('_')[0]; }
+
+  // Ditto (y Zorua) cambian de forma en cada partido: eso no es una evolución. Cambiar de aspecto tampoco.
+  function esEvolucion(antes, ahora) {
+    var a = especie(antes), b = especie(ahora);
+    if (!a || !b || a === b || a === 'ditto' || b === 'ditto' || b === 'zorua') return false;
+    return a !== 'zorua' || b === 'zoroark';
+  }
+
   function nombre(sp) {
-    return String(sp || '').split('-').map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('-');
+    // "aggron_frigoadri" = Aggron con un aspecto especial: el sufijo no es parte del nombre
+    return especie(sp).split('-').map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('-');
   }
 
   function rareza(j) {
@@ -207,7 +218,7 @@
         ev.push(abrioSobre
           ? { tipo: 'sobre', texto: 'Has abierto un sobre: ¡' + nombre(n.sp) + (r ? ' ' + r : '') + '!', datos: { pokemon: nombre(n.sp) }, jornada: jornada }
           : { tipo: 'fichaje', texto: '¡Has fichado a ' + nombre(n.sp) + (r ? ' (' + r + ')' : '') + '!', datos: { pokemon: nombre(n.sp) }, jornada: jornada });
-      } else if (v.sp && n.sp && v.sp !== n.sp) {
+      } else if (esEvolucion(v.sp, n.sp)) {
         ev.push({ tipo: 'evolucion', texto: nombre(v.sp) + ' ha evolucionado a ' + nombre(n.sp), datos: { pokemon: nombre(n.sp) }, jornada: jornada });
       } else {
         // Lesiones: cualquier campo nuevo tipo inj/lesion/baja con valor "verdadero"
@@ -229,6 +240,8 @@
     (a.mail || []).forEach(function (m) { ma[claveMail(m)] = true; });
     (b.mail || []).forEach(function (m) {
       if (ma[claveMail(m)]) return;
+      if (m && m.type) return; // el juego guarda códigos internos (note, arc, inj…), no texto
+
       var t = textoDe(m).trim();
       if (t.length < 25 || /informe del partido|te escribe|^note\b|thanks|gracias/i.test(t)) return;
       ev.push({ tipo: null, texto: t.slice(0, 600), jornada: jornada });
@@ -367,6 +380,7 @@
   var enviados = GM_getValue('enviados', []); // evita duplicados entre recargas
 
   function publicar(e) {
+    enviados = GM_getValue('enviados', enviados); // otra pestaña pudo publicar lo mismo
     var firma = e.texto + '|' + (e.jornada || '');
     if (enviados.indexOf(firma) !== -1) return;
     enviados.push(firma);
@@ -376,50 +390,113 @@
     else pastilla(e.texto, e);
   }
 
+  // Los avisos no se mandan uno a uno: tras un partido saltan muchos a la vez y en GitHub
+  // chocaban entre ellos. Se guardan en una cola y salen juntos en un solo envío.
+  // La cola vive en Tampermonkey: si GitHub falla o cierras la pestaña, no se pierde nada.
+  var ESPERA_MS = 6000, ESPERA_MAX_MS = 20000, REINTENTO_MS = 60000, MAX_LOTE = 12;
+  var temporizador = null, desde = 0, enviando = false;
+
+  function clave(ev) { return ev.capturado + '|' + ev.texto_crudo; }
+  function cola() { return GM_getValue('cola', []); }
+  function quitarDeCola(lote) {
+    var fuera = lote.map(clave);
+    GM_setValue('cola', cola().filter(function (ev) { return fuera.indexOf(clave(ev)) === -1; }));
+  }
+
   function enviar(e) {
-    if (!cfg.webhook && !cfg.token) { pastilla('Pega primero tu token de GitHub (menú de Tampermonkey → Kanto: pegar token).'); return; }
-    if (!cfg.webhook && !cfg.repo) { pastilla('No sé cuál es tu periódico: menú de Tampermonkey → Kanto: cambiar el repositorio del periódico.'); return; }
     var ev = {
       version: 1,
       origen: location.hostname,
       via: 'userscript',
       capturado: new Date().toISOString(),
-      texto_crudo: e.texto,
+      texto_crudo: String(e.texto).slice(0, 900),
       jornada: e.jornada || null,
       url: location.origin + location.pathname
     };
     if (e.tipo) ev.tipo = e.tipo;
     if (e.datos) ev.datos = e.datos;
-    // Cada evento viaja con la instantánea de la partida (club, tabla, plantilla…) → partida.json
-    var cuerpo = { evento: ev };
+    GM_setValue('cola', cola().concat([ev]).slice(-60));
+    programar(ESPERA_MS);
+  }
+
+  function programar(ms) {
+    var ahora = Date.now();
+    if (!desde) desde = ahora;
+    if (ms <= ESPERA_MS) ms = Math.max(0, Math.min(ms, desde + ESPERA_MAX_MS - ahora));
+    clearTimeout(temporizador);
+    temporizador = setTimeout(vaciarCola, ms);
+  }
+
+  function vaciarCola() {
+    desde = 0;
+    if (enviando) return programar(ESPERA_MS);
+    var lote = cola().slice(0, cfg.webhook ? 1 : MAX_LOTE);
+    if (!lote.length) return;
+    if (!cfg.webhook && !cfg.token) return pastilla('Pega primero tu token de GitHub (menú de Tampermonkey → Kanto: pegar token).');
+    if (!cfg.webhook && !cfg.repo) return pastilla('No sé cuál es tu periódico: menú de Tampermonkey → Kanto: cambiar el repositorio del periódico.');
+
+    // El lote viaja con la instantánea de la partida (club, tabla, plantilla…) → partida.json
+    var cuerpo = { evento: lote[0] };
+    if (lote.length > 1) cuerpo.eventos = lote;
     try {
       if (ultimo && typeof KantoInstantanea !== 'undefined') cuerpo.partida = KantoInstantanea.instantanea(ultimo);
-    } catch (err) { /* sin instantánea, solo el evento */ }
-    if (!cfg.webhook) {
-      // Directo a GitHub: lanza la Action del periódico
-      GM_xmlhttpRequest({
-        method: 'POST',
-        url: 'https://api.github.com/repos/' + cfg.repo + '/dispatches',
-        headers: { 'Authorization': 'Bearer ' + cfg.token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json' },
-        data: JSON.stringify({ event_type: 'aviso-pokesoccer', client_payload: cuerpo }),
-        onload: function (r) {
-          pastilla(r.status === 204 ? '📰 Enviado al periódico (1–2 min)' :
-            r.status === 401 ? 'GitHub no acepta el token (¿caducado?)' : 'GitHub respondió ' + r.status);
-        },
-        onerror: function () { pastilla('No se pudo contactar con GitHub'); }
-      });
-      return;
-    }
-    if (cfg.clave) cuerpo.clave = cfg.clave;
-    GM_xmlhttpRequest({
-      method: 'POST',
+    } catch (err) { /* sin instantánea, solo los eventos */ }
+
+    enviando = true;
+    var reintentar = function (msg) { enviando = false; pastilla(msg + '. Lo reintento en un minuto.'); programar(REINTENTO_MS); };
+    var hecho = function (msg) {
+      enviando = false;
+      quitarDeCola(lote);
+      pastilla(msg);
+      if (cola().length) programar(cfg.webhook ? 1000 : REINTENTO_MS / 2);
+    };
+    var peticion = cfg.webhook ? {
       url: cfg.webhook,
       headers: { 'Content-Type': 'application/json' },
-      data: JSON.stringify(cuerpo),
-      onload: function (r) { pastilla(r.status < 300 ? '📰 Enviado a Kanto' : 'Artifex respondió ' + r.status); },
-      onerror: function () { pastilla('No se pudo contactar con Artifex'); }
-    });
+      data: JSON.stringify(cfg.clave ? Object.assign({ clave: cfg.clave }, cuerpo) : cuerpo)
+    } : {
+      // Directo a GitHub: lanza la Action del periódico
+      url: 'https://api.github.com/repos/' + cfg.repo + '/dispatches',
+      headers: { 'Authorization': 'Bearer ' + cfg.token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json' },
+      data: JSON.stringify({ event_type: 'aviso-pokesoccer', client_payload: cuerpo })
+    };
+    peticion.method = 'POST';
+    peticion.timeout = 30000;
+    peticion.onload = function (r) {
+      if (r.status >= 200 && r.status < 300) return hecho('📰 Enviado al periódico: ' + lote.length + (lote.length > 1 ? ' novedades' : ' novedad') + ' (1–2 min)');
+      if (r.status === 422) return hecho('GitHub rechazó el aviso (422)');
+      if (r.status === 401 || r.status === 403 || r.status === 404) {
+        // No se arregla reintentando: la cola espera guardada hasta que haya un token válido
+        enviando = false;
+        return pastilla('GitHub no acepta el token (' + r.status + '): ¿caducado o sin permiso? Las noticias quedan guardadas hasta que pegues uno nuevo.');
+      }
+      reintentar('El envío respondió ' + r.status);
+    };
+    peticion.onerror = peticion.ontimeout = function () { reintentar('No se pudo contactar con GitHub'); };
+    GM_xmlhttpRequest(peticion);
   }
+  if (cola().length) programar(ESPERA_MS); // lo que quedó pendiente la última vez
+
+  // Tampermonkey tarda en actualizarse solo: si hay versión nueva, se avisa con un botón
+  function version() { return typeof GM_info !== 'undefined' && GM_info.script ? String(GM_info.script.version) : ''; }
+  function esMasNueva(a, b) {
+    var x = a.split('.'), y = b.split('.');
+    for (var i = 0; i < 3; i++) if ((+x[i] || 0) !== (+y[i] || 0)) return (+x[i] || 0) > (+y[i] || 0);
+    return false;
+  }
+  function buscarVersion() {
+    if (!cfg.repo || !version()) return;
+    var partes = cfg.repo.split('/'), dueno = partes[0].toLowerCase();
+    var url = 'https://' + dueno + '.github.io/' + (partes[1].toLowerCase() === dueno + '.github.io' ? '' : partes[1] + '/') + 'herramientas/pokesoccer-kanto.user.js';
+    fetch(url + '?' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
+      var m = /@version\s+([\d.]+)/.exec(t);
+      if (m && esMasNueva(m[1], version())) avisoVersion(url, m[1]);
+    }).catch(function () { /* sin conexión */ });
+  }
+  setTimeout(function () {
+    if (version()) pastilla('Periódico de Kanto ' + version() + ' en marcha');
+    buscarVersion();
+  }, 2500);
 
   /* Pastillas flotantes ------------------------------------------------ */
   var caja = document.createElement('div');
@@ -444,6 +521,16 @@
     }
     caja.appendChild(p);
     setTimeout(function () { p.remove(); }, evento ? 60000 : 4000);
+  }
+
+  function avisoVersion(url, v) {
+    var p = document.createElement('div');
+    p.style.cssText = 'background:#c8102e;color:#fff;border:2px solid #1b1a17;padding:8px 10px';
+    p.textContent = 'Hay una versión nueva del script del periódico (' + v + '). ';
+    var si = boton('Actualizar', '#f4ecd8', '#1b1a17');
+    si.onclick = function () { window.open(url, '_blank'); p.remove(); };
+    p.appendChild(si);
+    caja.appendChild(p);
   }
 
   function boton(txt, bg, color) {
