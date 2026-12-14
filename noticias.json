@@ -1,7 +1,41 @@
 {
   "periodico": "El Periódico de Kanto",
-  "actualizado": "2026-12-14T20:44:39.069Z",
+  "actualizado": "2026-12-14T20:44:46.219Z",
   "noticias": [
+    {
+      "id": "nk-20261214-1i3u1x1",
+      "fecha": "2026-12-14T20:44:41.130Z",
+      "jornada": 12,
+      "seccion": "mercado",
+      "titular": "Politoed firma y llega para revolucionar el once",
+      "subtitulo": "Columna de El Palco: análisis sin filtros.",
+      "cuerpo": [
+        "Cada verano llegan nombres. Pocos llegan con el aura de Politoed.",
+        "Fuentes del vestuario aseguran que el míster ya tiene pensado un hueco para el recién llegado. La pretemporada exprés empieza esta misma semana.",
+        "Politoed se suma a un vestuario en el que ya brillan FRIGOADRI, SERENA y Folana.",
+        "Ojalá me equivoque; sospecho que no."
+      ],
+      "pokemon_protagonista": "Politoed",
+      "tipo_elemental": "normal",
+      "urgencia": "media",
+      "tipo_evento": "fichaje",
+      "marcador": null,
+      "supertecnica": null,
+      "rival": null,
+      "etiquetas": [
+        "Mercado y Sobres",
+        "Normal",
+        "Politoed"
+      ],
+      "formato": "opinion",
+      "antetitulo": "Opinión",
+      "firma": "Columna · Desde el córner",
+      "fuente": {
+        "origen": "pokesoccer.com",
+        "via": "userscript",
+        "texto_crudo": "¡Has fichado a Politoed!"
+      }
+    },
     {
       "id": "nk-20261214-14588n",
       "fecha": "2026-12-14T20:44:43.144Z",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "elboinas/periodico-kanto",
-  "actualizado": "2026-12-14T20:44:39.073Z",
+  "actualizado": "2026-12-14T20:44:46.221Z",
   "ejemplo": false,
   "club": {
     "color": "#d92626",
@@ -344,28 +344,6 @@
       "rareza": "inicial",
       "shiny": false,
       "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Venusaur",
-      "estado": "ok",
-      "media": 75,
-      "nombre": "Venusaur",
-      "posicion": "DFC",
-      "rareza": "inicial",
-      "shiny": false,
-      "titular": false
-    },
-    {
-      "baja_jornadas": null,
-      "especie": "Lickitung",
-      "estado": "ok",
-      "media": 65,
-      "nombre": "Lickitung",
-      "posicion": "LI",
-      "rareza": "común",
-      "shiny": false,
-      "titular": false
     }
   ],
   "enfermeria": [
@@ -405,6 +383,11 @@
     }
   ],
   "historial": [
+    {
+      "jornada": 12,
+      "tipo": "fichaje",
+      "texto": "¡Has fichado a Politoed!"
+    },
     {
       "jornada": 12,
       "tipo": "fichaje",
@@ -474,11 +457,6 @@
       "jornada": 10,
       "tipo": "fichaje",
       "texto": "¡Has fichado a Arbok!"
-    },
-    {
-      "jornada": 10,
-      "tipo": "fichaje",
-      "texto": "¡Has fichado a Blastoise!"
     }
   ],
   "liga": {
